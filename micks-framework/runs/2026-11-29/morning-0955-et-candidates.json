@@ -1,0 +1,326 @@
+{
+  "as_of_et": "2026-11-29T09:55:00-05:00",
+  "framework": "micks110v2; Oct7 consider 71+; NFL standard mode",
+  "scope": "All 11 remaining NFL games on supplied card; prior dates excluded. Morning review, not final 45-minute confirmation.",
+  "released_tickets": [],
+  "draft_ticket": {
+    "status": "NOT RELEASED; incomplete core checks",
+    "selection_numbers": [
+      118,
+      122,
+      126,
+      133,
+      140,
+      142,
+      145,
+      150,
+      154,
+      157
+    ],
+    "units": 0,
+    "one_selection_per_event": true
+  },
+  "candidates": [
+    {
+      "card_type": "Big Teaser 11.25.2026",
+      "selection_number": 118,
+      "selection": "ATL +14.5",
+      "event": "ATL@MIN",
+      "start_et": "2026-11-29T13:00:00-05:00",
+      "status": "UNGRADED / HOLD",
+      "units": 0,
+      "provisional_factors": {
+        "matchup": 23,
+        "number": 18,
+        "personnel": null,
+        "conditions": 9,
+        "vsin": 5,
+        "docs": 0,
+        "market": null
+      },
+      "score": null,
+      "failure_dimensions": {
+        "strongest_failure": null,
+        "personnel_resilience": null,
+        "variance_script": null,
+        "price_protection": 2,
+        "independent_contradiction_resolution": null
+      },
+      "pending": "Bergeron out versus Minnesota pressure; Addison/Darrisaw out; Cashman/Smith unresolved.",
+      "analysis": "Reynolds/Youmans ATL; Makinen and Tony Sink MIN. Extra rest helps Atlanta, but pass protection keeps this below the leading tier."
+    },
+    {
+      "card_type": "Big Teaser 11.25.2026",
+      "selection_number": 122,
+      "selection": "IND +14.5",
+      "event": "NYG@IND",
+      "start_et": "2026-11-29T13:00:00-05:00",
+      "status": "UNGRADED / HOLD",
+      "units": 0,
+      "provisional_factors": {
+        "matchup": 25,
+        "number": 19,
+        "personnel": null,
+        "conditions": 8,
+        "vsin": 8,
+        "docs": 7,
+        "market": null
+      },
+      "score": null,
+      "failure_dimensions": {
+        "strongest_failure": null,
+        "personnel_resilience": null,
+        "variance_script": null,
+        "price_protection": 2,
+        "independent_contradiction_resolution": null
+      },
+      "pending": "Richardson first-start volatility and Ward absent; final OL/TE confirmation pending.",
+      "analysis": "Reynolds, Makinen and Guy Bruhn support Colts; Action backs Giants. Running-QB path supports staying inside two touchdowns, not an outright-win forecast."
+    },
+    {
+      "card_type": "Big Teaser 11.25.2026",
+      "selection_number": 126,
+      "selection": "TEN +22.5",
+      "event": "TEN@JAX",
+      "start_et": "2026-11-29T13:00:00-05:00",
+      "status": "UNGRADED / HOLD",
+      "units": 0,
+      "provisional_factors": {
+        "matchup": 20,
+        "number": 18,
+        "personnel": null,
+        "conditions": 8,
+        "vsin": 0,
+        "docs": 0,
+        "market": null
+      },
+      "score": null,
+      "failure_dimensions": {
+        "strongest_failure": null,
+        "personnel_resilience": null,
+        "variance_script": null,
+        "price_protection": 2,
+        "independent_contradiction_resolution": null
+      },
+      "pending": "Titans OL questions; Jaguars Tuten/Washington/Mekari absent and Hainsey questionable.",
+      "analysis": "Very large cushion, but Josh Schonwald backs Jacksonville -15. Weak Tennessee defense creates genuine blowout risk; weakest draft leg."
+    },
+    {
+      "card_type": "Big Teaser 11.25.2026",
+      "selection_number": 133,
+      "selection": "NYJ +4.5",
+      "event": "NYJ@MIA",
+      "start_et": "2026-11-29T13:00:00-05:00",
+      "status": "UNGRADED / HOLD",
+      "units": 0,
+      "provisional_factors": {
+        "matchup": 24,
+        "number": 19,
+        "personnel": null,
+        "conditions": 9,
+        "vsin": 0,
+        "docs": 7,
+        "market": null
+      },
+      "score": null,
+      "failure_dimensions": {
+        "strongest_failure": null,
+        "personnel_resilience": null,
+        "variance_script": null,
+        "price_protection": 2,
+        "independent_contradiction_resolution": null
+      },
+      "pending": "Miami QB change; Jets interior defensive availability remains important against Miami rushing game.",
+      "analysis": "Schonwald backs Jets; Makinen/Covers prefer Miami with points. Card protects a narrow Jets loss, but poor run defense remains a counterargument."
+    },
+    {
+      "card_type": "Big Teaser 11.25.2026",
+      "selection_number": 140,
+      "selection": "NO/CIN Under 58.5",
+      "event": "NO@CIN",
+      "start_et": "2026-11-29T13:00:00-05:00",
+      "status": "UNGRADED / HOLD",
+      "units": 0,
+      "provisional_factors": {
+        "matchup": 25,
+        "number": 19,
+        "personnel": null,
+        "conditions": 8,
+        "vsin": 8,
+        "docs": 0,
+        "market": null
+      },
+      "score": null,
+      "failure_dimensions": {
+        "strongest_failure": null,
+        "personnel_resilience": null,
+        "variance_script": null,
+        "price_protection": 2,
+        "independent_contradiction_resolution": null
+      },
+      "pending": "Higgins/Iosivas and Saints tackles/TE roles unresolved.",
+      "analysis": "Reynolds backs Under49. Rain and gusts support a lower-scoring path; Cincinnati explosive plays and defensive scores are failure paths."
+    },
+    {
+      "card_type": "Big Teaser 11.25.2026",
+      "selection_number": 142,
+      "selection": "NE +9.5",
+      "event": "NE@LAC",
+      "start_et": "2026-11-29T16:05:00-05:00",
+      "status": "UNGRADED / HOLD",
+      "units": 0,
+      "provisional_factors": {
+        "matchup": 26,
+        "number": 20,
+        "personnel": null,
+        "conditions": 9,
+        "vsin": 8,
+        "docs": 6,
+        "market": null
+      },
+      "score": null,
+      "failure_dimensions": {
+        "strongest_failure": null,
+        "personnel_resilience": null,
+        "variance_script": null,
+        "price_protection": 2,
+        "independent_contradiction_resolution": null
+      },
+      "pending": "Both usual starting QBs out; NE receivers out; several OL and defensive questions.",
+      "analysis": "Youmans, Schonwald and Covers support NE at their different quoted markets. Card cushion is attractive, but backups make a confident offensive forecast inappropriate."
+    },
+    {
+      "card_type": "Big Teaser 11.25.2026",
+      "selection_number": 145,
+      "selection": "WAS +1.5",
+      "event": "WAS@ARI",
+      "start_et": "2026-11-29T16:25:00-05:00",
+      "status": "UNGRADED / HOLD",
+      "units": 0,
+      "provisional_factors": {
+        "matchup": 25,
+        "number": 17,
+        "personnel": null,
+        "conditions": 8,
+        "vsin": 0,
+        "docs": 7,
+        "market": null
+      },
+      "score": null,
+      "failure_dimensions": {
+        "strongest_failure": null,
+        "personnel_resilience": null,
+        "variance_script": null,
+        "price_protection": 2,
+        "independent_contradiction_resolution": null
+      },
+      "pending": "Arizona backup QB; final roles/roof status pending.",
+      "analysis": "Tony Sink and Covers support Washington; Reynolds/Youmans/Stuckey support Arizona with points. Washington has the stronger baseline but short rest/travel penalize it."
+    },
+    {
+      "card_type": "Big Teaser 11.25.2026",
+      "selection_number": 150,
+      "selection": "SEA +11.5",
+      "event": "SEA@SF",
+      "start_et": "2026-11-29T16:25:00-05:00",
+      "status": "UNGRADED / HOLD",
+      "units": 0,
+      "provisional_factors": {
+        "matchup": 27,
+        "number": 20,
+        "personnel": null,
+        "conditions": 7,
+        "vsin": 8,
+        "docs": 0,
+        "market": 6
+      },
+      "score": null,
+      "failure_dimensions": {
+        "strongest_failure": null,
+        "personnel_resilience": null,
+        "variance_script": null,
+        "price_protection": 2,
+        "independent_contradiction_resolution": null
+      },
+      "pending": "Purdy out; Seattle Lucas/Nelson/Reed out; Evans/Greenlaw questions.",
+      "analysis": "Youmans supports Seattle after QB news; Stuckey/Makinen earlier Seattle prices are historical. SF-supporting Cohen/Doc positions require QB-news reconciliation. Wind raises turnover variance."
+    },
+    {
+      "card_type": "Big Teaser 11.25.2026",
+      "selection_number": 154,
+      "selection": "LV +12.5",
+      "event": "LV@CLE",
+      "start_et": "2026-11-29T20:20:00-05:00",
+      "status": "UNGRADED / HOLD",
+      "units": 0,
+      "provisional_factors": {
+        "matchup": 24,
+        "number": 17,
+        "personnel": null,
+        "conditions": 7,
+        "vsin": 8,
+        "docs": 7,
+        "market": null
+      },
+      "score": null,
+      "failure_dimensions": {
+        "strongest_failure": null,
+        "personnel_resilience": null,
+        "variance_script": null,
+        "price_protection": 2,
+        "independent_contradiction_resolution": null
+      },
+      "pending": "Bowers questionable; Raiders offensive line/interior defense absences.",
+      "analysis": "Reynolds/Youmans/Makinen/Tony Sink/Stuckey favor LV at other markets. Covers prefers Cleveland ML. Do not clear without Bowers/role review."
+    },
+    {
+      "card_type": "Big Teaser 11.25.2026",
+      "selection_number": 157,
+      "selection": "TB +5.5",
+      "event": "CAR@TB",
+      "start_et": "2026-11-30T20:15:00-05:00",
+      "status": "UNGRADED / HOLD",
+      "units": 0,
+      "provisional_factors": {
+        "matchup": 25,
+        "number": 18,
+        "personnel": null,
+        "conditions": 8,
+        "vsin": 8,
+        "docs": 7,
+        "market": null
+      },
+      "score": null,
+      "failure_dimensions": {
+        "strongest_failure": null,
+        "personnel_resilience": null,
+        "variance_script": null,
+        "price_protection": 2,
+        "independent_contradiction_resolution": null
+      },
+      "pending": "Tampa secondary absences and Monday final actives unresolved.",
+      "analysis": "Reynolds/Youmans/Tony Sink prefer TB -3. Guide warns of Tampa pass-defense weaknesses; extra points do not erase that failure path."
+    }
+  ],
+  "excluded": [
+    {
+      "event": "BAL@HOU",
+      "status": "PASS",
+      "reason": "Houston excluded from draft; Baltimore rebound case conflicts with current form and multiple Houston endorsements. No forced replacement."
+    }
+  ],
+  "checks": {
+    "original_guides": "VSiN and Fantasy Life team pages read; preseason QB/role priors reconciled to weekly reports.",
+    "official_injuries": "NFL report reviewed; final game-day inactive lists not yet verified.",
+    "statmuse": "Rejected opened SEA/NYJ pages: stale versus search snippets; explicit 2026 current full-game distributions remain unverified.",
+    "teamrankings": "Current slate and rating/market reference read; not a complete threshold distribution audit.",
+    "draftkings": "Public page opened; no executable odds exposed. Article quotes are references only.",
+    "circa": "Dated VSiN Sunday reference for Seattle and Cleveland only; full direct board not verified.",
+    "splits": "Seattle spread 61% money/23% bets reported in dated VSiN morning article; no full market-specific split validation.",
+    "docs": "Free-pick articles read; statistics page stale; video listing checked without verified video selections; AI v3 marketing page does not expose paid picks.",
+    "action": "Current staff article read; Stuckey Seattle quote explicitly predates Purdy announcement.",
+    "weather": "Kevin Roth hourly page read; rain/wind concern Cincinnati, Santa Clara, Cleveland. Retractable-roof choices not official confirmations.",
+    "fade_inflation": "Expert disagreements and stale prices recorded; comprehensive independent capper-record audit incomplete.",
+    "additional_framework_sources": "PFR blocked403; Opta model output, exhaustive ESPN/NYPost review and full weekly distribution reconciliation not completed."
+  }
+}
