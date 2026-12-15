@@ -2,7 +2,7 @@
   "success": true,
   "source": "published-active-card-static",
   "sourceOfTruth": "Micks Picks publish data",
-  "date": "2026-12-06",
+  "date": "2026-12-15",
   "totalExposure": 0,
   "free": [
     {
@@ -504,6 +504,191 @@
   ],
   "vipVault": [],
   "props": [
+    {
+      "id": "nba-20261215-avdija-prop",
+      "date": "2026-12-15",
+      "eventDate": "2026-12-15",
+      "section": "Props Lab",
+      "access": "free",
+      "sport": "NBA",
+      "league": "NBA",
+      "sportsbook": "BetRivers Delaware",
+      "status": "Pending",
+      "releaseStatus": "Manual Posted",
+      "officialBet": "No",
+      "publishedSelection": true,
+      "betPlaced": false,
+      "excludeFromRecord": true,
+      "hideWagerAmounts": true,
+      "units": 0,
+      "cardTitle": "Deni Avdija 30+ Points and Assists",
+      "pick": "Deni Avdija 30+ Points and Assists",
+      "lineNumber": "Deni Avdija 30+ Points and Assists",
+      "line": 30,
+      "odds": "-210",
+      "game": "Denver Nuggets at Portland Trail Blazers",
+      "startTime": "11:00 PM ET",
+      "commenceTime": "2026-12-16T04:00:00Z",
+      "type": "Player Prop",
+      "market": "Player Points and Assists",
+      "player": "Deni Avdija",
+      "prop": "Points and Assists",
+      "writeup": "Cleared 30 in 16 of 23. Portland's depleted backcourt supports his ball-handling role, but 69.6% historically is only slightly above the 67.7% break-even. Lean; prefer -190 or better.",
+      "homePreview": "Cleared 30 in 16 of 23. Portland's depleted backcourt supports his ball-handling role, but 69.6% historically is only slightly above the 67.7% break-even. Lean; prefer -190 or better.",
+      "fullAnalysis": "Cleared 30 in 16 of 23. Portland's depleted backcourt supports his ball-handling role, but 69.6% historically is only slightly above the 67.7% break-even. Lean; prefer -190 or better. Posted by request as a single at the screenshot price. Live availability and positive expected value are unconfirmed; no wager or stake is recorded.",
+      "showFullAnalysis": true,
+      "expandableAnalysis": true,
+      "updatedAt": "2026-12-15T21:32:00Z",
+      "sourceVerification": "User screenshot IMG_3973.png; 2026–27 StatMuse game logs and NBA Dec 15 injury report."
+    },
+    {
+      "id": "nba-20261215-murray-prop",
+      "date": "2026-12-15",
+      "eventDate": "2026-12-15",
+      "section": "Props Lab",
+      "access": "free",
+      "sport": "NBA",
+      "league": "NBA",
+      "sportsbook": "BetRivers Delaware",
+      "status": "Pending",
+      "releaseStatus": "Manual Posted",
+      "officialBet": "No",
+      "publishedSelection": true,
+      "betPlaced": false,
+      "excludeFromRecord": true,
+      "hideWagerAmounts": true,
+      "units": 0,
+      "cardTitle": "Jamal Murray 22+ Points",
+      "pick": "Jamal Murray 22+ Points",
+      "lineNumber": "Jamal Murray 22+ Points",
+      "line": 22,
+      "odds": "-220",
+      "game": "Denver Nuggets at Portland Trail Blazers",
+      "startTime": "11:00 PM ET",
+      "commenceTime": "2026-12-16T04:00:00Z",
+      "type": "Player Prop",
+      "market": "Player Points",
+      "player": "Jamal Murray",
+      "prop": "Points",
+      "writeup": "Cleared 22 in 12 of 22, including 4 of the last 10. The screenshot price needs 68.8%. Pass at this price.",
+      "homePreview": "Cleared 22 in 12 of 22, including 4 of the last 10. The screenshot price needs 68.8%. Pass at this price.",
+      "fullAnalysis": "Cleared 22 in 12 of 22, including 4 of the last 10. The screenshot price needs 68.8%. Pass at this price. Posted by request as a single at the screenshot price. Live availability and positive expected value are unconfirmed; no wager or stake is recorded.",
+      "showFullAnalysis": true,
+      "expandableAnalysis": true,
+      "updatedAt": "2026-12-15T21:32:00Z",
+      "sourceVerification": "User screenshot IMG_3973.png; 2026–27 StatMuse game logs and NBA Dec 15 injury report."
+    },
+    {
+      "id": "nba-20261215-vassell-prop",
+      "date": "2026-12-15",
+      "eventDate": "2026-12-15",
+      "section": "Props Lab",
+      "access": "free",
+      "sport": "NBA",
+      "league": "NBA",
+      "sportsbook": "BetRivers Delaware",
+      "status": "Pending",
+      "releaseStatus": "Manual Posted",
+      "officialBet": "No",
+      "publishedSelection": true,
+      "betPlaced": false,
+      "excludeFromRecord": true,
+      "hideWagerAmounts": true,
+      "units": 0,
+      "cardTitle": "Devin Vassell 10+ Points",
+      "pick": "Devin Vassell 10+ Points",
+      "lineNumber": "Devin Vassell 10+ Points",
+      "line": 10,
+      "odds": "-240",
+      "game": "San Antonio Spurs at Cleveland Cavaliers",
+      "startTime": "8:00 PM ET",
+      "commenceTime": "2026-12-16T01:00:00Z",
+      "type": "Player Prop",
+      "market": "Player Points",
+      "player": "Devin Vassell",
+      "prop": "Points",
+      "writeup": "Cleared 10 in 16 of 24. Fox and Keldon Johnson were listed out, which could open more shots, but -240 requires 70.6%. Watch for a better price.",
+      "homePreview": "Cleared 10 in 16 of 24. Fox and Keldon Johnson were listed out, which could open more shots, but -240 requires 70.6%. Watch for a better price.",
+      "fullAnalysis": "Cleared 10 in 16 of 24. Fox and Keldon Johnson were listed out, which could open more shots, but -240 requires 70.6%. Watch for a better price. Posted by request as a single at the screenshot price. Live availability and positive expected value are unconfirmed; no wager or stake is recorded.",
+      "showFullAnalysis": true,
+      "expandableAnalysis": true,
+      "updatedAt": "2026-12-15T21:32:00Z",
+      "sourceVerification": "User screenshot IMG_3973.png; 2026–27 StatMuse game logs and NBA Dec 15 injury report."
+    },
+    {
+      "id": "nba-20261215-wembanyama-prop",
+      "date": "2026-12-15",
+      "eventDate": "2026-12-15",
+      "section": "Props Lab",
+      "access": "free",
+      "sport": "NBA",
+      "league": "NBA",
+      "sportsbook": "BetRivers Delaware",
+      "status": "Pending",
+      "releaseStatus": "Manual Posted",
+      "officialBet": "No",
+      "publishedSelection": true,
+      "betPlaced": false,
+      "excludeFromRecord": true,
+      "hideWagerAmounts": true,
+      "units": 0,
+      "cardTitle": "Victor Wembanyama 12+ Rebounds",
+      "pick": "Victor Wembanyama 12+ Rebounds",
+      "lineNumber": "Victor Wembanyama 12+ Rebounds",
+      "line": 12,
+      "odds": "-210",
+      "game": "San Antonio Spurs at Cleveland Cavaliers",
+      "startTime": "8:00 PM ET",
+      "commenceTime": "2026-12-16T01:00:00Z",
+      "type": "Player Prop",
+      "market": "Player Rebounds",
+      "player": "Victor Wembanyama",
+      "prop": "Rebounds",
+      "writeup": "Cleared 12 in 11 of 23. The screenshot price needs 67.7%, well above that baseline. Pass at this price.",
+      "homePreview": "Cleared 12 in 11 of 23. The screenshot price needs 67.7%, well above that baseline. Pass at this price.",
+      "fullAnalysis": "Cleared 12 in 11 of 23. The screenshot price needs 67.7%, well above that baseline. Pass at this price. Posted by request as a single at the screenshot price. Live availability and positive expected value are unconfirmed; no wager or stake is recorded.",
+      "showFullAnalysis": true,
+      "expandableAnalysis": true,
+      "updatedAt": "2026-12-15T21:32:00Z",
+      "sourceVerification": "User screenshot IMG_3973.png; 2026–27 StatMuse game logs and NBA Dec 15 injury report."
+    },
+    {
+      "id": "nba-20261215-mitchell-prop",
+      "date": "2026-12-15",
+      "eventDate": "2026-12-15",
+      "section": "Props Lab",
+      "access": "free",
+      "sport": "NBA",
+      "league": "NBA",
+      "sportsbook": "BetRivers Delaware",
+      "status": "Pending",
+      "releaseStatus": "Manual Posted",
+      "officialBet": "No",
+      "publishedSelection": true,
+      "betPlaced": false,
+      "excludeFromRecord": true,
+      "hideWagerAmounts": true,
+      "units": 0,
+      "cardTitle": "Donovan Mitchell 25+ Points",
+      "pick": "Donovan Mitchell 25+ Points",
+      "lineNumber": "Donovan Mitchell 25+ Points",
+      "line": 25,
+      "odds": "-113",
+      "game": "San Antonio Spurs at Cleveland Cavaliers",
+      "startTime": "8:00 PM ET",
+      "commenceTime": "2026-12-16T01:00:00Z",
+      "type": "Player Prop",
+      "market": "Player Points",
+      "player": "Donovan Mitchell",
+      "prop": "Points",
+      "writeup": "Cleared 25 in 13 of 24, including 7 of the last 10. The screenshot price needs 53.1%; the season baseline is only slightly above that. Lean.",
+      "homePreview": "Cleared 25 in 13 of 24, including 7 of the last 10. The screenshot price needs 53.1%; the season baseline is only slightly above that. Lean.",
+      "fullAnalysis": "Cleared 25 in 13 of 24, including 7 of the last 10. The screenshot price needs 53.1%; the season baseline is only slightly above that. Lean. Posted by request as a single at the screenshot price. Live availability and positive expected value are unconfirmed; no wager or stake is recorded.",
+      "showFullAnalysis": true,
+      "expandableAnalysis": true,
+      "updatedAt": "2026-12-15T21:32:00Z",
+      "sourceVerification": "User screenshot IMG_3973.png; 2026–27 StatMuse game logs and NBA Dec 15 injury report."
+    },
     {
       "date": "2026-10-31",
       "eventDate": "2026-10-31",
@@ -1220,8 +1405,8 @@
       "openSlots": 0,
       "type": "Big Teaser",
       "market": "Big Teaser",
-      "status": "Planned — Draft",
-      "Status": "Planned — Draft",
+      "status": "Graded",
+      "Status": "Graded",
       "releaseStatus": "Draft — checks pending",
       "officialBet": "No",
       "betPlaced": false,
@@ -1242,8 +1427,83 @@
       "homePreview": "BT1: 10-pick Big Teaser — Sunday Daytime Mixed. Conditional draft with leg-by-leg analysis. Final personnel, guide reconciliation and retailer acceptance remain pending; no approved stake.",
       "fullAnalysis": "December 6, 2026 — BT1 — Sunday Daytime Mixed. Conditional draft, not an approved wager.\n\nPrinted lines come from the Delaware Big Teaser card dated December 3, 2026. No extra teaser points are added. Market references below come from the user’s Action recording showing 11:05–11:06 a.m. ET; they are not live executable quotes.\n\nLEG-BY-LEG WRITE-UPS\n\n#45 San Francisco +1.5\nSan Francisco +1.5 is a market-favorite selection: the video showed SF -7 and a model equivalent of SF -4.8. The model therefore still favors an outright SF win. The 95% SF moneyline betting figure must not be mislabeled as a spread split. Purdy availability and Giants resistance remain key risks. Historical fixed-threshold audit: San Francisco: season 10-1, last six 5-1.\n\n#61 Buffalo -1.5\nBuffalo -1.5 requires a win by at least two, against a recorded -8.5 market and model equivalent of -8.3. The prior fixed-number audit was strong. The narrow printed requirement supports keeping a favorite, but final quarterback/secondary personnel and an unusually close divisional game remain risks. Historical fixed-threshold audit: Buffalo: season 10-1, last six 6-0.\n\n#58 Arizona +12.5\nArizona +12.5 replaces a repeated Cincinnati side on BT1. Action displayed ARI +3.5 versus model +2.9; Arizona held 26% of spread bets and 25% of money with a sharp-action indicator. Recent +12.5 history is weak and quarterback status needs confirmation. Lower concentration does not prove a higher ticket win probability. Historical fixed-threshold audit: Arizona: season 6-6, last six 2-4.\n\n#66 Carolina +14.5\nCarolina +14.5 is supported for consideration by a recorded +7 market and model +5.9. The video’s Minnesota 94% bets/90% money reading was moneyline, not spread. Minnesota remains the projected winner; protecting against a 15-point loss requires Carolina to sustain offense and avoid turnovers. Historical fixed-threshold audit: Carolina: season 9-2, last six 5-1.\n\n#37 Chicago +4.5\nThe recorded market and Action model both made Chicago a three-point favorite. Chicago +4.5 can withstand a four-point loss. Spread support was relatively balanced at 56% of bets and 52% of money. This keeps a market favorite in the construction rather than selecting only large underdogs. Historical fixed-threshold audit: Chicago: season 9-2, last six 6-0.\n\n#43 Tampa Bay / LA Chargers OVER 33.5\nOver 33.5 needs at least 34 combined points, below the recorded 41.5 total. Prior scoring history supports consideration. However, the video showed 70% of bets and 74% of money on the over while the total had fallen from 46.5 and a sharp-action indicator favored under. This is an explicit unresolved counter-signal, not a clean market endorsement. Historical fixed-threshold audit: Tampa Bay: season 9-2, last six 5-1; LA Chargers: season 9-2, last six 4-2.\n\n#31 Detroit / Atlanta OVER 45.5\nThe recorded consensus total was 54.5 versus a displayed 48.5 open. The printed over requires at least 46 points. This replaces the repeated SF/NYG over to reduce identical exposure. Atlanta quarterback confirmation and total-specific splits remain missing; movement alone does not clear this leg. Historical fixed-threshold audit: Detroit: season 7-4, last six 2-4; Atlanta: season 7-4, last six 4-2.\n\n#59 Philadelphia / Arizona OVER 31.5\nOver 31.5 requires 32 points, below the recorded Philadelphia-Arizona total of 38.5. Both teams had supportive last-six fixed-threshold histories. The video did not verify total splits or a numerical model total; quarterback and receiving absences remain meaningful risks. Historical fixed-threshold audit: Philadelphia: season 10-1, last six 5-1; Arizona: season 11-1, last six 5-1.\n\n#28 Cincinnati / Cleveland UNDER 50.5\nThe video showed the total down from 45.5 to 39.5, with the under receiving 60% of money on 39% of bets. The printed under is 50.5. This is a market-supported under candidate; turnovers, defensive scores and weather uncertainty remain risks. Historical fixed-threshold audit: Cincinnati: season 5-6, last six 3-3; Cleveland: season 8-3, last six 4-2.\n\n#64 Buffalo / New England UNDER 49.5\nThe video showed BUF/NE total 44.5 versus a 48.5 open, with 77% of both bets and money on over and sharp-action/system indicators on under. Printed under 49.5 is a conditional contrarian selection. Buffalo scoring alone, defensive scores or late touchdowns can still push the game to 50. Historical fixed-threshold audit: Buffalo: season 6-5, last six 5-1; New England: season 7-4, last six 4-2.\n\nHOW TO READ THE HISTORY\nThe earlier audit applies today’s printed threshold to prior 2026 final scores. It is not the actual spread or total offered each week, and 6–0 is not a forecast. No numerical cover probability has been established.\n\nCONCENTRATION\nBT1/BT2 share one exact cell (#43); BT1/BT3 share three (#37, #45, #66); BT2/BT3 share two (#34, #38). No identical pick appears on all three. Shared games and correlated outcomes remain.\n\nPENDING CHECKS\nFinal material personnel and inactive confirmation. Complete original-guide reconciliation for every leg. Complete current-season distributions and independent matchup assessment for every leg. Complete factor and five-dimension Failure assessment. Current retailer acceptance and final weather check. All factor and Failure scores remain unassigned. No approved stake or placed wager is represented. Miami and Denver sides, Sunday night and Monday games are excluded.",
       "sourceVerification": "December 3 Delaware Big Teaser printed cells; user-provided Action Network recording with 11:05–11:06 a.m. ET clock; prior 2026 fixed-threshold history audit. No claim of completed final regrade.",
-      "updatedAt": "2026-12-06T16:39:55.543093+00:00",
-      "recordScope": "Published draft construction only; not an official wager."
+      "updatedAt": "2026-12-15T21:32:00Z",
+      "recordScope": "Published draft construction only; not an official wager.",
+      "result": "Loss",
+      "Result": "Loss",
+      "outcome": "Loss",
+      "legGrades": [
+        {
+          "pick": "#45 San Francisco +1.5",
+          "result": "Win",
+          "final": "SF 33–23 NYG",
+          "sourceUrl": "https://www.nfl.com/schedules/2026/by-week/week-13"
+        },
+        {
+          "pick": "#61 Buffalo -1.5",
+          "result": "Loss",
+          "final": "NE 26–24 BUF",
+          "sourceUrl": "https://www.nfl.com/schedules/2026/by-week/week-13"
+        },
+        {
+          "pick": "#58 Arizona +12.5",
+          "result": "Win",
+          "final": "ARI 39–38 PHI",
+          "sourceUrl": "https://www.nfl.com/schedules/2026/by-week/week-13"
+        },
+        {
+          "pick": "#66 Carolina +14.5",
+          "result": "Win",
+          "final": "MIN 30–17 CAR",
+          "sourceUrl": "https://www.nfl.com/schedules/2026/by-week/week-13"
+        },
+        {
+          "pick": "#37 Chicago +4.5",
+          "result": "Win",
+          "final": "CHI 27–9 JAX",
+          "sourceUrl": "https://www.nfl.com/schedules/2026/by-week/week-13"
+        },
+        {
+          "pick": "#43 Tampa Bay / LA Chargers OVER 33.5",
+          "result": "Loss",
+          "final": "TB 20–12 LAC",
+          "sourceUrl": "https://www.nfl.com/schedules/2026/by-week/week-13"
+        },
+        {
+          "pick": "#31 Detroit / Atlanta OVER 45.5",
+          "result": "Loss",
+          "final": "DET 20–12 ATL",
+          "sourceUrl": "https://www.nfl.com/schedules/2026/by-week/week-13"
+        },
+        {
+          "pick": "#59 Philadelphia / Arizona OVER 31.5",
+          "result": "Win",
+          "final": "ARI 39–38 PHI",
+          "sourceUrl": "https://www.nfl.com/schedules/2026/by-week/week-13"
+        },
+        {
+          "pick": "#28 Cincinnati / Cleveland UNDER 50.5",
+          "result": "Win",
+          "final": "CLE 27–10 CIN",
+          "sourceUrl": "https://www.nfl.com/schedules/2026/by-week/week-13"
+        },
+        {
+          "pick": "#64 Buffalo / New England UNDER 49.5",
+          "result": "Loss",
+          "final": "NE 26–24 BUF",
+          "sourceUrl": "https://www.nfl.com/schedules/2026/by-week/week-13"
+        }
+      ],
+      "legRecord": "6-4",
+      "settledAt": "2026-12-15T21:32:00Z",
+      "settlementStatus": "Settled",
+      "settlementSources": [
+        "https://www.nfl.com/schedules/2026/by-week/week-13"
+      ],
+      "finalScore": "#45 San Francisco +1.5 — Win: SF 33–23 NYG\n#61 Buffalo -1.5 — Loss: NE 26–24 BUF\n#58 Arizona +12.5 — Win: ARI 39–38 PHI\n#66 Carolina +14.5 — Win: MIN 30–17 CAR\n#37 Chicago +4.5 — Win: CHI 27–9 JAX\n#43 Tampa Bay / LA Chargers OVER 33.5 — Loss: TB 20–12 LAC\n#31 Detroit / Atlanta OVER 45.5 — Loss: DET 20–12 ATL\n#59 Philadelphia / Arizona OVER 31.5 — Win: ARI 39–38 PHI\n#28 Cincinnati / Cleveland UNDER 50.5 — Win: CLE 27–10 CIN\n#64 Buffalo / New England UNDER 49.5 — Loss: NE 26–24 BUF",
+      "profitLoss": "No wager",
+      "unitProfitLossKnown": true,
+      "settlementNotes": "Draft graded for review; no wager recorded."
     },
     {
       "id": "planned-bt2-2026-12-06",
@@ -1416,8 +1676,8 @@
       "openSlots": 0,
       "type": "Big Teaser",
       "market": "Big Teaser",
-      "status": "Planned — Draft",
-      "Status": "Planned — Draft",
+      "status": "Graded",
+      "Status": "Graded",
       "releaseStatus": "Draft — checks pending",
       "officialBet": "No",
       "betPlaced": false,
@@ -1438,8 +1698,83 @@
       "homePreview": "BT2: 10-pick Big Teaser — All 1 PM Games. Conditional draft with leg-by-leg analysis. Final personnel, guide reconciliation and retailer acceptance remain pending; no approved stake.",
       "fullAnalysis": "December 6, 2026 — BT2 — All 1 PM Games. Conditional draft, not an approved wager.\n\nPrinted lines come from the Delaware Big Teaser card dated December 3, 2026. No extra teaser points are added. Market references below come from the user’s Action recording showing 11:05–11:06 a.m. ET; they are not live executable quotes.\n\nLEG-BY-LEG WRITE-UPS\n\n#26 Cleveland +14.5\nAction displayed Cleveland +7 against a model +6, with 36% of spread bets and 41% of money. The printed +14.5 gives a wider losing-margin allowance. Cincinnati can still win by 15 or more; a contrarian split is not proof against that outcome. Historical fixed-threshold audit: Cleveland: season 9-2, last six 5-1.\n\n#34 New Orleans +15.5\nGreen Bay drew 86% of spread bets and 81% of money at -6. The displayed model made New Orleans +5.3, modestly inside the market. New Orleans +15.5 is the printed selection, but quarterback limitations and a Green Bay runaway remain material risks. Historical fixed-threshold audit: New Orleans: season 10-1, last six 6-0.\n\n#38 Jacksonville +11.5\nJacksonville +11.5 allows an 11-point defeat against the recorded Chicago -3 market. Jacksonville held 44% of spread bets and 48% of money. The earlier personnel concerns remain unresolved, and Chicago sharp-action support is a countercase. The unbeaten historical threshold record is not a cover guarantee. Historical fixed-threshold audit: Jacksonville: season 11-0, last six 6-0.\n\n#46 NY Giants +14.5\nThe recording displayed NY Giants +7 versus a model +4.8, supporting consideration at the printed +14.5. SF remains the projected winner, and Giants offensive personnel plus a multi-score SF win remain the main risks. Historical fixed-threshold audit: NY Giants: season 10-1, last six 6-0.\n\n#50 Tennessee +13.5\nTennessee +13.5 replaces Washington on the early ticket. The recording showed Tennessee with 25% of spread bets but 34% of money and a sharp-action indicator. Action model TEN +3.8 versus market +3.5 does not itself show a straight-spread edge. Recent threshold history is mixed; this is a conditional alternate, not a projected outright winner. Historical fixed-threshold audit: Tennessee: season 7-4, last six 3-3.\n\n#36 Green Bay / New Orleans UNDER 50.5\nThe printed under 50.5 sits above the 44.5 consensus total shown in the recording. The prior fixed-line audit supported consideration from both teams. No GB/NO total split was verified in this video, and this must not inherit the Saints spread signal. Historical fixed-threshold audit: Green Bay: season 9-2, last six 5-1; New Orleans: season 7-4, last six 5-1.\n\n#40 Chicago / Jacksonville UNDER 54.5\nThe video showed a drop from 47.5 to 42.5, while the under held 33% of money on 24% of bets and a sharp-action indicator. The printed under 54.5 is the selection. Short fields or an unexpected scoring surge can defeat it despite the higher threshold. Historical fixed-threshold audit: Chicago: season 9-2, last six 5-1; Jacksonville: season 8-3, last six 3-3.\n\n#43 Tampa Bay / LA Chargers OVER 33.5\nOver 33.5 needs at least 34 combined points, below the recorded 41.5 total. Prior scoring history supports consideration. However, the video showed 70% of bets and 74% of money on the over while the total had fallen from 46.5 and a sharp-action indicator favored under. This is an explicit unresolved counter-signal, not a clean market endorsement. Historical fixed-threshold audit: Tampa Bay: season 9-2, last six 5-1; LA Chargers: season 9-2, last six 4-2.\n\n#47 San Francisco / NY Giants OVER 39.5\nOver 39.5 needs 40 points against a recorded total of 47.5. Prior threshold history was supportive for both teams, but the video showed crowded over exposure at 76% of bets and 79% of money. It is retained once, not twice; quarterback and receiver availability still matter. Historical fixed-threshold audit: San Francisco: season 8-3, last six 5-1; NY Giants: season 8-3, last six 5-1.\n\n#52 Washington / Tennessee UNDER 53.5\nThe recorded total fell from 46.5 to 41.5, with under receiving 49% of money on 32% of bets. The printed under is 53.5. Tennessee recent games were less supportive than Washington games at this threshold, so the historical disagreement remains visible. Historical fixed-threshold audit: Washington: season 8-3, last six 6-0; Tennessee: season 7-4, last six 2-4.\n\nHOW TO READ THE HISTORY\nThe earlier audit applies today’s printed threshold to prior 2026 final scores. It is not the actual spread or total offered each week, and 6–0 is not a forecast. No numerical cover probability has been established.\n\nCONCENTRATION\nBT1/BT2 share one exact cell (#43); BT1/BT3 share three (#37, #45, #66); BT2/BT3 share two (#34, #38). No identical pick appears on all three. Shared games and correlated outcomes remain.\n\nPENDING CHECKS\nFinal material personnel and inactive confirmation. Complete original-guide reconciliation for every leg. Complete current-season distributions and independent matchup assessment for every leg. Complete factor and five-dimension Failure assessment. Current retailer acceptance and final weather check. All factor and Failure scores remain unassigned. No approved stake or placed wager is represented. Miami and Denver sides, Sunday night and Monday games are excluded.",
       "sourceVerification": "December 3 Delaware Big Teaser printed cells; user-provided Action Network recording with 11:05–11:06 a.m. ET clock; prior 2026 fixed-threshold history audit. No claim of completed final regrade.",
-      "updatedAt": "2026-12-06T16:39:55.543093+00:00",
-      "recordScope": "Published draft construction only; not an official wager."
+      "updatedAt": "2026-12-15T21:32:00Z",
+      "recordScope": "Published draft construction only; not an official wager.",
+      "result": "Loss",
+      "Result": "Loss",
+      "outcome": "Loss",
+      "legGrades": [
+        {
+          "pick": "#26 Cleveland +14.5",
+          "result": "Win",
+          "final": "CLE 27–10 CIN",
+          "sourceUrl": "https://www.nfl.com/schedules/2026/by-week/week-13"
+        },
+        {
+          "pick": "#34 New Orleans +15.5",
+          "result": "Win",
+          "final": "GB 33–20 NO",
+          "sourceUrl": "https://www.nfl.com/schedules/2026/by-week/week-13"
+        },
+        {
+          "pick": "#38 Jacksonville +11.5",
+          "result": "Loss",
+          "final": "CHI 27–9 JAX",
+          "sourceUrl": "https://www.nfl.com/schedules/2026/by-week/week-13"
+        },
+        {
+          "pick": "#46 NY Giants +14.5",
+          "result": "Win",
+          "final": "SF 33–23 NYG",
+          "sourceUrl": "https://www.nfl.com/schedules/2026/by-week/week-13"
+        },
+        {
+          "pick": "#50 Tennessee +13.5",
+          "result": "Win",
+          "final": "TEN 27–20 WAS",
+          "sourceUrl": "https://www.nfl.com/schedules/2026/by-week/week-13"
+        },
+        {
+          "pick": "#36 Green Bay / New Orleans UNDER 50.5",
+          "result": "Loss",
+          "final": "GB 33–20 NO",
+          "sourceUrl": "https://www.nfl.com/schedules/2026/by-week/week-13"
+        },
+        {
+          "pick": "#40 Chicago / Jacksonville UNDER 54.5",
+          "result": "Win",
+          "final": "CHI 27–9 JAX",
+          "sourceUrl": "https://www.nfl.com/schedules/2026/by-week/week-13"
+        },
+        {
+          "pick": "#43 Tampa Bay / LA Chargers OVER 33.5",
+          "result": "Loss",
+          "final": "TB 20–12 LAC",
+          "sourceUrl": "https://www.nfl.com/schedules/2026/by-week/week-13"
+        },
+        {
+          "pick": "#47 San Francisco / NY Giants OVER 39.5",
+          "result": "Win",
+          "final": "SF 33–23 NYG",
+          "sourceUrl": "https://www.nfl.com/schedules/2026/by-week/week-13"
+        },
+        {
+          "pick": "#52 Washington / Tennessee UNDER 53.5",
+          "result": "Win",
+          "final": "TEN 27–20 WAS",
+          "sourceUrl": "https://www.nfl.com/schedules/2026/by-week/week-13"
+        }
+      ],
+      "legRecord": "7-3",
+      "settledAt": "2026-12-15T21:32:00Z",
+      "settlementStatus": "Settled",
+      "settlementSources": [
+        "https://www.nfl.com/schedules/2026/by-week/week-13"
+      ],
+      "finalScore": "#26 Cleveland +14.5 — Win: CLE 27–10 CIN\n#34 New Orleans +15.5 — Win: GB 33–20 NO\n#38 Jacksonville +11.5 — Loss: CHI 27–9 JAX\n#46 NY Giants +14.5 — Win: SF 33–23 NYG\n#50 Tennessee +13.5 — Win: TEN 27–20 WAS\n#36 Green Bay / New Orleans UNDER 50.5 — Loss: GB 33–20 NO\n#40 Chicago / Jacksonville UNDER 54.5 — Win: CHI 27–9 JAX\n#43 Tampa Bay / LA Chargers OVER 33.5 — Loss: TB 20–12 LAC\n#47 San Francisco / NY Giants OVER 39.5 — Win: SF 33–23 NYG\n#52 Washington / Tennessee UNDER 53.5 — Win: TEN 27–20 WAS",
+      "profitLoss": "No wager",
+      "unitProfitLossKnown": true,
+      "settlementNotes": "Draft graded for review; no wager recorded."
     },
     {
       "id": "planned-bt3-2026-12-06",
@@ -1612,8 +1947,8 @@
       "openSlots": 0,
       "type": "Big Teaser",
       "market": "Big Teaser",
-      "status": "Planned — Draft",
-      "Status": "Planned — Draft",
+      "status": "Graded",
+      "Status": "Graded",
       "releaseStatus": "Draft — checks pending",
       "officialBet": "No",
       "betPlaced": false,
@@ -1634,8 +1969,83 @@
       "homePreview": "BT3: 10-pick Big Teaser — Sides Only. Conditional draft with leg-by-leg analysis. Final personnel, guide reconciliation and retailer acceptance remain pending; no approved stake.",
       "fullAnalysis": "December 6, 2026 — BT3 — Sides Only. Conditional draft, not an approved wager.\n\nPrinted lines come from the Delaware Big Teaser card dated December 3, 2026. No extra teaser points are added. Market references below come from the user’s Action recording showing 11:05–11:06 a.m. ET; they are not live executable quotes.\n\nLEG-BY-LEG WRITE-UPS\n\n#25 Cincinnati +1.5\nThe recorded market favored Cincinnati by seven, while this cell takes Cincinnati +1.5. The video showed 64% of spread bets and 59% of money on Cincinnati, below the framework heavy-public threshold. Cleveland received the model value indication, so this is not unanimous support. Burrow and Higgins availability still needs final confirmation. Historical fixed-threshold audit: Cincinnati: season 8-3, last six 5-1.\n\n#34 New Orleans +15.5\nGreen Bay drew 86% of spread bets and 81% of money at -6. The displayed model made New Orleans +5.3, modestly inside the market. New Orleans +15.5 is the printed selection, but quarterback limitations and a Green Bay runaway remain material risks. Historical fixed-threshold audit: New Orleans: season 10-1, last six 6-0.\n\n#37 Chicago +4.5\nThe recorded market and Action model both made Chicago a three-point favorite. Chicago +4.5 can withstand a four-point loss. Spread support was relatively balanced at 56% of bets and 52% of money. This keeps a market favorite in the construction rather than selecting only large underdogs. Historical fixed-threshold audit: Chicago: season 9-2, last six 6-0.\n\n#38 Jacksonville +11.5\nJacksonville +11.5 allows an 11-point defeat against the recorded Chicago -3 market. Jacksonville held 44% of spread bets and 48% of money. The earlier personnel concerns remain unresolved, and Chicago sharp-action support is a countercase. The unbeaten historical threshold record is not a cover guarantee. Historical fixed-threshold audit: Jacksonville: season 11-0, last six 6-0.\n\n#42 LA Chargers +14.5\nThe video showed LA Chargers +6 with 25% of spread bets, 24% of money and sharp-action/system indicators. The printed +14.5 is supported as a contrarian candidate, but the recent fixed-line record is weak and the displayed model still favored Tampa Bay by 6.1. Herbert confirmation and offensive protection remain important. Historical fixed-threshold audit: LA Chargers: season 7-4, last six 2-4.\n\n#45 San Francisco +1.5\nSan Francisco +1.5 is a market-favorite selection: the video showed SF -7 and a model equivalent of SF -4.8. The model therefore still favors an outright SF win. The 95% SF moneyline betting figure must not be mislabeled as a spread split. Purdy availability and Giants resistance remain key risks. Historical fixed-threshold audit: San Francisco: season 10-1, last six 5-1.\n\n#49 Washington +2.5\nWashington +2.5 is retained on only the sides ticket. The recorded market favored Washington by 3.5 and the model by 3.8. That supports assessing the favorite at this printed number. However, 75% of bets were on Washington and Tennessee had the sharp-action indicator, so market support is conflicted. Historical fixed-threshold audit: Washington: season 7-4, last six 4-2.\n\n#57 Philadelphia +3.5\nPhiladelphia +3.5 is retained despite the 74% spread-bet/75% money concentration on PHI -3.5. Action model ARI +2.9 still projects Philadelphia to win; the printed cell permits a three-point loss. Arizona sharp-action support and unresolved Philadelphia receiving availability are countercases. Historical fixed-threshold audit: Philadelphia: season 5-6, last six 2-4.\n\n#62 New England +17.5\nNew England +17.5 permits a 17-point defeat against the recorded +8.5 market. The model +8.3 is only a small deviation from the straight spread, not a major edge. Quarterback and offensive-line uncertainty can produce a larger loss; this leg is not treated as automatic because of the points. Historical fixed-threshold audit: New England: season 8-3, last six 4-2.\n\n#66 Carolina +14.5\nCarolina +14.5 is supported for consideration by a recorded +7 market and model +5.9. The video’s Minnesota 94% bets/90% money reading was moneyline, not spread. Minnesota remains the projected winner; protecting against a 15-point loss requires Carolina to sustain offense and avoid turnovers. Historical fixed-threshold audit: Carolina: season 9-2, last six 5-1.\n\nHOW TO READ THE HISTORY\nThe earlier audit applies today’s printed threshold to prior 2026 final scores. It is not the actual spread or total offered each week, and 6–0 is not a forecast. No numerical cover probability has been established.\n\nCONCENTRATION\nBT1/BT2 share one exact cell (#43); BT1/BT3 share three (#37, #45, #66); BT2/BT3 share two (#34, #38). No identical pick appears on all three. Shared games and correlated outcomes remain.\n\nOPPOSING SIDES\nChicago +4.5 and Jacksonville +11.5 both win only if Chicago’s final margin is -4 through +11. A larger win by either team can defeat this ticket. This is not insurance.\n\nPENDING CHECKS\nFinal material personnel and inactive confirmation. Complete original-guide reconciliation for every leg. Complete current-season distributions and independent matchup assessment for every leg. Complete factor and five-dimension Failure assessment. Current retailer acceptance and final weather check. All factor and Failure scores remain unassigned. No approved stake or placed wager is represented. Miami and Denver sides, Sunday night and Monday games are excluded.",
       "sourceVerification": "December 3 Delaware Big Teaser printed cells; user-provided Action Network recording with 11:05–11:06 a.m. ET clock; prior 2026 fixed-threshold history audit. No claim of completed final regrade.",
-      "updatedAt": "2026-12-06T16:39:55.543093+00:00",
-      "recordScope": "Published draft construction only; not an official wager."
+      "updatedAt": "2026-12-15T21:32:00Z",
+      "recordScope": "Published draft construction only; not an official wager.",
+      "result": "Loss",
+      "Result": "Loss",
+      "outcome": "Loss",
+      "legGrades": [
+        {
+          "pick": "#25 Cincinnati +1.5",
+          "result": "Loss",
+          "final": "CLE 27–10 CIN",
+          "sourceUrl": "https://www.nfl.com/schedules/2026/by-week/week-13"
+        },
+        {
+          "pick": "#34 New Orleans +15.5",
+          "result": "Win",
+          "final": "GB 33–20 NO",
+          "sourceUrl": "https://www.nfl.com/schedules/2026/by-week/week-13"
+        },
+        {
+          "pick": "#37 Chicago +4.5",
+          "result": "Win",
+          "final": "CHI 27–9 JAX",
+          "sourceUrl": "https://www.nfl.com/schedules/2026/by-week/week-13"
+        },
+        {
+          "pick": "#38 Jacksonville +11.5",
+          "result": "Loss",
+          "final": "CHI 27–9 JAX",
+          "sourceUrl": "https://www.nfl.com/schedules/2026/by-week/week-13"
+        },
+        {
+          "pick": "#42 LA Chargers +14.5",
+          "result": "Win",
+          "final": "TB 20–12 LAC",
+          "sourceUrl": "https://www.nfl.com/schedules/2026/by-week/week-13"
+        },
+        {
+          "pick": "#45 San Francisco +1.5",
+          "result": "Win",
+          "final": "SF 33–23 NYG",
+          "sourceUrl": "https://www.nfl.com/schedules/2026/by-week/week-13"
+        },
+        {
+          "pick": "#49 Washington +2.5",
+          "result": "Loss",
+          "final": "TEN 27–20 WAS",
+          "sourceUrl": "https://www.nfl.com/schedules/2026/by-week/week-13"
+        },
+        {
+          "pick": "#57 Philadelphia +3.5",
+          "result": "Win",
+          "final": "ARI 39–38 PHI",
+          "sourceUrl": "https://www.nfl.com/schedules/2026/by-week/week-13"
+        },
+        {
+          "pick": "#62 New England +17.5",
+          "result": "Win",
+          "final": "NE 26–24 BUF",
+          "sourceUrl": "https://www.nfl.com/schedules/2026/by-week/week-13"
+        },
+        {
+          "pick": "#66 Carolina +14.5",
+          "result": "Win",
+          "final": "MIN 30–17 CAR",
+          "sourceUrl": "https://www.nfl.com/schedules/2026/by-week/week-13"
+        }
+      ],
+      "legRecord": "7-3",
+      "settledAt": "2026-12-15T21:32:00Z",
+      "settlementStatus": "Settled",
+      "settlementSources": [
+        "https://www.nfl.com/schedules/2026/by-week/week-13"
+      ],
+      "finalScore": "#25 Cincinnati +1.5 — Loss: CLE 27–10 CIN\n#34 New Orleans +15.5 — Win: GB 33–20 NO\n#37 Chicago +4.5 — Win: CHI 27–9 JAX\n#38 Jacksonville +11.5 — Loss: CHI 27–9 JAX\n#42 LA Chargers +14.5 — Win: TB 20–12 LAC\n#45 San Francisco +1.5 — Win: SF 33–23 NYG\n#49 Washington +2.5 — Loss: TEN 27–20 WAS\n#57 Philadelphia +3.5 — Win: ARI 39–38 PHI\n#62 New England +17.5 — Win: NE 26–24 BUF\n#66 Carolina +14.5 — Win: MIN 30–17 CAR",
+      "profitLoss": "No wager",
+      "unitProfitLossKnown": true,
+      "settlementNotes": "Draft graded for review; no wager recorded."
     },
     {
       "id": "nba-20261113-warriors-spurs-3-leg-sgp",
@@ -1657,8 +2067,8 @@
       "oddsSource": "Combined price shown on the user-provided BetRivers ticket screenshot.",
       "type": "Same Game Parlay",
       "market": "Three-Leg SGP",
-      "status": "Pending",
-      "Status": "Pending",
+      "status": "Graded",
+      "Status": "Graded",
       "releaseStatus": "User Selected / Posted Ticket",
       "publishedSelection": true,
       "betPlaced": true,
@@ -1761,7 +2171,40 @@
         }
       ],
       "recordScope": "User-placed ticket documentation only; excluded from official Mick’s Picks record.",
-      "updatedAt": "2026-11-14T00:56:59.483Z"
+      "updatedAt": "2026-12-15T21:32:00Z",
+      "result": "Loss",
+      "Result": "Loss",
+      "outcome": "Loss",
+      "legGrades": [
+        {
+          "pick": "Over 210.5 total points",
+          "result": "Loss",
+          "final": "SAS 123–85 GSW (208 total)",
+          "sourceUrl": "https://www.nba.com/game/gsw-vs-sas-0022600040/box-score"
+        },
+        {
+          "pick": "San Antonio Spurs -7.5",
+          "result": "Win",
+          "final": "SAS 123–85 GSW (Spurs by 38)",
+          "sourceUrl": "https://www.nba.com/game/gsw-vs-sas-0022600040/box-score"
+        },
+        {
+          "pick": "Julian Champagnie 3+ made threes",
+          "result": "Loss",
+          "final": "Julian Champagnie: 1 made three",
+          "sourceUrl": "https://www.nba.com/game/gsw-vs-sas-0022600040/box-score"
+        }
+      ],
+      "legRecord": "1-2",
+      "settledAt": "2026-12-15T21:32:00Z",
+      "settlementStatus": "Settled",
+      "settlementSources": [
+        "https://www.nba.com/game/gsw-vs-sas-0022600040/box-score"
+      ],
+      "finalScore": "Over 210.5 total points — Loss: SAS 123–85 GSW (208 total)\nSan Antonio Spurs -7.5 — Win: SAS 123–85 GSW (Spurs by 38)\nJulian Champagnie 3+ made threes — Loss: Julian Champagnie: 1 made three",
+      "profitLoss": "Unknown",
+      "unitProfitLossKnown": false,
+      "settlementNotes": "Ticket lost. Stake not recorded; no unit P/L assigned."
     },
     {
       "id": "nba-20261104-five-leg-spurs-props-suns",
@@ -6973,6 +7416,6 @@
     }
   ],
   "longshots": [],
-  "gradedAt": "2026-11-12T01:25:56.741Z",
-  "updatedAt": "2026-12-06T16:39:55.543093+00:00"
+  "gradedAt": "2026-12-15T21:32:00Z",
+  "updatedAt": "2026-12-15T21:32:00Z"
 }
