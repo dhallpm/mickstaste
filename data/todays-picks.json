@@ -520,7 +520,7 @@
       "overtimeIncluded": true,
       "status": "Pending",
       "sgpGroup": "sf-lac-three-prop",
-      "writeup": "At least 50 receiving yards, including overtime. The boost moved the accepted single from -152 to -139.",
+      "writeup": "Kittle reached 50 receiving yards in 7 of his last 10 games and 9 of 13 this season. The Chargers allow 66 receiving yards per game to opposing tight ends; the boosted -139 ticket lowered the break-even rate to 58.2%. San Francisco's likely run-heavy script is the principal risk.",
       "date": "2026-12-17",
       "eventDate": "2026-12-17",
       "access": "free",
@@ -545,9 +545,83 @@
       "lineNumber": "George Kittle 50+ receiving yards",
       "odds": "-139",
       "prop": "Receiving Yards",
-      "homePreview": "At least 50 receiving yards, including overtime. The boost moved the accepted single from -152 to -139.",
-      "fullAnalysis": "At least 50 receiving yards, including overtime. The boost moved the accepted single from -152 to -139. Confirmed personal single at the ticket price.",
-      "unboostedOdds": "-152"
+      "homePreview": "Kittle reached 50 receiving yards in 7 of his last 10 games and 9 of 13 this season. The Chargers allow 66 receiving yards per game to opposing tight ends; the boosted -139 ticket lowered the break-even rate to 58.2%. San Francisco's likely run-heavy script is the principal risk.",
+      "fullAnalysis": "Why this play / recent form: Kittle's last five receiving totals were 20, 58, 55, 34 and 74 yards (48.2 average). He averaged 55.0 yards over ten games and 55.7 over the season. The 50-yard alternate line is below his ten-game average, but his last five average was below the threshold.\n\nRole, volume & matchup: He averaged 6.6 targets over the last ten games, 5.8 over the last five and 6.3 across 13 games. Los Angeles allows 66 receiving yards per game to opposing tight ends collectively (fourth-most in the positional data), which supports the matchup without implying Kittle will receive all that production. The official game capsule lists San Francisco at 252.2 passing yards per game and the Chargers allowing 227.1.\n\nAvailability & game script: The December 16 injury report lists Chargers safety Derwin James as questionable and linebacker Daiyan Henley out; San Francisco receivers Mike Evans and Deebo Samuel were questionable. Kittle was not listed. San Francisco entered 12–1 versus 2–11 Los Angeles; sustained positive game script may cut pass attempts. Final availability and exact target share are not guaranteed.\n\nMarket / price threshold: The accepted boosted single was -139, versus -152 before the boost (58.2% versus 60.3% break-even). A broader market snapshot listed a 55.5-yard line; that is not the same alternate market and is not evidence of closing-line value. Kittle exceeded 55.5 in six of his last ten. The observed 70% rate at 50 yards is 11.8 percentage points above the ticket's break-even, not a calibrated edge or EV.\n\nCross-check & risks: StatMuse and PPRA agree on the ten-game yardage and target averages; NFL team data and VSiN pregame coverage provide context. Current ELWAY/QBERT or precise defensive coverage projections could not be verified. His most recent game produced 20 yards on four targets; a lopsided score, blocking duties, or other receivers absorbing targets could sink the ticket.\n\nMick's Picks review: Post-ticket pregame-data review (December 17, 2026). No December 17 in-game results were used. This is a confirmed personal ticket, not a newly qualified official Mick's Picks release. Historical hit rates are descriptive, not predictive probabilities; no independently calibrated EV, framework grade, or no-bet cutoff was established.",
+      "unboostedOdds": "-152",
+      "researchMetrics": [
+        {
+          "label": "Last 5 hits",
+          "value": "3/5 (60%)"
+        },
+        {
+          "label": "Last 10 hits",
+          "value": "7/10 (70%)"
+        },
+        {
+          "label": "Season hits",
+          "value": "9/13 (69.2%)"
+        },
+        {
+          "label": "Break-even at -139",
+          "value": "58.2%"
+        }
+      ],
+      "researchSections": [
+        {
+          "title": "Why this play / recent form",
+          "text": "Kittle's last five receiving totals were 20, 58, 55, 34 and 74 yards (48.2 average). He averaged 55.0 yards over ten games and 55.7 over the season. The 50-yard alternate line is below his ten-game average, but his last five average was below the threshold."
+        },
+        {
+          "title": "Role, volume & matchup",
+          "text": "He averaged 6.6 targets over the last ten games, 5.8 over the last five and 6.3 across 13 games. Los Angeles allows 66 receiving yards per game to opposing tight ends collectively (fourth-most in the positional data), which supports the matchup without implying Kittle will receive all that production. The official game capsule lists San Francisco at 252.2 passing yards per game and the Chargers allowing 227.1."
+        },
+        {
+          "title": "Availability & game script",
+          "text": "The December 16 injury report lists Chargers safety Derwin James as questionable and linebacker Daiyan Henley out; San Francisco receivers Mike Evans and Deebo Samuel were questionable. Kittle was not listed. San Francisco entered 12–1 versus 2–11 Los Angeles; sustained positive game script may cut pass attempts. Final availability and exact target share are not guaranteed."
+        },
+        {
+          "title": "Market / price threshold",
+          "text": "The accepted boosted single was -139, versus -152 before the boost (58.2% versus 60.3% break-even). A broader market snapshot listed a 55.5-yard line; that is not the same alternate market and is not evidence of closing-line value. Kittle exceeded 55.5 in six of his last ten. The observed 70% rate at 50 yards is 11.8 percentage points above the ticket's break-even, not a calibrated edge or EV."
+        },
+        {
+          "title": "Cross-check & risks",
+          "text": "StatMuse and PPRA agree on the ten-game yardage and target averages; NFL team data and VSiN pregame coverage provide context. Current ELWAY/QBERT or precise defensive coverage projections could not be verified. His most recent game produced 20 yards on four targets; a lopsided score, blocking duties, or other receivers absorbing targets could sink the ticket."
+        },
+        {
+          "title": "Mick's Picks review",
+          "text": "Post-ticket pregame-data review (December 17, 2026). No December 17 in-game results were used. This is a confirmed personal ticket, not a newly qualified official Mick's Picks release. Historical hit rates are descriptive, not predictive probabilities; no independently calibrated EV, framework grade, or no-bet cutoff was established."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "title": "StatMuse: George Kittle game log",
+          "url": "https://www.statmuse.com/nfl/player/george-kittle-26292/game-log"
+        },
+        {
+          "title": "PPRA: Kittle targets and yardage",
+          "url": "https://pprasports.com/nfl/george-kittle/"
+        },
+        {
+          "title": "Statiq: defense vs. tight ends",
+          "url": "https://www.statiqsports.com/nfl/defense-vs-position/te"
+        },
+        {
+          "title": "NFL Week 15 official game capsules",
+          "url": "https://media.nfl.com/content/dam/communications/football-communications/2026/capsules/Week%2015%20Capsules.pdf#page=1"
+        },
+        {
+          "title": "Chargers official Week 15 injury report",
+          "url": "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15"
+        },
+        {
+          "title": "VSiN Thursday Night Football analysis",
+          "url": "https://vsin.com/nfl/49ers-vs-chargers-predictions-week-15-thursday-night-football-odds-picks-and-player-props/"
+        },
+        {
+          "title": "Betravon market snapshot",
+          "url": "https://www.betravon.com/nfl/games/49ers-vs-chargers-2026-12-17"
+        }
+      ]
     },
     {
       "id": "prop-20261217-njoku-receptions",
@@ -565,7 +639,7 @@
       "overtimeIncluded": true,
       "status": "Pending",
       "sgpGroup": "sf-lac-three-prop",
-      "writeup": "At least three catches, including overtime.",
+      "writeup": "San Francisco allows 6.2 catches per game to opposing tight ends collectively, but Njoku cleared three catches in only 2 of 7 listed games. His shoulder limitation and inconsistent target volume make this the weakest statistical leg of the ticket.",
       "date": "2026-12-17",
       "eventDate": "2026-12-17",
       "access": "free",
@@ -590,8 +664,74 @@
       "lineNumber": "David Njoku 3+ receptions",
       "odds": "-139",
       "prop": "Receptions",
-      "homePreview": "At least three catches, including overtime.",
-      "fullAnalysis": "At least three catches, including overtime. Confirmed personal single at the ticket price."
+      "homePreview": "San Francisco allows 6.2 catches per game to opposing tight ends collectively, but Njoku cleared three catches in only 2 of 7 listed games. His shoulder limitation and inconsistent target volume make this the weakest statistical leg of the ticket.",
+      "fullAnalysis": "Why this play / recent form: The matchup offers a plausible short-area receiving opportunity, but the player log is not strong. StatMuse lists seven entries with 2, 5, 0, 2, 0, 1 and 5 receptions (most recent first); 2/7 reached three catches. The five most recent entries average 1.8 receptions. The official team log confirms 15 catches and 150 receiving yards across his appearances. The November 16 zero-target entry is included in the seven-game denominator; omitting it gives 2/6, still below break-even.\n\nRole, volume & opponent: Njoku recorded 22 targets across the seven listed games, averaging 3.1; the latest five average 2.8. San Francisco permits about 6.2 receptions per game to opposing tight ends as a group (fourth-most in the position table). That volume is shared across receivers, not assigned to Njoku. Los Angeles entered with 173.5 passing yards per game and 46 sacks allowed, limiting dependable drive volume.\n\nAvailability & game script: Njoku was limited in practice with a shoulder issue during the week but had no final game-status designation in the December 16 injury report. That is not confirmation of full snap share. A Chargers deficit may increase short passes, but pressure, drives ending early and competition for targets could prevent three catches.\n\nMarket / price threshold: The confirmed -139 single requires 58.2% break-even. Historical 2/7 (28.6%) and 1/5 (20%) are markedly below this threshold, even though opponent tight-end volume is favorable. There is no independently verified player projection or alternate-market comparison establishing positive expected value.\n\nCross-check & risks: Official team logs, NFL team capsule and StatMuse are consistent on the modest production, with the zero-target game denominator caveat. Exact ELWAY/QBERT ratings and a current target-share forecast could not be verified. Three catches needs both routes and targets to be available; reduced snaps or another tight end drawing passes is the main failure case.\n\nMick's Picks review: Weakest evidence among the five legs. Post-ticket pregame-data review (December 17, 2026). No December 17 in-game results were used. This is a confirmed personal ticket, not a newly qualified official Mick's Picks release. Historical hit rates are descriptive, not predictive probabilities; no independently calibrated EV, framework grade, or no-bet cutoff was established.",
+      "researchMetrics": [
+        {
+          "label": "Last 5 hits",
+          "value": "1/5 (20%)"
+        },
+        {
+          "label": "Season log hits",
+          "value": "2/7 (28.6%)"
+        },
+        {
+          "label": "Season targets/game",
+          "value": "3.1"
+        },
+        {
+          "label": "Break-even at -139",
+          "value": "58.2%"
+        }
+      ],
+      "researchSections": [
+        {
+          "title": "Why this play / recent form",
+          "text": "The matchup offers a plausible short-area receiving opportunity, but the player log is not strong. StatMuse lists seven entries with 2, 5, 0, 2, 0, 1 and 5 receptions (most recent first); 2/7 reached three catches. The five most recent entries average 1.8 receptions. The official team log confirms 15 catches and 150 receiving yards across his appearances. The November 16 zero-target entry is included in the seven-game denominator; omitting it gives 2/6, still below break-even."
+        },
+        {
+          "title": "Role, volume & opponent",
+          "text": "Njoku recorded 22 targets across the seven listed games, averaging 3.1; the latest five average 2.8. San Francisco permits about 6.2 receptions per game to opposing tight ends as a group (fourth-most in the position table). That volume is shared across receivers, not assigned to Njoku. Los Angeles entered with 173.5 passing yards per game and 46 sacks allowed, limiting dependable drive volume."
+        },
+        {
+          "title": "Availability & game script",
+          "text": "Njoku was limited in practice with a shoulder issue during the week but had no final game-status designation in the December 16 injury report. That is not confirmation of full snap share. A Chargers deficit may increase short passes, but pressure, drives ending early and competition for targets could prevent three catches."
+        },
+        {
+          "title": "Market / price threshold",
+          "text": "The confirmed -139 single requires 58.2% break-even. Historical 2/7 (28.6%) and 1/5 (20%) are markedly below this threshold, even though opponent tight-end volume is favorable. There is no independently verified player projection or alternate-market comparison establishing positive expected value."
+        },
+        {
+          "title": "Cross-check & risks",
+          "text": "Official team logs, NFL team capsule and StatMuse are consistent on the modest production, with the zero-target game denominator caveat. Exact ELWAY/QBERT ratings and a current target-share forecast could not be verified. Three catches needs both routes and targets to be available; reduced snaps or another tight end drawing passes is the main failure case."
+        },
+        {
+          "title": "Mick's Picks review",
+          "text": "Weakest evidence among the five legs. Post-ticket pregame-data review (December 17, 2026). No December 17 in-game results were used. This is a confirmed personal ticket, not a newly qualified official Mick's Picks release. Historical hit rates are descriptive, not predictive probabilities; no independently calibrated EV, framework grade, or no-bet cutoff was established."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "title": "StatMuse: David Njoku 2026 game log",
+          "url": "https://www.statmuse.com/nfl/player/david-njoku-26174/game-log?seasonYear=2026"
+        },
+        {
+          "title": "Chargers official David Njoku game log",
+          "url": "https://www.chargers.com/team/players-roster/david-njoku/logs/2026/reg/"
+        },
+        {
+          "title": "Statiq: defense vs. tight ends",
+          "url": "https://www.statiqsports.com/nfl/defense-vs-position/te"
+        },
+        {
+          "title": "Chargers official Week 15 injury report",
+          "url": "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15"
+        },
+        {
+          "title": "NFL Week 15 official game capsules",
+          "url": "https://media.nfl.com/content/dam/communications/football-communications/2026/capsules/Week%2015%20Capsules.pdf#page=1"
+        }
+      ]
     },
     {
       "id": "prop-20261217-maxey-threes",
@@ -609,7 +749,7 @@
       "overtimeIncluded": true,
       "status": "Pending",
       "odds": "-175",
-      "writeup": "Two made 3-pointers or fewer, including overtime.",
+      "writeup": "Maxey stayed under 2.5 made threes in 9 of his last 10 games and all of his last five, averaging 1.1 makes on 5.7 attempts across ten. Statiq's pregame projection was 1.7 makes. The biggest threat is shooting-percentage regression and a higher-volume offensive role.",
       "date": "2026-12-17",
       "eventDate": "2026-12-17",
       "access": "free",
@@ -633,8 +773,78 @@
       "cardTitle": "Tyrese Maxey under 2.5 made 3-pointers",
       "lineNumber": "Tyrese Maxey under 2.5 made 3-pointers",
       "prop": "3-Pointers Made",
-      "homePreview": "Two made 3-pointers or fewer, including overtime.",
-      "fullAnalysis": "Two made 3-pointers or fewer, including overtime. Confirmed personal single at the ticket price."
+      "homePreview": "Maxey stayed under 2.5 made threes in 9 of his last 10 games and all of his last five, averaging 1.1 makes on 5.7 attempts across ten. Statiq's pregame projection was 1.7 makes. The biggest threat is shooting-percentage regression and a higher-volume offensive role.",
+      "fullAnalysis": "Why this play / recent form: Maxey made only two three-pointers on 26 attempts over his last five games (0.4 makes and 5.2 attempts per game). Over ten games he averaged 1.1 makes on 5.7 attempts while playing 33.6 minutes; nine games finished with two or fewer makes. His season average was about 2.0 made threes per game versus 3.1 in the prior season. The short-term conversion rate of 19.3% is unusually low and can rebound.\n\nMatchup & role: Dallas was on the second night of a back-to-back per Philadelphia's official preview. PropsTonight lists Dallas allowing 13.7 team three-pointers per game versus Philadelphia's 11.3 made per game. These are team-level numbers, not a Maxey defender-specific advantage. Maxey averaged 35 points and nine assists across his last three meetings with Dallas, showing high offensive responsibility but not directly predicting his three-point makes.\n\nAvailability & VSiN guide reconciliation: The 2026–27 VSiN baseline (pp. 13, 20, 36) rates Philadelphia 101.5 and Dallas 95; its preseason discussion highlights the Dallas roster and guard availability, and Philadelphia's star workload/usage balance. Treat this as a baseline rather than a current projection. Kyrie Irving's absence and Dallas's short-handed frontcourt affect the game environment; check final injury news before interpreting Maxey's shot volume. Recent actual minutes and attempts supersede preseason usage assumptions.\n\nProjection / market price: Statiq's published pregame mean projection was 1.7 made threes, 0.8 below the 2.5 line. A mean is not an under probability. At the accepted -175, break-even is 63.6%. The last-ten observed under rate is 90%, a descriptive difference of 26.4 percentage points; neither a guaranteed edge nor calibrated EV. A verified season under-hit rate and exact same-market closing price were not available.\n\nRisk and countercase: The leading risk is normal shooting regression from 19.3% over the last ten. At six attempts, three makes can occur with ordinary shooting variance. An increased workload, injury-related shot redistribution, or overtime can also increase the number of attempts. The recent sample and model mean support the under narrative but do not guarantee value at heavy juice.\n\nMick's Picks review: Post-ticket pregame-data review (December 17, 2026). No December 17 in-game results were used. This is a confirmed personal ticket, not a newly qualified official Mick's Picks release. Historical hit rates are descriptive, not predictive probabilities; no independently calibrated EV, framework grade, or no-bet cutoff was established.",
+      "researchMetrics": [
+        {
+          "label": "Last 5 unders",
+          "value": "5/5 (100%)"
+        },
+        {
+          "label": "Last 10 unders",
+          "value": "9/10 (90%)"
+        },
+        {
+          "label": "Projection (made 3s)",
+          "value": "1.7"
+        },
+        {
+          "label": "Break-even at -175",
+          "value": "63.6%"
+        }
+      ],
+      "researchSections": [
+        {
+          "title": "Why this play / recent form",
+          "text": "Maxey made only two three-pointers on 26 attempts over his last five games (0.4 makes and 5.2 attempts per game). Over ten games he averaged 1.1 makes on 5.7 attempts while playing 33.6 minutes; nine games finished with two or fewer makes. His season average was about 2.0 made threes per game versus 3.1 in the prior season. The short-term conversion rate of 19.3% is unusually low and can rebound."
+        },
+        {
+          "title": "Matchup & role",
+          "text": "Dallas was on the second night of a back-to-back per Philadelphia's official preview. PropsTonight lists Dallas allowing 13.7 team three-pointers per game versus Philadelphia's 11.3 made per game. These are team-level numbers, not a Maxey defender-specific advantage. Maxey averaged 35 points and nine assists across his last three meetings with Dallas, showing high offensive responsibility but not directly predicting his three-point makes."
+        },
+        {
+          "title": "Availability & VSiN guide reconciliation",
+          "text": "The 2026–27 VSiN baseline (pp. 13, 20, 36) rates Philadelphia 101.5 and Dallas 95; its preseason discussion highlights the Dallas roster and guard availability, and Philadelphia's star workload/usage balance. Treat this as a baseline rather than a current projection. Kyrie Irving's absence and Dallas's short-handed frontcourt affect the game environment; check final injury news before interpreting Maxey's shot volume. Recent actual minutes and attempts supersede preseason usage assumptions."
+        },
+        {
+          "title": "Projection / market price",
+          "text": "Statiq's published pregame mean projection was 1.7 made threes, 0.8 below the 2.5 line. A mean is not an under probability. At the accepted -175, break-even is 63.6%. The last-ten observed under rate is 90%, a descriptive difference of 26.4 percentage points; neither a guaranteed edge nor calibrated EV. A verified season under-hit rate and exact same-market closing price were not available."
+        },
+        {
+          "title": "Risk and countercase",
+          "text": "The leading risk is normal shooting regression from 19.3% over the last ten. At six attempts, three makes can occur with ordinary shooting variance. An increased workload, injury-related shot redistribution, or overtime can also increase the number of attempts. The recent sample and model mean support the under narrative but do not guarantee value at heavy juice."
+        },
+        {
+          "title": "Mick's Picks review",
+          "text": "Post-ticket pregame-data review (December 17, 2026). No December 17 in-game results were used. This is a confirmed personal ticket, not a newly qualified official Mick's Picks release. Historical hit rates are descriptive, not predictive probabilities; no independently calibrated EV, framework grade, or no-bet cutoff was established."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "title": "StatMuse: Maxey last ten games from three",
+          "url": "https://www.statmuse.com/nba/ask/tyrese-maxey-three-pointers-made-last-10-games"
+        },
+        {
+          "title": "Statyx: Maxey prop trends",
+          "url": "https://statyx.io/nba-props/player/3547254"
+        },
+        {
+          "title": "Statiq: Maxey game logs and projection",
+          "url": "https://www.statiqsports.com/nba/tyrese-maxey/last-10-games"
+        },
+        {
+          "title": "PropsTonight: Dallas at Philadelphia",
+          "url": "https://propstonight.com/nba/games/dal-at-phi-401910131.html"
+        },
+        {
+          "title": "76ers official pregame preview and injuries",
+          "url": "https://www.nba.com/sixers/news/sixers-vs-mavericks-specter-edition-game-preview-injury-report-and-how-to-watch-12-17-2026"
+        },
+        {
+          "title": "NBA official December 17 morning injury report",
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_08_00AM.pdf"
+        }
+      ]
     },
     {
       "id": "prop-20261217-daniels-rebounds",
@@ -652,7 +862,7 @@
       "overtimeIncluded": true,
       "status": "Pending",
       "odds": "-159",
-      "writeup": "At least eight rebounds, including overtime.",
+      "writeup": "Daniels grabbed eight or more rebounds in 7 of his last 10 games and 16 of 25 this season. With Jalen Johnson out, he recorded at least eight in four prior games without Johnson, averaging 12.3. An independent 7.1-rebound projection and Denver's rebounding presence are important counterarguments.",
       "date": "2026-12-17",
       "eventDate": "2026-12-17",
       "access": "free",
@@ -676,8 +886,82 @@
       "cardTitle": "Dyson Daniels 8+ rebounds",
       "lineNumber": "Dyson Daniels 8+ rebounds",
       "prop": "Rebounds",
-      "homePreview": "At least eight rebounds, including overtime.",
-      "fullAnalysis": "At least eight rebounds, including overtime. Confirmed personal single at the ticket price."
+      "homePreview": "Daniels grabbed eight or more rebounds in 7 of his last 10 games and 16 of 25 this season. With Jalen Johnson out, he recorded at least eight in four prior games without Johnson, averaging 12.3. An independent 7.1-rebound projection and Denver's rebounding presence are important counterarguments.",
+      "fullAnalysis": "Why this play / recent form: Daniels' latest five rebound totals were 15, 4, 10, 10 and 7, averaging 9.2. Seven of his last ten reached eight, with approximately 9.2 rebounds and 34.3 minutes per game. His season log shows 16/25 (64%) at eight or more. A secondary chart differed by one rebound in an earlier game (a 0.1 change to the ten-game mean); it does not change the seven-hit count.\n\nRole, injury & opportunity: Jalen Johnson was listed out with an ankle injury in the NBA morning report. Daniels has grabbed 9, 16, 9 and 15 boards in four prior games without Johnson this season, averaging 12.3 boards in 32.4 minutes, including six offensive rebounds per game. That supports greater rebounding involvement, but four games is a small and potentially unrepresentative sample.\n\nMatchup & VSiN guide reconciliation: PropsTonight lists Denver at about 44 opponent rebounds per game; Atlanta allows about 45.3. These are team-level context. Denver has Nikola Jokic contesting defensive and offensive rebounding opportunities. The preseason VSiN baseline (pp. 13, 14, 21) rated Atlanta 99 and Denver 101, describing Atlanta's creation and spacing and Denver's concentrated roster. The December 16 official trade brought Rui Hachimura, Derrick Jones Jr. and Kris Dunn to Denver, so current rotations supersede preseason assumptions; do not rely on an outdated projected lineup.\n\nProjection / market price: FS Roundup's independent player projection was 7.1 rebounds in 33 minutes, below the required eight. At the accepted -159, the break-even rate is 61.4%. The season hit rate is only 2.6 percentage points higher descriptively, versus 70% over ten and 100% in the tiny Johnson-out sample. Those are not calibrated probabilities, and the conflicting projection prevents a confident positive-EV claim.\n\nRisk and countercase: Daniels had only four rebounds in 27 minutes in a recent game. Minutes, foul trouble, shot-miss opportunities, Denver's size and the redistribution of rebounds among teammates are real risks. The Johnson-out split is encouraging but cannot be extrapolated as a certainty. No verified matchup-specific rebound chance projection or closing-line comparison was available.\n\nMick's Picks review: Post-ticket pregame-data review (December 17, 2026). No December 17 in-game results were used. This is a confirmed personal ticket, not a newly qualified official Mick's Picks release. Historical hit rates are descriptive, not predictive probabilities; no independently calibrated EV, framework grade, or no-bet cutoff was established.",
+      "researchMetrics": [
+        {
+          "label": "Last 5 hits",
+          "value": "3/5 (60%)"
+        },
+        {
+          "label": "Last 10 hits",
+          "value": "7/10 (70%)"
+        },
+        {
+          "label": "Without Johnson",
+          "value": "4/4 (100%)"
+        },
+        {
+          "label": "Break-even at -159",
+          "value": "61.4%"
+        }
+      ],
+      "researchSections": [
+        {
+          "title": "Why this play / recent form",
+          "text": "Daniels' latest five rebound totals were 15, 4, 10, 10 and 7, averaging 9.2. Seven of his last ten reached eight, with approximately 9.2 rebounds and 34.3 minutes per game. His season log shows 16/25 (64%) at eight or more. A secondary chart differed by one rebound in an earlier game (a 0.1 change to the ten-game mean); it does not change the seven-hit count."
+        },
+        {
+          "title": "Role, injury & opportunity",
+          "text": "Jalen Johnson was listed out with an ankle injury in the NBA morning report. Daniels has grabbed 9, 16, 9 and 15 boards in four prior games without Johnson this season, averaging 12.3 boards in 32.4 minutes, including six offensive rebounds per game. That supports greater rebounding involvement, but four games is a small and potentially unrepresentative sample."
+        },
+        {
+          "title": "Matchup & VSiN guide reconciliation",
+          "text": "PropsTonight lists Denver at about 44 opponent rebounds per game; Atlanta allows about 45.3. These are team-level context. Denver has Nikola Jokic contesting defensive and offensive rebounding opportunities. The preseason VSiN baseline (pp. 13, 14, 21) rated Atlanta 99 and Denver 101, describing Atlanta's creation and spacing and Denver's concentrated roster. The December 16 official trade brought Rui Hachimura, Derrick Jones Jr. and Kris Dunn to Denver, so current rotations supersede preseason assumptions; do not rely on an outdated projected lineup."
+        },
+        {
+          "title": "Projection / market price",
+          "text": "FS Roundup's independent player projection was 7.1 rebounds in 33 minutes, below the required eight. At the accepted -159, the break-even rate is 61.4%. The season hit rate is only 2.6 percentage points higher descriptively, versus 70% over ten and 100% in the tiny Johnson-out sample. Those are not calibrated probabilities, and the conflicting projection prevents a confident positive-EV claim."
+        },
+        {
+          "title": "Risk and countercase",
+          "text": "Daniels had only four rebounds in 27 minutes in a recent game. Minutes, foul trouble, shot-miss opportunities, Denver's size and the redistribution of rebounds among teammates are real risks. The Johnson-out split is encouraging but cannot be extrapolated as a certainty. No verified matchup-specific rebound chance projection or closing-line comparison was available."
+        },
+        {
+          "title": "Mick's Picks review",
+          "text": "Post-ticket pregame-data review (December 17, 2026). No December 17 in-game results were used. This is a confirmed personal ticket, not a newly qualified official Mick's Picks release. Historical hit rates are descriptive, not predictive probabilities; no independently calibrated EV, framework grade, or no-bet cutoff was established."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "title": "StatMuse: Daniels without Jalen Johnson",
+          "url": "https://www.statmuse.com/nba/ask/dyson-daniels-stats-without-jalen-johnson-this-year"
+        },
+        {
+          "title": "StatMuse: Daniels last ten rebounding games",
+          "url": "https://www.statmuse.com/nba/ask/dyson-daniels-rebounds-last-10-games"
+        },
+        {
+          "title": "PropsTonight: Atlanta at Denver",
+          "url": "https://propstonight.com/nba/games/atl-at-den-401910132.html"
+        },
+        {
+          "title": "FS Roundup: Daniels projection",
+          "url": "https://www.fsroundup.com/nba-player/dyson-daniels"
+        },
+        {
+          "title": "NBA official December 17 morning injury report",
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_08_00AM.pdf"
+        },
+        {
+          "title": "Denver official December 16 roster trade",
+          "url": "https://www.nba.com/nuggets/news/nuggets-acquire-rui-hachimura-derrick-jones-jr-and-kris-dunn"
+        },
+        {
+          "title": "VSiN December 17 NBA analysis",
+          "url": "https://vsin.com/nba/nba-predictions-today-best-bets-and-player-props-for-thursday-december-17/"
+        }
+      ]
     },
     {
       "date": "2026-12-16",
@@ -1954,9 +2238,147 @@
           ]
         }
       ],
-      "writeup": "Five-leg NFL/NBA parlay. The three 49ers–Chargers legs are bundled at +290. The full ticket price is cropped out of the receipt.",
-      "homePreview": "Five-leg NFL/NBA parlay. The three 49ers–Chargers legs are bundled at +290. The full ticket price is cropped out of the receipt.",
-      "fullAnalysis": "Five-leg NFL/NBA parlay. The three 49ers–Chargers legs are bundled at +290. The full ticket price is cropped out of the receipt. McCaffrey appears only on the parlay; the other four selections also have confirmed single receipts."
+      "writeup": "The five-leg ticket combines three NFL same-game legs (+290 as a group) with two NBA props. Maxey's recent under record and McCaffrey's touchdown frequency are strong descriptive signals; Njoku is the main weak link. The complete receipt price is cropped, so overall break-even and EV cannot be determined.",
+      "homePreview": "The five-leg ticket combines three NFL same-game legs (+290 as a group) with two NBA props. Maxey's recent under record and McCaffrey's touchdown frequency are strong descriptive signals; Njoku is the main weak link. The complete receipt price is cropped, so overall break-even and EV cannot be determined.",
+      "fullAnalysis": "Leg 1 — George Kittle 50+ receiving yards: Reached 50 in 7/10 and 9/13; averaged 55.0 yards and 6.6 targets over ten. Los Angeles permits 66 TE receiving yards per game collectively. San Francisco controlling the score may limit passing volume. The -139 boosted price belongs to the confirmed single, not the parlay leg.\n\nLeg 2 — David Njoku 3+ receptions: Reached three catches in 2/7 listed games and 1/5 most recently. San Francisco allows 6.2 tight-end catches per game collectively, but Njoku's 3.1 targets per listed game and shoulder-limited practice make him the weakest leg. A trailing Chargers passing script is the plausible positive factor; the group requires all three NFL selections to connect.\n\nLeg 3 — Christian McCaffrey anytime touchdown: NFL's official game log shows a rushing or receiving touchdown in 9/10 recent games, 4/5 most recent, and 11/13 this season. His last five averaged 17.6 combined rushing attempts and receptions. San Francisco entered averaging 30.5 points per game against a Chargers defense allowing 26.1 points and 118.3 rushing yards. A likely favorable game script supports scoring opportunities, but another scorer, red-zone variance, or reduced late-game touches can keep him out of the end zone. His separate receipt price is unknown; he appears only in this parlay.\n\nLeg 4 — Tyrese Maxey under 2.5 made threes: Nine of ten and five of five recent games stayed under; 1.1 makes on 5.7 attempts in ten, and Statiq projected 1.7 makes. Dallas's back-to-back and personnel context were checked against Philadelphia's official preview and the VSiN preseason guide (pp. 13, 20, 36). Risk: his 19.3% recent conversion rate can regress upward or he can gain attempts.\n\nLeg 5 — Dyson Daniels 8+ rebounds: Seven of ten and 16/25 season games hit. Johnson's absence was confirmed in the NBA morning injury report; Daniels reached eight in four prior Johnson-out games, averaging 12.3. FS Roundup projects only 7.1 rebounds. Denver's trade changes the preseason VSiN guide baseline (pp. 13, 14, 21); minutes, role and opposing size keep this uncertain.\n\nCorrelation, market & risk: The NFL same-game combination was accepted at +290, requiring 25.6% joint break-even. A San Francisco lead can favor McCaffrey and short trailing-game targets to Njoku, but may reduce Kittle's pass opportunities. NFL leg outcomes are correlated; do not multiply individual historical hit rates to estimate parlay probability. The NBA legs occur in two different games, not guaranteed independence. Four legs also appear on confirmed singles, concentrating exposure in the same outcomes. The overall parlay receipt price is cropped, so no full-ticket break-even, projected payout or EV can be calculated.\n\nMick's Picks review: The strongest descriptive signals are Maxey and McCaffrey; Njoku has the least supporting player-level data, and Daniels has a below-line external projection. Post-ticket pregame-data review (December 17, 2026). No December 17 in-game results were used. This is a confirmed personal ticket, not a newly qualified official Mick's Picks release. Historical hit rates are descriptive, not predictive probabilities; no independently calibrated EV, framework grade, or no-bet cutoff was established.",
+      "researchMetrics": [
+        {
+          "label": "NFL same-game group",
+          "value": "+290"
+        },
+        {
+          "label": "NFL group break-even",
+          "value": "25.6%"
+        },
+        {
+          "label": "Overall ticket price",
+          "value": "Not visible"
+        },
+        {
+          "label": "Ticket structure",
+          "value": "5 legs / 3 games"
+        }
+      ],
+      "researchSections": [
+        {
+          "title": "Leg 1 — George Kittle 50+ receiving yards",
+          "text": "Reached 50 in 7/10 and 9/13; averaged 55.0 yards and 6.6 targets over ten. Los Angeles permits 66 TE receiving yards per game collectively. San Francisco controlling the score may limit passing volume. The -139 boosted price belongs to the confirmed single, not the parlay leg."
+        },
+        {
+          "title": "Leg 2 — David Njoku 3+ receptions",
+          "text": "Reached three catches in 2/7 listed games and 1/5 most recently. San Francisco allows 6.2 tight-end catches per game collectively, but Njoku's 3.1 targets per listed game and shoulder-limited practice make him the weakest leg. A trailing Chargers passing script is the plausible positive factor; the group requires all three NFL selections to connect."
+        },
+        {
+          "title": "Leg 3 — Christian McCaffrey anytime touchdown",
+          "text": "NFL's official game log shows a rushing or receiving touchdown in 9/10 recent games, 4/5 most recent, and 11/13 this season. His last five averaged 17.6 combined rushing attempts and receptions. San Francisco entered averaging 30.5 points per game against a Chargers defense allowing 26.1 points and 118.3 rushing yards. A likely favorable game script supports scoring opportunities, but another scorer, red-zone variance, or reduced late-game touches can keep him out of the end zone. His separate receipt price is unknown; he appears only in this parlay."
+        },
+        {
+          "title": "Leg 4 — Tyrese Maxey under 2.5 made threes",
+          "text": "Nine of ten and five of five recent games stayed under; 1.1 makes on 5.7 attempts in ten, and Statiq projected 1.7 makes. Dallas's back-to-back and personnel context were checked against Philadelphia's official preview and the VSiN preseason guide (pp. 13, 20, 36). Risk: his 19.3% recent conversion rate can regress upward or he can gain attempts."
+        },
+        {
+          "title": "Leg 5 — Dyson Daniels 8+ rebounds",
+          "text": "Seven of ten and 16/25 season games hit. Johnson's absence was confirmed in the NBA morning injury report; Daniels reached eight in four prior Johnson-out games, averaging 12.3. FS Roundup projects only 7.1 rebounds. Denver's trade changes the preseason VSiN guide baseline (pp. 13, 14, 21); minutes, role and opposing size keep this uncertain."
+        },
+        {
+          "title": "Correlation, market & risk",
+          "text": "The NFL same-game combination was accepted at +290, requiring 25.6% joint break-even. A San Francisco lead can favor McCaffrey and short trailing-game targets to Njoku, but may reduce Kittle's pass opportunities. NFL leg outcomes are correlated; do not multiply individual historical hit rates to estimate parlay probability. The NBA legs occur in two different games, not guaranteed independence. Four legs also appear on confirmed singles, concentrating exposure in the same outcomes. The overall parlay receipt price is cropped, so no full-ticket break-even, projected payout or EV can be calculated."
+        },
+        {
+          "title": "Mick's Picks review",
+          "text": "The strongest descriptive signals are Maxey and McCaffrey; Njoku has the least supporting player-level data, and Daniels has a below-line external projection. Post-ticket pregame-data review (December 17, 2026). No December 17 in-game results were used. This is a confirmed personal ticket, not a newly qualified official Mick's Picks release. Historical hit rates are descriptive, not predictive probabilities; no independently calibrated EV, framework grade, or no-bet cutoff was established."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "title": "StatMuse: George Kittle game log",
+          "url": "https://www.statmuse.com/nfl/player/george-kittle-26292/game-log"
+        },
+        {
+          "title": "PPRA: Kittle targets and yardage",
+          "url": "https://pprasports.com/nfl/george-kittle/"
+        },
+        {
+          "title": "Statiq: defense vs. tight ends",
+          "url": "https://www.statiqsports.com/nfl/defense-vs-position/te"
+        },
+        {
+          "title": "NFL Week 15 official game capsules",
+          "url": "https://media.nfl.com/content/dam/communications/football-communications/2026/capsules/Week%2015%20Capsules.pdf#page=1"
+        },
+        {
+          "title": "Chargers official Week 15 injury report",
+          "url": "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15"
+        },
+        {
+          "title": "VSiN Thursday Night Football analysis",
+          "url": "https://vsin.com/nfl/49ers-vs-chargers-predictions-week-15-thursday-night-football-odds-picks-and-player-props/"
+        },
+        {
+          "title": "Betravon market snapshot",
+          "url": "https://www.betravon.com/nfl/games/49ers-vs-chargers-2026-12-17"
+        },
+        {
+          "title": "StatMuse: David Njoku 2026 game log",
+          "url": "https://www.statmuse.com/nfl/player/david-njoku-26174/game-log?seasonYear=2026"
+        },
+        {
+          "title": "Chargers official David Njoku game log",
+          "url": "https://www.chargers.com/team/players-roster/david-njoku/logs/2026/reg/"
+        },
+        {
+          "title": "NFL official Christian McCaffrey 2026 game log",
+          "url": "https://www.nfl.com/players/christian-mccaffrey/stats/logs/2026/"
+        },
+        {
+          "title": "StatMuse: Maxey last ten games from three",
+          "url": "https://www.statmuse.com/nba/ask/tyrese-maxey-three-pointers-made-last-10-games"
+        },
+        {
+          "title": "Statyx: Maxey prop trends",
+          "url": "https://statyx.io/nba-props/player/3547254"
+        },
+        {
+          "title": "Statiq: Maxey game logs and projection",
+          "url": "https://www.statiqsports.com/nba/tyrese-maxey/last-10-games"
+        },
+        {
+          "title": "PropsTonight: Dallas at Philadelphia",
+          "url": "https://propstonight.com/nba/games/dal-at-phi-401910131.html"
+        },
+        {
+          "title": "76ers official pregame preview and injuries",
+          "url": "https://www.nba.com/sixers/news/sixers-vs-mavericks-specter-edition-game-preview-injury-report-and-how-to-watch-12-17-2026"
+        },
+        {
+          "title": "NBA official December 17 morning injury report",
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_08_00AM.pdf"
+        },
+        {
+          "title": "StatMuse: Daniels without Jalen Johnson",
+          "url": "https://www.statmuse.com/nba/ask/dyson-daniels-stats-without-jalen-johnson-this-year"
+        },
+        {
+          "title": "StatMuse: Daniels last ten rebounding games",
+          "url": "https://www.statmuse.com/nba/ask/dyson-daniels-rebounds-last-10-games"
+        },
+        {
+          "title": "PropsTonight: Atlanta at Denver",
+          "url": "https://propstonight.com/nba/games/atl-at-den-401910132.html"
+        },
+        {
+          "title": "FS Roundup: Daniels projection",
+          "url": "https://www.fsroundup.com/nba-player/dyson-daniels"
+        },
+        {
+          "title": "Denver official December 16 roster trade",
+          "url": "https://www.nba.com/nuggets/news/nuggets-acquire-rui-hachimura-derrick-jones-jr-and-kris-dunn"
+        },
+        {
+          "title": "VSiN December 17 NBA analysis",
+          "url": "https://vsin.com/nba/nba-predictions-today-best-bets-and-player-props-for-thursday-december-17/"
+        }
+      ]
     },
     {
       "date": "2026-12-16",
