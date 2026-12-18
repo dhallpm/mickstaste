@@ -83,3 +83,9 @@ Micks Picks is a sports betting analysis framework focused on identifying value,
 ## Required NBA guide resource - October 20, 2026
 
 Every NBA pick/leg must cross-reference `micks-framework/current/nba-2026-27-vsin-reference.md/.json` (user-supplied 2026-27 VSiN NBA guide, 44 pages). Record relevant PDF pages, specific baseline, current verification sources/time, freshness, influence and strongest countercase in `NBA Guide Check`. No release with missing reconciliation or unresolved material conflict. Current data outrank guide assumptions. The source remains one VSiN family; no bonus points, changed scoring weights or new standalone probability/EV prerequisite.
+
+## Public writeup editorial standard
+
+- Public cards and home previews are editorial analysis for readers, not transcription notes. Never discuss screenshots, receipt crops, image visibility, input processing, private wager details, missing fields, publishing requests, or internal verification workflow in customer-facing copy.
+- Publish verified odds only, with the market scope clearly labeled (e.g., same-game group odds are not the full parlay price). Omit unknown odds, model scores, probabilities and EV from public metrics rather than showing placeholders or explaining why an input is unavailable. Keep source verification and official-record flags separate from reader-facing text.
+- Include meaningful recent form, matchup, role/availability, price context where verified, strongest countercase and linked sources. Finish with a concise analytical takeaway, not an internal workflow note; do not transform personal tickets into official recommendations or invent numbers.
