@@ -2,7 +2,7 @@
   "success": true,
   "source": "published-active-card-static",
   "sourceOfTruth": "Micks Picks publish data",
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "totalExposure": 0,
   "free": [
     {
@@ -505,6 +505,98 @@
   "vipVault": [],
   "props": [
     {
+      "id": "nba-20261218-towns-rebounds",
+      "player": "Karl-Anthony Towns",
+      "prop": "Rebounds",
+      "line": 12,
+      "odds": "-175",
+      "game": "New York Knicks at Washington Wizards",
+      "startTime": "7:00 PM ET",
+      "commenceTime": "2026-12-19T00:00:00Z",
+      "sourceLinks": [
+        {
+          "title": "Towns game log",
+          "url": "https://www.statmuse.com/nba/player/karl-anthony-towns-9289/game-log"
+        },
+        {
+          "title": "December 16 final box",
+          "url": "https://statsdmz.nba.com/pdfs/20261216/20261216_NYKNOP.pdf#page=1"
+        }
+      ],
+      "date": "2026-12-18",
+      "eventDate": "2026-12-18",
+      "access": "free",
+      "sport": "NBA",
+      "league": "NBA",
+      "sportsbook": "BetRivers Delaware",
+      "section": "Props Lab",
+      "status": "In Progress",
+      "Status": "In Progress",
+      "releaseStatus": "Previously Placed Ticket",
+      "publishedSelection": true,
+      "betPlaced": true,
+      "userConfirmedTicket": true,
+      "officialBet": "No",
+      "excludeFromRecord": true,
+      "hideWagerAmounts": true,
+      "cardTitle": "Karl-Anthony Towns 12+ rebounds",
+      "pick": "Karl-Anthony Towns 12+ rebounds",
+      "lineNumber": "Karl-Anthony Towns 12+ rebounds",
+      "market": "Player Rebounds",
+      "type": "Player Prop",
+      "writeup": "Towns needs 12 rebounds. He pulled down 13 against Washington on December 6 and 11 against New Orleans on December 16, illustrating how little room the line leaves.",
+      "homePreview": "Towns needs 12 rebounds. He pulled down 13 against Washington on December 6 and 11 against New Orleans on December 16, illustrating how little room the line leaves.",
+      "fullAnalysis": "Why this line: Twelve total rebounds clears the ticket; overtime counts. Towns had 13 in the December 6 meeting with Washington, 13 at Houston on December 14 and 11 at New Orleans on December 16. The Washington result is directly relevant, but one rebound separated that outcome from the line.\n\nPrice and risk: The accepted -175 implies a 63.6% break-even rate. The number leaves little room for fewer minutes, foul trouble or teammates collecting more of the available rebounds. These game logs show how the bet can hit; they do not establish a probability above the price.\n\nTicket status: Previously placed single, posted after tipoff. Price shown is the accepted ticket price.",
+      "showFullAnalysis": true,
+      "expandableAnalysis": true,
+      "updatedAt": "2026-12-19T01:03:18.092Z",
+      "sourceVerification": "BetRivers Delaware receipt and linked game logs."
+    },
+    {
+      "id": "nba-20261218-ball-assists",
+      "player": "LaMelo Ball",
+      "prop": "Assists",
+      "line": 7,
+      "odds": "-137",
+      "game": "Los Angeles Lakers at Minnesota Timberwolves",
+      "startTime": "8:00 PM ET",
+      "commenceTime": "2026-12-19T01:00:00Z",
+      "sourceLinks": [
+        {
+          "title": "Ball game log",
+          "url": "https://www.statmuse.com/nba/player/lamelo-ball-10224/game-log"
+        }
+      ],
+      "date": "2026-12-18",
+      "eventDate": "2026-12-18",
+      "access": "free",
+      "sport": "NBA",
+      "league": "NBA",
+      "sportsbook": "BetRivers Delaware",
+      "section": "Props Lab",
+      "status": "In Progress",
+      "Status": "In Progress",
+      "releaseStatus": "Previously Placed Ticket",
+      "publishedSelection": true,
+      "betPlaced": true,
+      "userConfirmedTicket": true,
+      "officialBet": "No",
+      "excludeFromRecord": true,
+      "hideWagerAmounts": true,
+      "cardTitle": "LaMelo Ball 7+ assists",
+      "pick": "LaMelo Ball 7+ assists",
+      "lineNumber": "LaMelo Ball 7+ assists",
+      "market": "Player Assists",
+      "type": "Player Prop",
+      "writeup": "Ball needs seven assists. He had 17 in the December 16 meeting with the Lakers and seven against Utah on December 14. His minutes and teammates’ shot conversion are the main variables.",
+      "homePreview": "Ball needs seven assists. He had 17 in the December 16 meeting with the Lakers and seven against Utah on December 14. His minutes and teammates’ shot conversion are the main variables.",
+      "fullAnalysis": "Why this line: Seven assists gets there; overtime counts. Ball had 17 assists in 39 minutes against these Lakers on December 16, and seven in 30 minutes against Utah on December 14. The rematch shows a path to the threshold through his playmaking.\n\nPrice and risk: The accepted -137 implies a 57.8% break-even rate. The 17-assist game is one matchup result and should not be treated as a projection. The over can still miss if his workload drops or teammates don’t convert the looks he creates.\n\nTicket status: Previously placed single, posted after tipoff. Price shown is the accepted ticket price.",
+      "showFullAnalysis": true,
+      "expandableAnalysis": true,
+      "updatedAt": "2026-12-19T01:03:18.092Z",
+      "sourceVerification": "BetRivers Delaware receipt and linked game logs."
+    },
+    {
       "id": "prop-20261217-kittle-yards",
       "rank": 1,
       "pick": "George Kittle 50+ receiving yards",
@@ -518,14 +610,14 @@
       "line": 50,
       "period": "full-game",
       "overtimeIncluded": true,
-      "status": "Pending",
+      "status": "Graded",
       "sgpGroup": "sf-lac-three-prop",
       "writeup": "Kittle reached 50 receiving yards in 7 of his last 10 games and 9 of 13 this season. The Chargers allow 66 receiving yards per game to opposing tight ends; the boosted -139 ticket lowered the break-even rate to 58.2%. San Francisco's likely run-heavy script is the principal risk.",
       "date": "2026-12-17",
       "eventDate": "2026-12-17",
       "access": "free",
       "sportsbook": "BetRivers Delaware",
-      "Status": "Pending",
+      "Status": "Graded",
       "releaseStatus": "User Selected / Posted Ticket",
       "publishedSelection": true,
       "betPlaced": true,
@@ -535,7 +627,7 @@
       "hideWagerAmounts": true,
       "showFullAnalysis": true,
       "expandableAnalysis": true,
-      "updatedAt": "2026-12-17T22:53:21.151Z",
+      "updatedAt": "2026-12-19T01:03:18.092Z",
       "sourceVerification": "User-supplied BetRivers Delaware receipts, December 17.",
       "recordScope": "Confirmed personal ticket; excluded from the official unit record.",
       "league": "NFL",
@@ -621,7 +713,19 @@
           "title": "Betravon market snapshot",
           "url": "https://www.betravon.com/nfl/games/49ers-vs-chargers-2026-12-17"
         }
-      ]
+      ],
+      "result": "Loss",
+      "Result": "Loss",
+      "outcome": "Loss",
+      "finalScore": "38 receiving yards",
+      "settlementStatus": "Settled",
+      "settledAt": "2026-12-19T01:03:18.092Z",
+      "settlementSources": [
+        "https://www.footballdb.com/games/boxscore/san-francisco-49ers-vs-los-angeles-chargers-2026121701"
+      ],
+      "settlementNotes": "Graded at the accepted line from the final box score. Personal ticket excluded from the official unit record.",
+      "profitLoss": "—",
+      "unitProfitLossKnown": false
     },
     {
       "id": "prop-20261217-njoku-receptions",
@@ -637,14 +741,14 @@
       "line": 3,
       "period": "full-game",
       "overtimeIncluded": true,
-      "status": "Pending",
+      "status": "Graded",
       "sgpGroup": "sf-lac-three-prop",
       "writeup": "San Francisco allows 6.2 catches per game to opposing tight ends collectively, but Njoku cleared three catches in only 2 of 7 listed games. His shoulder limitation and inconsistent target volume make this the weakest statistical leg of the ticket.",
       "date": "2026-12-17",
       "eventDate": "2026-12-17",
       "access": "free",
       "sportsbook": "BetRivers Delaware",
-      "Status": "Pending",
+      "Status": "Graded",
       "releaseStatus": "User Selected / Posted Ticket",
       "publishedSelection": true,
       "betPlaced": true,
@@ -654,7 +758,7 @@
       "hideWagerAmounts": true,
       "showFullAnalysis": true,
       "expandableAnalysis": true,
-      "updatedAt": "2026-12-17T22:53:21.151Z",
+      "updatedAt": "2026-12-19T01:03:18.092Z",
       "sourceVerification": "User-supplied BetRivers Delaware receipts, December 17.",
       "recordScope": "Confirmed personal ticket; excluded from the official unit record.",
       "league": "NFL",
@@ -731,7 +835,19 @@
           "title": "NFL Week 15 official game capsules",
           "url": "https://media.nfl.com/content/dam/communications/football-communications/2026/capsules/Week%2015%20Capsules.pdf#page=1"
         }
-      ]
+      ],
+      "result": "Win",
+      "Result": "Win",
+      "outcome": "Win",
+      "finalScore": "4 receptions",
+      "settlementStatus": "Settled",
+      "settledAt": "2026-12-19T01:03:18.092Z",
+      "settlementSources": [
+        "https://www.footballdb.com/games/boxscore/san-francisco-49ers-vs-los-angeles-chargers-2026121701"
+      ],
+      "settlementNotes": "Graded at the accepted line from the final box score. Personal ticket excluded from the official unit record.",
+      "profitLoss": "—",
+      "unitProfitLossKnown": false
     },
     {
       "id": "prop-20261217-maxey-threes",
@@ -747,14 +863,14 @@
       "line": 2.5,
       "period": "full-game",
       "overtimeIncluded": true,
-      "status": "Pending",
+      "status": "Graded",
       "odds": "-175",
       "writeup": "Maxey stayed under 2.5 made threes in 9 of his last 10 games and all of his last five, averaging 1.1 makes on 5.7 attempts across ten. Statiq's pregame projection was 1.7 makes. The biggest threat is shooting-percentage regression and a higher-volume offensive role.",
       "date": "2026-12-17",
       "eventDate": "2026-12-17",
       "access": "free",
       "sportsbook": "BetRivers Delaware",
-      "Status": "Pending",
+      "Status": "Graded",
       "releaseStatus": "User Selected / Posted Ticket",
       "publishedSelection": true,
       "betPlaced": true,
@@ -764,7 +880,7 @@
       "hideWagerAmounts": true,
       "showFullAnalysis": true,
       "expandableAnalysis": true,
-      "updatedAt": "2026-12-17T22:53:21.151Z",
+      "updatedAt": "2026-12-19T01:03:18.092Z",
       "sourceVerification": "User-supplied BetRivers Delaware receipts, December 17.",
       "recordScope": "Confirmed personal ticket; excluded from the official unit record.",
       "league": "NBA",
@@ -844,7 +960,19 @@
           "title": "NBA official December 17 morning injury report",
           "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_08_00AM.pdf"
         }
-      ]
+      ],
+      "result": "Loss",
+      "Result": "Loss",
+      "outcome": "Loss",
+      "finalScore": "5 made 3-pointers",
+      "settlementStatus": "Settled",
+      "settledAt": "2026-12-19T01:03:18.092Z",
+      "settlementSources": [
+        "https://www.basketball-reference.com/players/m/maxeyty01.html"
+      ],
+      "settlementNotes": "Graded at the accepted line from the final box score. Personal ticket excluded from the official unit record.",
+      "profitLoss": "—",
+      "unitProfitLossKnown": false
     },
     {
       "id": "prop-20261217-daniels-rebounds",
@@ -860,14 +988,14 @@
       "line": 8,
       "period": "full-game",
       "overtimeIncluded": true,
-      "status": "Pending",
+      "status": "Graded",
       "odds": "-159",
       "writeup": "Daniels grabbed eight or more rebounds in 7 of his last 10 games and 16 of 25 this season. With Jalen Johnson out, he recorded at least eight in four prior games without Johnson, averaging 12.3. An independent 7.1-rebound projection and Denver's rebounding presence are important counterarguments.",
       "date": "2026-12-17",
       "eventDate": "2026-12-17",
       "access": "free",
       "sportsbook": "BetRivers Delaware",
-      "Status": "Pending",
+      "Status": "Graded",
       "releaseStatus": "User Selected / Posted Ticket",
       "publishedSelection": true,
       "betPlaced": true,
@@ -877,7 +1005,7 @@
       "hideWagerAmounts": true,
       "showFullAnalysis": true,
       "expandableAnalysis": true,
-      "updatedAt": "2026-12-17T22:53:21.151Z",
+      "updatedAt": "2026-12-19T01:03:18.092Z",
       "sourceVerification": "User-supplied BetRivers Delaware receipts, December 17.",
       "recordScope": "Confirmed personal ticket; excluded from the official unit record.",
       "league": "NBA",
@@ -961,7 +1089,19 @@
           "title": "VSiN December 17 NBA analysis",
           "url": "https://vsin.com/nba/nba-predictions-today-best-bets-and-player-props-for-thursday-december-17/"
         }
-      ]
+      ],
+      "result": "Win",
+      "Result": "Win",
+      "outcome": "Win",
+      "finalScore": "11 rebounds",
+      "settlementStatus": "Settled",
+      "settledAt": "2026-12-19T01:03:18.092Z",
+      "settlementSources": [
+        "https://statsdmz.nba.com/pdfs/20261217/20261217_ATLDEN_book.pdf#page=1"
+      ],
+      "settlementNotes": "Graded at the accepted line from the final box score. Personal ticket excluded from the official unit record.",
+      "profitLoss": "—",
+      "unitProfitLossKnown": false
     },
     {
       "date": "2026-12-16",
@@ -2013,8 +2153,8 @@
       "eventDate": "2026-12-17",
       "access": "free",
       "sportsbook": "BetRivers Delaware",
-      "status": "Pending",
-      "Status": "Pending",
+      "status": "Graded",
+      "Status": "Graded",
       "releaseStatus": "User Selected / Posted Ticket",
       "publishedSelection": true,
       "betPlaced": true,
@@ -2024,7 +2164,7 @@
       "hideWagerAmounts": true,
       "showFullAnalysis": true,
       "expandableAnalysis": true,
-      "updatedAt": "2026-12-17T22:53:21.151Z",
+      "updatedAt": "2026-12-19T01:03:18.092Z",
       "sourceVerification": "User-supplied BetRivers Delaware receipts, December 17.",
       "recordScope": "Confirmed personal ticket; excluded from the official unit record.",
       "id": "20261217-five-leg-nfl-nba-parlay",
@@ -2054,9 +2194,10 @@
           "line": 50,
           "period": "full-game",
           "overtimeIncluded": true,
-          "status": "Pending",
+          "status": "Graded",
           "sgpGroup": "sf-lac-three-prop",
-          "writeup": "At least 50 receiving yards, including overtime. The boost moved the accepted single from -152 to -139."
+          "writeup": "At least 50 receiving yards, including overtime. The boost moved the accepted single from -152 to -139.",
+          "result": "Loss"
         },
         {
           "id": "20261217-njoku-receptions",
@@ -2072,9 +2213,10 @@
           "line": 3,
           "period": "full-game",
           "overtimeIncluded": true,
-          "status": "Pending",
+          "status": "Graded",
           "sgpGroup": "sf-lac-three-prop",
-          "writeup": "At least three catches, including overtime."
+          "writeup": "At least three catches, including overtime.",
+          "result": "Win"
         },
         {
           "id": "20261217-mccaffrey-td",
@@ -2090,9 +2232,10 @@
           "line": 1,
           "period": "full-game",
           "overtimeIncluded": true,
-          "status": "Pending",
+          "status": "Graded",
           "sgpGroup": "sf-lac-three-prop",
-          "writeup": "McCaffrey must score a touchdown. This selection is shown only in the same-game group."
+          "writeup": "McCaffrey must score a touchdown. This selection is shown only in the same-game group.",
+          "result": "Win"
         },
         {
           "id": "20261217-maxey-threes",
@@ -2108,9 +2251,10 @@
           "line": 2.5,
           "period": "full-game",
           "overtimeIncluded": true,
-          "status": "Pending",
+          "status": "Graded",
           "odds": "-175",
-          "writeup": "Two made 3-pointers or fewer, including overtime."
+          "writeup": "Two made 3-pointers or fewer, including overtime.",
+          "result": "Loss"
         },
         {
           "id": "20261217-daniels-rebounds",
@@ -2126,9 +2270,10 @@
           "line": 8,
           "period": "full-game",
           "overtimeIncluded": true,
-          "status": "Pending",
+          "status": "Graded",
           "odds": "-159",
-          "writeup": "At least eight rebounds, including overtime."
+          "writeup": "At least eight rebounds, including overtime.",
+          "result": "Win"
         }
       ],
       "legSelections": [
@@ -2146,9 +2291,10 @@
           "line": 50,
           "period": "full-game",
           "overtimeIncluded": true,
-          "status": "Pending",
+          "status": "Graded",
           "sgpGroup": "sf-lac-three-prop",
-          "writeup": "At least 50 receiving yards, including overtime. The boost moved the accepted single from -152 to -139."
+          "writeup": "At least 50 receiving yards, including overtime. The boost moved the accepted single from -152 to -139.",
+          "result": "Loss"
         },
         {
           "id": "20261217-njoku-receptions",
@@ -2164,9 +2310,10 @@
           "line": 3,
           "period": "full-game",
           "overtimeIncluded": true,
-          "status": "Pending",
+          "status": "Graded",
           "sgpGroup": "sf-lac-three-prop",
-          "writeup": "At least three catches, including overtime."
+          "writeup": "At least three catches, including overtime.",
+          "result": "Win"
         },
         {
           "id": "20261217-mccaffrey-td",
@@ -2182,9 +2329,10 @@
           "line": 1,
           "period": "full-game",
           "overtimeIncluded": true,
-          "status": "Pending",
+          "status": "Graded",
           "sgpGroup": "sf-lac-three-prop",
-          "writeup": "McCaffrey must score a touchdown. This selection is shown only in the same-game group."
+          "writeup": "McCaffrey must score a touchdown. This selection is shown only in the same-game group.",
+          "result": "Win"
         },
         {
           "id": "20261217-maxey-threes",
@@ -2200,9 +2348,10 @@
           "line": 2.5,
           "period": "full-game",
           "overtimeIncluded": true,
-          "status": "Pending",
+          "status": "Graded",
           "odds": "-175",
-          "writeup": "Two made 3-pointers or fewer, including overtime."
+          "writeup": "Two made 3-pointers or fewer, including overtime.",
+          "result": "Loss"
         },
         {
           "id": "20261217-daniels-rebounds",
@@ -2218,9 +2367,10 @@
           "line": 8,
           "period": "full-game",
           "overtimeIncluded": true,
-          "status": "Pending",
+          "status": "Graded",
           "odds": "-159",
-          "writeup": "At least eight rebounds, including overtime."
+          "writeup": "At least eight rebounds, including overtime.",
+          "result": "Win"
         }
       ],
       "legCount": 5,
@@ -2378,7 +2528,54 @@
           "title": "VSiN December 17 NBA analysis",
           "url": "https://vsin.com/nba/nba-predictions-today-best-bets-and-player-props-for-thursday-december-17/"
         }
-      ]
+      ],
+      "legGrades": [
+        {
+          "pick": "George Kittle 50+ receiving yards",
+          "result": "Loss",
+          "final": "38 receiving yards",
+          "sourceUrl": "https://www.footballdb.com/games/boxscore/san-francisco-49ers-vs-los-angeles-chargers-2026121701"
+        },
+        {
+          "pick": "David Njoku 3+ receptions",
+          "result": "Win",
+          "final": "4 receptions",
+          "sourceUrl": "https://www.footballdb.com/games/boxscore/san-francisco-49ers-vs-los-angeles-chargers-2026121701"
+        },
+        {
+          "pick": "Christian McCaffrey anytime touchdown scorer",
+          "result": "Win",
+          "final": "50-yard receiving touchdown",
+          "sourceUrl": "https://www.footballdb.com/games/boxscore/san-francisco-49ers-vs-los-angeles-chargers-2026121701"
+        },
+        {
+          "pick": "Tyrese Maxey under 2.5 made 3-pointers",
+          "result": "Loss",
+          "final": "5 made 3-pointers",
+          "sourceUrl": "https://www.basketball-reference.com/players/m/maxeyty01.html"
+        },
+        {
+          "pick": "Dyson Daniels 8+ rebounds",
+          "result": "Win",
+          "final": "11 rebounds",
+          "sourceUrl": "https://statsdmz.nba.com/pdfs/20261217/20261217_ATLDEN_book.pdf#page=1"
+        }
+      ],
+      "legRecord": "3-2",
+      "result": "Loss",
+      "Result": "Loss",
+      "outcome": "Loss",
+      "finalScore": "George Kittle 50+ receiving yards: 38 receiving yards (Loss)\nDavid Njoku 3+ receptions: 4 receptions (Win)\nChristian McCaffrey anytime touchdown scorer: 50-yard receiving touchdown (Win)\nTyrese Maxey under 2.5 made 3-pointers: 5 made 3-pointers (Loss)\nDyson Daniels 8+ rebounds: 11 rebounds (Win)",
+      "settlementStatus": "Settled",
+      "settledAt": "2026-12-19T01:03:18.092Z",
+      "settlementSources": [
+        "https://www.footballdb.com/games/boxscore/san-francisco-49ers-vs-los-angeles-chargers-2026121701",
+        "https://www.basketball-reference.com/players/m/maxeyty01.html",
+        "https://statsdmz.nba.com/pdfs/20261217/20261217_ATLDEN_book.pdf#page=1"
+      ],
+      "settlementNotes": "Graded at the accepted line from the final box score. Personal ticket excluded from the official unit record.",
+      "profitLoss": "—",
+      "unitProfitLossKnown": false
     },
     {
       "date": "2026-12-16",
@@ -8864,6 +9061,6 @@
     }
   ],
   "longshots": [],
-  "gradedAt": "2026-12-17T22:53:21.151Z",
-  "updatedAt": "2026-12-17T22:53:21.151Z"
+  "gradedAt": "2026-12-19T01:03:18.092Z",
+  "updatedAt": "2026-12-19T01:03:18.092Z"
 }
