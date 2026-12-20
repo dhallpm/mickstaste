@@ -15,6 +15,12 @@ The command **“run micks picks for today's slate”** (including capitalizatio
 3. Preserve the user's mode settings. NFL is in standard mode; Recovery Mode+ remains active for non-NFL daily candidates. Do not re-enable NFL recovery mode or disable another sport's mode without instruction.
 4. Audit what was actually released, what was actually bet, and what was only watched. A screenshot of available odds is not a wager receipt. A missed price is not a loss, win, or push in the betting ledger.
 
+## Late-season NFL: playoff stakes and lineup incentives
+
+Before locking an NFL side, total, prop, or teaser leg, check that week's official NFL clinching scenarios and current standings for both teams. Record each team's status: can clinch its division, can clinch a playoff berth, seeding only, already clinched, facing elimination, already eliminated, or no verified scenario. Write out the exact win/tie and outside-game conditions, and timestamp what is known before kickoff. An excluded game can affect a permitted matchup's scenario without becoming a pick.
+
+Translate each material scenario into a plausible football effect (starter workload, late-game decisions, urgency or rest) and a countercase. Recheck linked games that finish before kickoff. Use incentives as context within the existing matchup, personnel and situation factors; do not assign an automatic point bonus, assume a motivated team will cover, or retroactively revise a posted line. Flag copies of the same incentive-sensitive matchup across teaser tickets, including opposing sides and a total tied to the same game script.
+
 ## Inventory and research every applicable lane
 
 Build a dated sport/event inventory before selecting picks. Include MLB, NFL, college football/basketball, NBA/WNBA, NHL, soccer, tennis, golf, motorsports, CFL/UFL, UFC/DWCS/boxing and other markets actually on the available board. Classify each lane as active, no scheduled event, already started/closed, or coverage unavailable. An empty or failed API is not proof of no events; cross-check a league source when needed. Never claim worldwide completeness from a limited league list.
