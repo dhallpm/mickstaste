@@ -525,8 +525,8 @@
       "type": "Player Prop",
       "odds": "-152",
       "sportsbook": "BetRivers Delaware",
-      "status": "Pending",
-      "Status": "Pending",
+      "status": "Graded",
+      "Status": "Graded",
       "releaseStatus": "Previously Placed Ticket",
       "publishedSelection": true,
       "betPlaced": true,
@@ -536,7 +536,7 @@
       "hideWagerAmounts": true,
       "showFullAnalysis": true,
       "expandableAnalysis": true,
-      "updatedAt": "2026-12-19T17:38:39.482Z",
+      "updatedAt": "2026-12-20T05:11:06.517Z",
       "writeup": "Seattle’s lead receiver entered with 95 catches, 1,548 receiving yards and 14 TDs. His volume gives him multiple ways to score, but the ticket needs a touchdown, even if he has a big yardage day.",
       "homePreview": "Seattle’s lead receiver entered with 95 catches, 1,548 receiving yards and 14 TDs. His volume gives him multiple ways to score, but the ticket needs a touchdown, even if he has a big yardage day.",
       "fullAnalysis": "Matchup and path\nSeattle’s lead receiver entered with 95 catches, 1,548 receiving yards and 14 TDs. His volume gives him multiple ways to score, but the ticket needs a touchdown, even if he has a big yardage day.\n\nRisk and price\nPhiladelphia can shift safety help toward him, and a Seattle scoring drive can still finish with a rush or a catch by someone else. The accepted -152 requires 60.3% to break even.",
@@ -545,7 +545,19 @@
           "title": "Matchup or game log",
           "url": "https://www.philadelphiaeagles.com/news/game-preview-vs-seahawks-six-storylines-to-follow-eagles-nfl-week-15-2026-jaxon-smith-njigba-jsn-devonta-smith-joe-milton-sam-darnold"
         }
-      ]
+      ],
+      "result": "Win",
+      "Result": "Win",
+      "outcome": "Win",
+      "finalScore": "1 receiving touchdown",
+      "settlementStatus": "Settled",
+      "settledAt": "2026-12-20T05:11:06.517Z",
+      "settlementSources": [
+        "https://www.espn.com/nfl/boxscore/_/gameId/401873125"
+      ],
+      "settlementNotes": "Verified from the final box score at the posted line. This entry is excluded from the official unit record.",
+      "profitLoss": "—",
+      "unitProfitLossKnown": false
     },
     {
       "id": "20261219-kupp-receptions",
@@ -568,8 +580,8 @@
       "type": "Player Prop",
       "odds": "-141",
       "sportsbook": "BetRivers Delaware",
-      "status": "Pending",
-      "Status": "Pending",
+      "status": "Graded",
+      "Status": "Graded",
       "releaseStatus": "Previously Placed Ticket",
       "publishedSelection": true,
       "betPlaced": true,
@@ -579,7 +591,7 @@
       "hideWagerAmounts": true,
       "showFullAnalysis": true,
       "expandableAnalysis": true,
-      "updatedAt": "2026-12-19T17:38:39.482Z",
+      "updatedAt": "2026-12-20T05:11:06.517Z",
       "writeup": "Kupp’s slot work offers a route to two short completions without needing a big play. The Week 15 preview reported just one target in three of his previous four games, so even this low line depends on his involvement returning.",
       "homePreview": "Kupp’s slot work offers a route to two short completions without needing a big play. The Week 15 preview reported just one target in three of his previous four games, so even this low line depends on his involvement returning.",
       "fullAnalysis": "Matchup and path\nKupp’s slot work offers a route to two short completions without needing a big play. The Week 15 preview reported just one target in three of his previous four games, so even this low line depends on his involvement returning.\n\nRisk and price\nOne target makes it impossible to cash. Extra pass volume helps only if the targets go his way. The accepted -141 requires 58.5% to break even.",
@@ -588,7 +600,19 @@
           "title": "Matchup or game log",
           "url": "https://www.sharpfootballanalysis.com/fantasy/seahawks-eagles-week-15-fantasy-football-preview-nfl-worksheet-rich-hribar-2026/"
         }
-      ]
+      ],
+      "result": "Win",
+      "Result": "Win",
+      "outcome": "Win",
+      "finalScore": "6 receptions",
+      "settlementStatus": "Settled",
+      "settledAt": "2026-12-20T05:11:06.517Z",
+      "settlementSources": [
+        "https://www.espn.com/nfl/boxscore/_/gameId/401873125"
+      ],
+      "settlementNotes": "Verified from the final box score at the posted line. This entry is excluded from the official unit record.",
+      "profitLoss": "—",
+      "unitProfitLossKnown": false
     },
     {
       "id": "20261219-charbonnet-rushing",
@@ -611,8 +635,8 @@
       "type": "Player Prop",
       "odds": "-245",
       "sportsbook": "BetRivers Delaware",
-      "status": "Pending",
-      "Status": "Pending",
+      "status": "Graded",
+      "Status": "Graded",
       "releaseStatus": "Previously Placed Ticket",
       "publishedSelection": true,
       "betPlaced": true,
@@ -622,7 +646,7 @@
       "hideWagerAmounts": true,
       "showFullAnalysis": true,
       "expandableAnalysis": true,
-      "updatedAt": "2026-12-19T17:38:39.482Z",
+      "updatedAt": "2026-12-20T05:11:06.517Z",
       "writeup": "Charbonnet handled 20 touches last week and 20 of Seattle’s first 23 backfield touches through three quarters. A similar share and a close game give him a path to the rushing total.",
       "homePreview": "Charbonnet handled 20 touches last week and 20 of Seattle’s first 23 backfield touches through three quarters. A similar share and a close game give him a path to the rushing total.",
       "fullAnalysis": "Matchup and path\nCharbonnet handled 20 touches last week and 20 of Seattle’s first 23 backfield touches through three quarters. A similar share and a close game give him a path to the rushing total.\n\nRisk and price\nTouches include catches, which do not count here. A negative game script or poor efficiency can beat 60 even with a healthy snap share. The accepted -245 requires 71.0% to break even.",
@@ -631,7 +655,19 @@
           "title": "Matchup or game log",
           "url": "https://www.sharpfootballanalysis.com/fantasy/seahawks-eagles-week-15-fantasy-football-preview-nfl-worksheet-rich-hribar-2026/"
         }
-      ]
+      ],
+      "result": "Win",
+      "Result": "Win",
+      "outcome": "Win",
+      "finalScore": "60 rushing yards",
+      "settlementStatus": "Settled",
+      "settledAt": "2026-12-20T05:11:06.517Z",
+      "settlementSources": [
+        "https://www.espn.com/nfl/boxscore/_/gameId/401873125"
+      ],
+      "settlementNotes": "Verified from the final box score at the posted line. This entry is excluded from the official unit record.",
+      "profitLoss": "—",
+      "unitProfitLossKnown": false
     },
     {
       "id": "20261219-daniels-steals",
@@ -654,8 +690,8 @@
       "type": "Player Prop",
       "odds": "-245",
       "sportsbook": "BetRivers Delaware",
-      "status": "Pending",
-      "Status": "Pending",
+      "status": "Graded",
+      "Status": "Graded",
       "releaseStatus": "Previously Placed Ticket",
       "publishedSelection": true,
       "betPlaced": true,
@@ -665,7 +701,7 @@
       "hideWagerAmounts": true,
       "showFullAnalysis": true,
       "expandableAnalysis": true,
-      "updatedAt": "2026-12-19T17:38:39.482Z",
+      "updatedAt": "2026-12-20T05:11:06.517Z",
       "writeup": "Daniels logged five steals in 35 minutes against Denver on December 17. He had at least two in three of his last five, including one-steal and zero-steal games in that span.",
       "homePreview": "Daniels logged five steals in 35 minutes against Denver on December 17. He had at least two in three of his last five, including one-steal and zero-steal games in that span.",
       "fullAnalysis": "Matchup and path\nDaniels logged five steals in 35 minutes against Denver on December 17. He had at least two in three of his last five, including one-steal and zero-steal games in that span.\n\nRisk and price\nSteals depend on actual takeaways, not just deflections. His recent 3-for-5 comes in below the accepted price’s break-even rate and is too small a sample to establish an edge. The accepted -245 requires 71.0% to break even.",
@@ -674,7 +710,19 @@
           "title": "Matchup or game log",
           "url": "https://www.statmuse.com/nba/player/dyson-daniels-10475/game-log"
         }
-      ]
+      ],
+      "result": "Win",
+      "Result": "Win",
+      "outcome": "Win",
+      "finalScore": "4 steals",
+      "settlementStatus": "Settled",
+      "settledAt": "2026-12-20T05:11:06.517Z",
+      "settlementSources": [
+        "https://www.espn.com/nba/boxscore/_/gameId/401910146"
+      ],
+      "settlementNotes": "Verified from the final box score at the posted line. This entry is excluded from the official unit record.",
+      "profitLoss": "—",
+      "unitProfitLossKnown": false
     },
     {
       "id": "20261219-smith-long",
@@ -695,8 +743,8 @@
       "cardTitle": "DeVonta Smith 20+ yards longest reception",
       "market": "Player Longest Reception",
       "type": "Player Prop",
-      "status": "Pending",
-      "Status": "Pending",
+      "status": "Graded",
+      "Status": "Graded",
       "releaseStatus": "User Selection",
       "publishedSelection": true,
       "betPlaced": false,
@@ -706,7 +754,7 @@
       "hideWagerAmounts": true,
       "showFullAnalysis": true,
       "expandableAnalysis": true,
-      "updatedAt": "2026-12-19T17:38:39.482Z",
+      "updatedAt": "2026-12-20T05:11:06.517Z",
       "writeup": "One catch of 20 or more yards wins; several shorter catches totaling 20 do not. Smith had a 20-yard long against Arizona on December 6. Seattle’s coverage makes the target depth and protection more relevant than his total catch count.",
       "homePreview": "One catch of 20 or more yards wins; several shorter catches totaling 20 do not. Smith had a 20-yard long against Arizona on December 6. Seattle’s coverage makes the target depth and protection more relevant than his total catch count.",
       "fullAnalysis": "Matchup and path\nOne catch of 20 or more yards wins; several shorter catches totaling 20 do not. Smith had a 20-yard long against Arizona on December 6. Seattle’s coverage makes the target depth and protection more relevant than his total catch count.\n\nRisk\nDeep targets can be infrequent or go incomplete. Seattle may keep throws in front, so volume alone does not protect this line.",
@@ -719,7 +767,19 @@
           "title": "Matchup or game log",
           "url": "https://www.sharpfootballanalysis.com/fantasy/seahawks-eagles-week-15-fantasy-football-preview-nfl-worksheet-rich-hribar-2026/"
         }
-      ]
+      ],
+      "result": "Win",
+      "Result": "Win",
+      "outcome": "Win",
+      "finalScore": "73-yard longest reception",
+      "settlementStatus": "Settled",
+      "settledAt": "2026-12-20T05:11:06.517Z",
+      "settlementSources": [
+        "https://www.espn.com/nfl/boxscore/_/gameId/401873125"
+      ],
+      "settlementNotes": "Verified from the final box score at the posted line. This entry is excluded from the official unit record.",
+      "profitLoss": "—",
+      "unitProfitLossKnown": false
     },
     {
       "id": "20261219-flagg-pa",
@@ -740,8 +800,8 @@
       "cardTitle": "Cooper Flagg 35+ points and assists",
       "market": "Player Points and Assists",
       "type": "Player Prop",
-      "status": "Pending",
-      "Status": "Pending",
+      "status": "Graded",
+      "Status": "Graded",
       "releaseStatus": "User Selection",
       "publishedSelection": true,
       "betPlaced": false,
@@ -751,7 +811,7 @@
       "hideWagerAmounts": true,
       "showFullAnalysis": true,
       "expandableAnalysis": true,
-      "updatedAt": "2026-12-19T17:38:39.482Z",
+      "updatedAt": "2026-12-20T05:11:06.517Z",
       "writeup": "Flagg is coming off 19 points and 13 assists at Philadelphia, for 32 in this market. His creation gives him two ways to build the total; the 13 boards from that triple-double do not count.",
       "homePreview": "Flagg is coming off 19 points and 13 assists at Philadelphia, for 32 in this market. His creation gives him two ways to build the total; the 13 boards from that triple-double do not count.",
       "fullAnalysis": "Matchup and path\nFlagg is coming off 19 points and 13 assists at Philadelphia, for 32 in this market. His creation gives him two ways to build the total; the 13 boards from that triple-double do not count.\n\nRisk\nThe Philadelphia game shows that even a big playmaking night can finish short. He needs stronger scoring or another high-assist game, and assists rely on teammates converting.",
@@ -760,7 +820,19 @@
           "title": "Matchup or game log",
           "url": "https://www.nba.com/mavs/news/flagg-registered-first-career-triple-double-but-sixers-edged-mavs-111-108"
         }
-      ]
+      ],
+      "result": "Win",
+      "Result": "Win",
+      "outcome": "Win",
+      "finalScore": "56 points and assists (48 points, 8 assists)",
+      "settlementStatus": "Settled",
+      "settledAt": "2026-12-20T05:11:06.517Z",
+      "settlementSources": [
+        "https://www.espn.com/nba/boxscore/_/gameId/401910147"
+      ],
+      "settlementNotes": "Verified from the final box score at the posted line. This entry is excluded from the official unit record.",
+      "profitLoss": "—",
+      "unitProfitLossKnown": false
     },
     {
       "id": "20261219-cook-td",
@@ -768,7 +840,7 @@
       "eventDate": "2026-12-19",
       "section": "Props Lab",
       "access": "free",
-      "game": "Buffalo Bills at Chicago Bears",
+      "game": "Chicago Bears at Buffalo Bills",
       "startTime": "8:20 PM ET",
       "commenceTime": "2026-12-20T01:20:00Z",
       "sport": "NFL",
@@ -781,8 +853,8 @@
       "cardTitle": "James Cook anytime touchdown scorer",
       "market": "Player Touchdown Scorer",
       "type": "Player Prop",
-      "status": "Pending",
-      "Status": "Pending",
+      "status": "Graded",
+      "Status": "Graded",
       "releaseStatus": "User Selection",
       "publishedSelection": true,
       "betPlaced": false,
@@ -792,7 +864,7 @@
       "hideWagerAmounts": true,
       "showFullAnalysis": true,
       "expandableAnalysis": true,
-      "updatedAt": "2026-12-19T17:38:39.482Z",
+      "updatedAt": "2026-12-20T05:11:06.517Z",
       "writeup": "The clearest path is a Buffalo drive that reaches the goal line and finishes with Cook on the field. His rushing role creates opportunities if Buffalo can sustain drives and play with a lead.",
       "homePreview": "The clearest path is a Buffalo drive that reaches the goal line and finishes with Cook on the field. His rushing role creates opportunities if Buffalo can sustain drives and play with a lead.",
       "fullAnalysis": "Matchup and path\nThe clearest path is a Buffalo drive that reaches the goal line and finishes with Cook on the field. His rushing role creates opportunities if Buffalo can sustain drives and play with a lead.\n\nRisk\nA productive rushing day does not guarantee a score. Josh Allen can keep the ball near the goal line or Buffalo can finish drives through the air.",
@@ -801,7 +873,19 @@
           "title": "Matchup or game log",
           "url": "https://www.sharpfootballanalysis.com/fantasy/bears-bills-week-15-fantasy-football-preview-nfl-worksheet-rich-hribar-2026/"
         }
-      ]
+      ],
+      "result": "Loss",
+      "Result": "Loss",
+      "outcome": "Loss",
+      "finalScore": "0 touchdowns (115 rushing yards)",
+      "settlementStatus": "Settled",
+      "settledAt": "2026-12-20T05:11:06.517Z",
+      "settlementSources": [
+        "https://www.espn.com/nfl/boxscore/_/gameId/401873126"
+      ],
+      "settlementNotes": "Verified from the final box score at the posted line. This entry is excluded from the official unit record.",
+      "profitLoss": "—",
+      "unitProfitLossKnown": false
     },
     {
       "id": "20261219-swift-td",
@@ -809,7 +893,7 @@
       "eventDate": "2026-12-19",
       "section": "Props Lab",
       "access": "free",
-      "game": "Buffalo Bills at Chicago Bears",
+      "game": "Chicago Bears at Buffalo Bills",
       "startTime": "8:20 PM ET",
       "commenceTime": "2026-12-20T01:20:00Z",
       "sport": "NFL",
@@ -822,8 +906,8 @@
       "cardTitle": "D’Andre Swift anytime touchdown scorer",
       "market": "Player Touchdown Scorer",
       "type": "Player Prop",
-      "status": "Pending",
-      "Status": "Pending",
+      "status": "Graded",
+      "Status": "Graded",
       "releaseStatus": "User Selection",
       "publishedSelection": true,
       "betPlaced": false,
@@ -833,7 +917,7 @@
       "hideWagerAmounts": true,
       "showFullAnalysis": true,
       "expandableAnalysis": true,
-      "updatedAt": "2026-12-19T17:38:39.482Z",
+      "updatedAt": "2026-12-20T05:11:06.517Z",
       "writeup": "Swift can score on a run or a reception, but he missed the previous game with a knee issue. The Week 15 preview also notes that Kyle Monangai has taken short-yardage work since returning.",
       "homePreview": "Swift can score on a run or a reception, but he missed the previous game with a knee issue. The Week 15 preview also notes that Kyle Monangai has taken short-yardage work since returning.",
       "fullAnalysis": "Matchup and path\nSwift can score on a run or a reception, but he missed the previous game with a knee issue. The Week 15 preview also notes that Kyle Monangai has taken short-yardage work since returning.\n\nRisk\nAvailability and goal-line usage are the key variables. Check the final inactive list and do not assume Swift gets the first carry inside the five.",
@@ -846,7 +930,19 @@
           "title": "Matchup or game log",
           "url": "https://www.nfl.com/news/nfl-week-15-injury-report-2026-season"
         }
-      ]
+      ],
+      "result": "Win",
+      "Result": "Win",
+      "outcome": "Win",
+      "finalScore": "1 rushing touchdown",
+      "settlementStatus": "Settled",
+      "settledAt": "2026-12-20T05:11:06.517Z",
+      "settlementSources": [
+        "https://www.espn.com/nfl/boxscore/_/gameId/401873126"
+      ],
+      "settlementNotes": "Verified from the final box score at the posted line. This entry is excluded from the official unit record.",
+      "profitLoss": "—",
+      "unitProfitLossKnown": false
     },
     {
       "id": "20261219-jokic-assists",
@@ -867,8 +963,8 @@
       "cardTitle": "Nikola Jokić 8+ assists",
       "market": "Player Assists",
       "type": "Player Prop",
-      "status": "Pending",
-      "Status": "Pending",
+      "status": "Graded",
+      "Status": "Graded",
       "releaseStatus": "User Selection",
       "publishedSelection": true,
       "betPlaced": false,
@@ -878,7 +974,7 @@
       "hideWagerAmounts": true,
       "showFullAnalysis": true,
       "expandableAnalysis": true,
-      "updatedAt": "2026-12-19T17:38:39.482Z",
+      "updatedAt": "2026-12-20T05:11:06.517Z",
       "writeup": "Jokić had nine assists against Atlanta on December 17. Against the Lakers, the path is Denver running offense through him and teammates converting cuts and kick-out looks.",
       "homePreview": "Jokić had nine assists against Atlanta on December 17. Against the Lakers, the path is Denver running offense through him and teammates converting cuts and kick-out looks.",
       "fullAnalysis": "Matchup and path\nJokić had nine assists against Atlanta on December 17. Against the Lakers, the path is Denver running offense through him and teammates converting cuts and kick-out looks.\n\nRisk\nIf Los Angeles stays home on shooters or Denver’s finishing slips, his scoring can rise without a matching increase in assists.",
@@ -887,7 +983,19 @@
           "title": "Matchup or game log",
           "url": "https://www.nba.com/nuggets/news/nuggets-fall-to-hawks-on-thursday"
         }
-      ]
+      ],
+      "result": "Loss",
+      "Result": "Loss",
+      "outcome": "Loss",
+      "finalScore": "7 assists",
+      "settlementStatus": "Settled",
+      "settledAt": "2026-12-20T05:11:06.517Z",
+      "settlementSources": [
+        "https://www.espn.com/nba/boxscore/_/gameId/401910148"
+      ],
+      "settlementNotes": "Verified from the final box score at the posted line. This entry is excluded from the official unit record.",
+      "profitLoss": "—",
+      "unitProfitLossKnown": false
     },
     {
       "id": "nba-20261218-castle-assists-six",
@@ -2622,8 +2730,8 @@
       "type": "Parlay",
       "odds": "+464",
       "sportsbook": "BetRivers Delaware",
-      "status": "Pending",
-      "Status": "Pending",
+      "status": "Graded",
+      "Status": "Graded",
       "releaseStatus": "Previously Placed Ticket",
       "publishedSelection": true,
       "betPlaced": true,
@@ -2633,7 +2741,7 @@
       "hideWagerAmounts": true,
       "showFullAnalysis": true,
       "expandableAnalysis": true,
-      "updatedAt": "2026-12-19T17:38:39.482Z",
+      "updatedAt": "2026-12-20T05:11:06.517Z",
       "writeup": "The four-leg ticket combines a +300 Seattle same-game group with Daniels 2+ steals. The accepted full price is +464.",
       "homePreview": "The four-leg ticket combines a +300 Seattle same-game group with Daniels 2+ steals. The accepted full price is +464.",
       "fullAnalysis": "The four-leg ticket combines a +300 Seattle same-game group with Daniels 2+ steals. The accepted full price is +464. The full price implies a 17.7% break-even rate.\n\nJaxon Smith-Njigba anytime touchdown scorer: Seattle’s lead receiver entered with 95 catches, 1,548 receiving yards and 14 TDs. His volume gives him multiple ways to score, but the ticket needs a touchdown, even if he has a big yardage day.\n\nCooper Kupp 2+ receptions: Kupp’s slot work offers a route to two short completions without needing a big play. The Week 15 preview reported just one target in three of his previous four games, so even this low line depends on his involvement returning.\n\nZach Charbonnet 60+ rushing yards: Charbonnet handled 20 touches last week and 20 of Seattle’s first 23 backfield touches through three quarters. A similar share and a close game give him a path to the rushing total.\n\nDyson Daniels 2+ steals: Daniels logged five steals in 35 minutes against Denver on December 17. He had at least two in three of his last five, including one-steal and zero-steal games in that span.\n\nShared risk: The Seattle legs depend on the same offense. A lead can help Charbonnet’s rushing volume while reducing late pass attempts; stalled drives make the Smith-Njigba TD harder. Daniels is a separate game and still needs two credited steals. These four outcomes must all clear.",
@@ -2654,9 +2762,10 @@
           "player": "Jaxon Smith-Njigba",
           "market": "Touchdown Scorer",
           "line": 1,
-          "status": "Pending",
+          "status": "Graded",
           "writeup": "Seattle’s lead receiver entered with 95 catches, 1,548 receiving yards and 14 TDs. His volume gives him multiple ways to score, but the ticket needs a touchdown, even if he has a big yardage day.",
-          "sgpGroup": "sea-phi"
+          "sgpGroup": "sea-phi",
+          "result": "Win"
         },
         {
           "rank": 2,
@@ -2668,9 +2777,10 @@
           "player": "Cooper Kupp",
           "market": "Receptions",
           "line": 2,
-          "status": "Pending",
+          "status": "Graded",
           "writeup": "Kupp’s slot work offers a route to two short completions without needing a big play. The Week 15 preview reported just one target in three of his previous four games, so even this low line depends on his involvement returning.",
-          "sgpGroup": "sea-phi"
+          "sgpGroup": "sea-phi",
+          "result": "Win"
         },
         {
           "rank": 3,
@@ -2682,9 +2792,10 @@
           "player": "Zach Charbonnet",
           "market": "Rushing Yards",
           "line": 60,
-          "status": "Pending",
+          "status": "Graded",
           "writeup": "Charbonnet handled 20 touches last week and 20 of Seattle’s first 23 backfield touches through three quarters. A similar share and a close game give him a path to the rushing total.",
-          "sgpGroup": "sea-phi"
+          "sgpGroup": "sea-phi",
+          "result": "Win"
         },
         {
           "rank": 4,
@@ -2696,9 +2807,10 @@
           "player": "Dyson Daniels",
           "market": "Steals",
           "line": 2,
-          "status": "Pending",
+          "status": "Graded",
           "writeup": "Daniels logged five steals in 35 minutes against Denver on December 17. He had at least two in three of his last five, including one-steal and zero-steal games in that span.",
-          "odds": "-245"
+          "odds": "-245",
+          "result": "Win"
         }
       ],
       "legSelections": [
@@ -2712,9 +2824,10 @@
           "player": "Jaxon Smith-Njigba",
           "market": "Touchdown Scorer",
           "line": 1,
-          "status": "Pending",
+          "status": "Graded",
           "writeup": "Seattle’s lead receiver entered with 95 catches, 1,548 receiving yards and 14 TDs. His volume gives him multiple ways to score, but the ticket needs a touchdown, even if he has a big yardage day.",
-          "sgpGroup": "sea-phi"
+          "sgpGroup": "sea-phi",
+          "result": "Win"
         },
         {
           "rank": 2,
@@ -2726,9 +2839,10 @@
           "player": "Cooper Kupp",
           "market": "Receptions",
           "line": 2,
-          "status": "Pending",
+          "status": "Graded",
           "writeup": "Kupp’s slot work offers a route to two short completions without needing a big play. The Week 15 preview reported just one target in three of his previous four games, so even this low line depends on his involvement returning.",
-          "sgpGroup": "sea-phi"
+          "sgpGroup": "sea-phi",
+          "result": "Win"
         },
         {
           "rank": 3,
@@ -2740,9 +2854,10 @@
           "player": "Zach Charbonnet",
           "market": "Rushing Yards",
           "line": 60,
-          "status": "Pending",
+          "status": "Graded",
           "writeup": "Charbonnet handled 20 touches last week and 20 of Seattle’s first 23 backfield touches through three quarters. A similar share and a close game give him a path to the rushing total.",
-          "sgpGroup": "sea-phi"
+          "sgpGroup": "sea-phi",
+          "result": "Win"
         },
         {
           "rank": 4,
@@ -2754,9 +2869,10 @@
           "player": "Dyson Daniels",
           "market": "Steals",
           "line": 2,
-          "status": "Pending",
+          "status": "Graded",
           "writeup": "Daniels logged five steals in 35 minutes against Denver on December 17. He had at least two in three of his last five, including one-steal and zero-steal games in that span.",
-          "odds": "-245"
+          "odds": "-245",
+          "result": "Win"
         }
       ],
       "legCount": 4,
@@ -2773,7 +2889,47 @@
             3
           ]
         }
-      ]
+      ],
+      "legGrades": [
+        {
+          "pick": "Jaxon Smith-Njigba anytime touchdown scorer",
+          "result": "Win",
+          "final": "1 receiving touchdown",
+          "sourceUrl": "https://www.espn.com/nfl/boxscore/_/gameId/401873125"
+        },
+        {
+          "pick": "Cooper Kupp 2+ receptions",
+          "result": "Win",
+          "final": "6 receptions",
+          "sourceUrl": "https://www.espn.com/nfl/boxscore/_/gameId/401873125"
+        },
+        {
+          "pick": "Zach Charbonnet 60+ rushing yards",
+          "result": "Win",
+          "final": "60 rushing yards",
+          "sourceUrl": "https://www.espn.com/nfl/boxscore/_/gameId/401873125"
+        },
+        {
+          "pick": "Dyson Daniels 2+ steals",
+          "result": "Win",
+          "final": "4 steals",
+          "sourceUrl": "https://www.espn.com/nba/boxscore/_/gameId/401910146"
+        }
+      ],
+      "legRecord": "4-0",
+      "result": "Win",
+      "Result": "Win",
+      "outcome": "Win",
+      "finalScore": "Jaxon Smith-Njigba anytime touchdown scorer: 1 receiving touchdown\nCooper Kupp 2+ receptions: 6 receptions\nZach Charbonnet 60+ rushing yards: 60 rushing yards\nDyson Daniels 2+ steals: 4 steals",
+      "settlementStatus": "Settled",
+      "settledAt": "2026-12-20T05:11:06.517Z",
+      "settlementSources": [
+        "https://www.espn.com/nfl/boxscore/_/gameId/401873125",
+        "https://www.espn.com/nba/boxscore/_/gameId/401910146"
+      ],
+      "settlementNotes": "Verified from the final box score at the posted line. This entry is excluded from the official unit record.",
+      "profitLoss": "—",
+      "unitProfitLossKnown": false
     },
     {
       "date": "2026-12-17",
@@ -9688,6 +9844,6 @@
     }
   ],
   "longshots": [],
-  "gradedAt": "2026-12-19T17:38:39.482Z",
-  "updatedAt": "2026-12-19T17:38:39.482Z"
+  "gradedAt": "2026-12-20T05:11:06.517Z",
+  "updatedAt": "2026-12-20T05:11:06.517Z"
 }
