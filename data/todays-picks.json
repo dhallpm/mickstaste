@@ -3,7 +3,7 @@
   "source": "published-active-card-static",
   "sourceOfTruth": "Micks Picks publish data",
   "date": "2026-12-20",
-  "totalExposure": 3,
+  "totalExposure": 0,
   "free": [
     {
       "date": "2026-10-31",
@@ -509,8 +509,8 @@
       "eventDate": "2026-12-20",
       "access": "free",
       "sportsbook": "BetRivers Delaware",
-      "status": "Posted",
-      "Status": "Posted",
+      "status": "Graded",
+      "Status": "Graded",
       "releaseStatus": "Previously Placed Ticket",
       "publishedSelection": true,
       "betPlaced": true,
@@ -520,7 +520,7 @@
       "hideWagerAmounts": false,
       "showFullAnalysis": true,
       "expandableAnalysis": true,
-      "updatedAt": "2026-12-20T17:22:29.514Z",
+      "updatedAt": "2026-12-20T21:21:38.800Z",
       "oddsSource": "Accepted BetRivers Delaware slip",
       "recordScope": "Confirmed personal ticket; included as one entry when settled.",
       "id": "20261220-betrivers-taylor-single",
@@ -550,15 +550,29 @@
           "title": "Player game log",
           "url": "https://www.statmuse.com/nfl/player/jonathan-taylor-28226/game-log"
         }
-      ]
+      ],
+      "result": "Loss",
+      "Result": "Loss",
+      "outcome": "Loss",
+      "settlementStatus": "Settled",
+      "settledAt": "2026-12-20T21:21:38.800Z",
+      "finalScore": "No touchdowns. Taylor had 16 rushing yards and 30 receiving yards in Tennessee's 20–14 win.",
+      "settlementNotes": "No touchdowns. Taylor had 16 rushing yards and 30 receiving yards in Tennessee's 20–14 win.",
+      "settlementSources": [
+        "https://www.espn.com/nfl/boxscore/_/gameId/401873131"
+      ],
+      "profitLoss": "-1.00u",
+      "profitLossValue": -1,
+      "netUnits": -1,
+      "unitProfitLossKnown": true
     },
     {
       "date": "2026-12-20",
       "eventDate": "2026-12-20",
       "access": "free",
       "sportsbook": "BetRivers Delaware",
-      "status": "Posted",
-      "Status": "Posted",
+      "status": "Graded",
+      "Status": "Graded",
       "releaseStatus": "Previously Placed Ticket",
       "publishedSelection": true,
       "betPlaced": true,
@@ -568,7 +582,7 @@
       "hideWagerAmounts": false,
       "showFullAnalysis": true,
       "expandableAnalysis": true,
-      "updatedAt": "2026-12-20T17:22:29.514Z",
+      "updatedAt": "2026-12-20T21:21:38.800Z",
       "oddsSource": "Accepted BetRivers Delaware slip",
       "recordScope": "Confirmed personal ticket; included as one entry when settled.",
       "id": "20261220-betrivers-chase-single",
@@ -602,7 +616,21 @@
           "title": "Team injury report",
           "url": "https://www.bengals.com/news/week-15-2026-injury-report-panthers-bengals"
         }
-      ]
+      ],
+      "result": "Win",
+      "Result": "Win",
+      "outcome": "Win",
+      "settlementStatus": "Settled",
+      "settledAt": "2026-12-20T21:21:38.800Z",
+      "finalScore": "Chase scored on a 28-yard reception and finished with nine receptions for 121 yards.",
+      "settlementNotes": "Chase scored on a 28-yard reception and finished with nine receptions for 121 yards.",
+      "settlementSources": [
+        "https://www.espn.com/nfl/boxscore/_/gameId/401873129"
+      ],
+      "profitLoss": "+0.63u",
+      "profitLossValue": 0.63,
+      "netUnits": 0.63,
+      "unitProfitLossKnown": true
     },
     {
       "date": "2026-12-20",
@@ -3105,7 +3133,7 @@
       "hideWagerAmounts": false,
       "showFullAnalysis": true,
       "expandableAnalysis": true,
-      "updatedAt": "2026-12-20T17:22:29.514Z",
+      "updatedAt": "2026-12-20T21:21:38.800Z",
       "oddsSource": "Accepted BetRivers Delaware slip",
       "recordScope": "Confirmed personal ticket; included as one entry when settled.",
       "id": "20261220-betrivers-cross-sport-three-leg",
@@ -3132,11 +3160,16 @@
           "odds": "-435",
           "period": "full-game",
           "overtimeIncluded": true,
-          "status": "Pending",
+          "status": "Graded",
           "startTime": "1:00 PM ET",
           "commenceTime": "2026-12-20T18:00:00Z",
           "writeup": "Hubbard cleared 60 in nine of 13 games. Cincinnati entered the matchup giving up 4.9 yards per attempt, and Hubbard ran for 174 yards on 31 carries in his previous game.",
-          "analysis": "Hubbard cleared 60 in nine of 13 games. Cincinnati entered the matchup giving up 4.9 yards per attempt, and Hubbard ran for 174 yards on 31 carries in his previous game. His workload can shrink if Carolina has to chase points. The week before his 174-yard game, he logged 11 carries for 51 yards. The accepted leg price was -435."
+          "analysis": "Hubbard cleared 60 in nine of 13 games. Cincinnati entered the matchup giving up 4.9 yards per attempt, and Hubbard ran for 174 yards on 31 carries in his previous game. His workload can shrink if Carolina has to chase points. The week before his 174-yard game, he logged 11 carries for 51 yards. The accepted leg price was -435.",
+          "result": "Win",
+          "finalScore": "100 rushing yards",
+          "settlementSources": [
+            "https://www.espn.com/nfl/boxscore/_/gameId/401873129"
+          ]
         },
         {
           "rank": 2,
@@ -3200,7 +3233,28 @@
           "title": "Player game log",
           "url": "https://www.statmuse.com/nba/ask/victor-wembanyama-game-log-2027"
         }
-      ]
+      ],
+      "legGrades": [
+        {
+          "rank": 1,
+          "pick": "Chuba Hubbard 60+ rushing yards",
+          "result": "Win",
+          "finalScore": "100 rushing yards"
+        },
+        {
+          "rank": 2,
+          "pick": "Blake Corum 70+ rushing yards",
+          "result": "Pending",
+          "finalScore": ""
+        },
+        {
+          "rank": 3,
+          "pick": "Victor Wembanyama 26+ points",
+          "result": "Pending",
+          "finalScore": ""
+        }
+      ],
+      "legRecord": "1-0 (2 pending)"
     },
     {
       "date": "2026-12-20",
@@ -3360,9 +3414,14 @@
           "sport": "NFL",
           "startTime": "1:00 PM ET",
           "commenceTime": "2026-12-20T18:00:00Z",
-          "status": "Pending",
+          "status": "Graded",
           "analysis": "Cincinnati was a market favorite near -3, and Carolina ruled out cornerback Jaycee Horn. Cincinnati can lose by four and cover; Carolina’s 4.5 yards per rush gives the home team a path to stay close.",
-          "writeup": "Cincinnati was a market favorite near -3, and Carolina ruled out cornerback Jaycee Horn. Cincinnati can lose by four and cover; Carolina’s 4.5 yards per rush gives the home team a path to stay close."
+          "writeup": "Cincinnati was a market favorite near -3, and Carolina ruled out cornerback Jaycee Horn. Cincinnati can lose by four and cover; Carolina’s 4.5 yards per rush gives the home team a path to stay close.",
+          "result": "Loss",
+          "finalScore": "Carolina 45, Cincinnati 20; Bengals lost by 25.",
+          "settlementSources": [
+            "https://www.espn.com/nfl/boxscore/_/gameId/401873129"
+          ]
         },
         {
           "rank": 3,
@@ -3377,9 +3436,14 @@
           "sport": "NFL",
           "startTime": "1:00 PM ET",
           "commenceTime": "2026-12-20T18:00:00Z",
-          "status": "Pending",
+          "status": "Graded",
           "analysis": "Cleveland allowed 19.9 points a game and entered 9–4 against the spread. The card absorbs a ten-point loss, but Cleveland's own protection issues can create short fields for New York.",
-          "writeup": "Cleveland allowed 19.9 points a game and entered 9–4 against the spread. The card absorbs a ten-point loss, but Cleveland's own protection issues can create short fields for New York."
+          "writeup": "Cleveland allowed 19.9 points a game and entered 9–4 against the spread. The card absorbs a ten-point loss, but Cleveland's own protection issues can create short fields for New York.",
+          "result": "Win",
+          "finalScore": "Cleveland lost 21–13, an eight-point margin.",
+          "settlementSources": [
+            "https://www.espn.com/nfl/boxscore/_/gameId/401873130"
+          ]
         },
         {
           "rank": 4,
@@ -3394,9 +3458,14 @@
           "sport": "NFL",
           "startTime": "1:00 PM ET",
           "commenceTime": "2026-12-20T18:00:00Z",
-          "status": "Pending",
+          "status": "Graded",
           "analysis": "Indianapolis was a small market favorite. Taylor had 94 rushing yards against Tennessee in the first meeting, giving the Colts a path to control pace; Tennessee won that game 26–20.",
-          "writeup": "Indianapolis was a small market favorite. Taylor had 94 rushing yards against Tennessee in the first meeting, giving the Colts a path to control pace; Tennessee won that game 26–20."
+          "writeup": "Indianapolis was a small market favorite. Taylor had 94 rushing yards against Tennessee in the first meeting, giving the Colts a path to control pace; Tennessee won that game 26–20.",
+          "result": "Win",
+          "finalScore": "Indianapolis lost 20–14, a six-point margin.",
+          "settlementSources": [
+            "https://www.espn.com/nfl/boxscore/_/gameId/401873131"
+          ]
         },
         {
           "rank": 5,
@@ -3411,9 +3480,14 @@
           "sport": "NFL",
           "startTime": "1:00 PM ET",
           "commenceTime": "2026-12-20T18:00:00Z",
-          "status": "Pending",
+          "status": "Graded",
           "analysis": "The 40.5 market reference sits nine points below the printed total. Jacksonville is starting Quinn Ewers in place of Trevor Lawrence. Defensive scores and turnovers that set up short drives are the main risks.",
-          "writeup": "The 40.5 market reference sits nine points below the printed total. Jacksonville is starting Quinn Ewers in place of Trevor Lawrence. Defensive scores and turnovers that set up short drives are the main risks."
+          "writeup": "The 40.5 market reference sits nine points below the printed total. Jacksonville is starting Quinn Ewers in place of Trevor Lawrence. Defensive scores and turnovers that set up short drives are the main risks.",
+          "result": "Win",
+          "finalScore": "Jacksonville 16, Houston 10; 26 points.",
+          "settlementSources": [
+            "https://www.espn.com/nfl/boxscore/_/gameId/401873132"
+          ]
         },
         {
           "rank": 6,
@@ -3428,9 +3502,14 @@
           "sport": "NFL",
           "startTime": "1:00 PM ET",
           "commenceTime": "2026-12-20T18:00:00Z",
-          "status": "Pending",
+          "status": "Graded",
           "analysis": "Green Bay was around -13.5 at FanDuel. The printed line still requires a six-point win; it’s a favorite that has to create separation, with a late Miami score the main risk.",
-          "writeup": "Green Bay was around -13.5 at FanDuel. The printed line still requires a six-point win; it’s a favorite that has to create separation, with a late Miami score the main risk."
+          "writeup": "Green Bay was around -13.5 at FanDuel. The printed line still requires a six-point win; it’s a favorite that has to create separation, with a late Miami score the main risk.",
+          "result": "Win",
+          "finalScore": "Green Bay won 28–7, a 21-point margin.",
+          "settlementSources": [
+            "https://www.espn.com/nfl/boxscore/_/gameId/401873133"
+          ]
         },
         {
           "rank": 7,
@@ -3507,8 +3586,8 @@
       "type": "Parlay",
       "market": "10-Pick Big Teaser Parlay",
       "odds": "+650",
-      "status": "Posted",
-      "Status": "Posted",
+      "status": "Graded",
+      "Status": "Graded",
       "releaseStatus": "Published Pick",
       "officialBet": "Yes",
       "publishedSelection": true,
@@ -3556,7 +3635,88 @@
         }
       ],
       "recordScope": "One 1-unit published ticket; do not count legs separately.",
-      "updatedAt": "2026-12-20T12:27:43.363Z"
+      "updatedAt": "2026-12-20T21:21:38.800Z",
+      "legGrades": [
+        {
+          "rank": 1,
+          "pick": "Steelers +5.5",
+          "result": "Pending",
+          "finalScore": ""
+        },
+        {
+          "rank": 2,
+          "pick": "Bengals +4.5",
+          "result": "Loss",
+          "finalScore": "Carolina 45, Cincinnati 20; Bengals lost by 25."
+        },
+        {
+          "rank": 3,
+          "pick": "Browns +10.5",
+          "result": "Win",
+          "finalScore": "Cleveland lost 21–13, an eight-point margin."
+        },
+        {
+          "rank": 4,
+          "pick": "Colts +8.5",
+          "result": "Win",
+          "finalScore": "Indianapolis lost 20–14, a six-point margin."
+        },
+        {
+          "rank": 5,
+          "pick": "JAX/HOU Under 49.5",
+          "result": "Win",
+          "finalScore": "Jacksonville 16, Houston 10; 26 points."
+        },
+        {
+          "rank": 6,
+          "pick": "Packers -5.5",
+          "result": "Win",
+          "finalScore": "Green Bay won 28–7, a 21-point margin."
+        },
+        {
+          "rank": 7,
+          "pick": "Jets +4.5",
+          "result": "Pending",
+          "finalScore": ""
+        },
+        {
+          "rank": 8,
+          "pick": "Cowboys +11.5",
+          "result": "Pending",
+          "finalScore": ""
+        },
+        {
+          "rank": 9,
+          "pick": "DAL/LAR Under 58.5",
+          "result": "Pending",
+          "finalScore": ""
+        },
+        {
+          "rank": 10,
+          "pick": "Raiders +14.5",
+          "result": "Pending",
+          "finalScore": ""
+        }
+      ],
+      "legRecord": "4-1 (5 pending)",
+      "result": "Loss",
+      "Result": "Loss",
+      "outcome": "Loss",
+      "settlementStatus": "Settled",
+      "settledAt": "2026-12-20T21:21:38.800Z",
+      "finalScore": "#33 Bengals +4.5: Carolina 45, Cincinnati 20; Bengals lost by 25. Full ticket is lost. Remaining legs are left pending until those games go final.",
+      "settlementNotes": "#33 Bengals +4.5: Carolina 45, Cincinnati 20; Bengals lost by 25. Full ticket is lost. Remaining legs are left pending until those games go final.",
+      "settlementSources": [
+        "https://www.espn.com/nfl/boxscore/_/gameId/401873129",
+        "https://www.espn.com/nfl/boxscore/_/gameId/401873130",
+        "https://www.espn.com/nfl/boxscore/_/gameId/401873131",
+        "https://www.espn.com/nfl/boxscore/_/gameId/401873132",
+        "https://www.espn.com/nfl/boxscore/_/gameId/401873133"
+      ],
+      "profitLoss": "-1.00u",
+      "profitLossValue": -1,
+      "netUnits": -1,
+      "unitProfitLossKnown": true
     },
     {
       "id": "20261220-delaware-bt2-big-teaser",
@@ -3620,9 +3780,14 @@
           "sport": "NFL",
           "startTime": "1:00 PM ET",
           "commenceTime": "2026-12-20T18:00:00Z",
-          "status": "Pending",
+          "status": "Graded",
           "analysis": "Carolina averaged 4.5 yards per rush against a defense allowing 4.9. That gives the home underdog a route to keep the margin at 11 or less. Horn and starting tackle Ikem Ekwonu were ruled out.",
-          "writeup": "Carolina averaged 4.5 yards per rush against a defense allowing 4.9. That gives the home underdog a route to keep the margin at 11 or less. Horn and starting tackle Ikem Ekwonu were ruled out."
+          "writeup": "Carolina averaged 4.5 yards per rush against a defense allowing 4.9. That gives the home underdog a route to keep the margin at 11 or less. Horn and starting tackle Ikem Ekwonu were ruled out.",
+          "result": "Win",
+          "finalScore": "Carolina won 45–20.",
+          "settlementSources": [
+            "https://www.espn.com/nfl/boxscore/_/gameId/401873129"
+          ]
         },
         {
           "rank": 4,
@@ -3637,9 +3802,14 @@
           "sport": "NFL",
           "startTime": "1:00 PM ET",
           "commenceTime": "2026-12-20T18:00:00Z",
-          "status": "Pending",
+          "status": "Graded",
           "analysis": "The printed under sits seven points above the 55.5 market reference. Carolina’s run game can keep the clock moving and limit possessions, but both offenses averaged more than 27 points and a shootout is the main threat.",
-          "writeup": "The printed under sits seven points above the 55.5 market reference. Carolina’s run game can keep the clock moving and limit possessions, but both offenses averaged more than 27 points and a shootout is the main threat."
+          "writeup": "The printed under sits seven points above the 55.5 market reference. Carolina’s run game can keep the clock moving and limit possessions, but both offenses averaged more than 27 points and a shootout is the main threat.",
+          "result": "Loss",
+          "finalScore": "Carolina 45, Cincinnati 20; 65 combined points.",
+          "settlementSources": [
+            "https://www.espn.com/nfl/boxscore/_/gameId/401873129"
+          ]
         },
         {
           "rank": 5,
@@ -3654,9 +3824,14 @@
           "sport": "NFL",
           "startTime": "1:00 PM ET",
           "commenceTime": "2026-12-20T18:00:00Z",
-          "status": "Pending",
+          "status": "Graded",
           "analysis": "New York was a small home favorite and can lose by up to five here. Cleveland entered with 39 sacks, a real risk for a Giants offense that had allowed 40.",
-          "writeup": "New York was a small home favorite and can lose by up to five here. Cleveland entered with 39 sacks, a real risk for a Giants offense that had allowed 40."
+          "writeup": "New York was a small home favorite and can lose by up to five here. Cleveland entered with 39 sacks, a real risk for a Giants offense that had allowed 40.",
+          "result": "Win",
+          "finalScore": "Giants won 21–13.",
+          "settlementSources": [
+            "https://www.espn.com/nfl/boxscore/_/gameId/401873130"
+          ]
         },
         {
           "rank": 6,
@@ -3671,9 +3846,14 @@
           "sport": "NFL",
           "startTime": "1:00 PM ET",
           "commenceTime": "2026-12-20T18:00:00Z",
-          "status": "Pending",
+          "status": "Graded",
           "analysis": "The comparison total was 41.5. Cleveland’s pass rush and scoring defense support a lower total; turnovers that hand either team a short field work against it.",
-          "writeup": "The comparison total was 41.5. Cleveland’s pass rush and scoring defense support a lower total; turnovers that hand either team a short field work against it."
+          "writeup": "The comparison total was 41.5. Cleveland’s pass rush and scoring defense support a lower total; turnovers that hand either team a short field work against it.",
+          "result": "Win",
+          "finalScore": "Giants 21, Cleveland 13; 34 points.",
+          "settlementSources": [
+            "https://www.espn.com/nfl/boxscore/_/gameId/401873130"
+          ]
         },
         {
           "rank": 7,
@@ -3688,9 +3868,14 @@
           "sport": "NFL",
           "startTime": "1:00 PM ET",
           "commenceTime": "2026-12-20T18:00:00Z",
-          "status": "Pending",
+          "status": "Graded",
           "analysis": "Taking the home dog above seven protects against a one-touchdown loss. Tennessee’s 29.1 points allowed per game and Jonathan Taylor’s workload are the main concerns.",
-          "writeup": "Taking the home dog above seven protects against a one-touchdown loss. Tennessee’s 29.1 points allowed per game and Jonathan Taylor’s workload are the main concerns."
+          "writeup": "Taking the home dog above seven protects against a one-touchdown loss. Tennessee’s 29.1 points allowed per game and Jonathan Taylor’s workload are the main concerns.",
+          "result": "Win",
+          "finalScore": "Tennessee won 20–14.",
+          "settlementSources": [
+            "https://www.espn.com/nfl/boxscore/_/gameId/401873131"
+          ]
         },
         {
           "rank": 8,
@@ -3705,9 +3890,14 @@
           "sport": "NFL",
           "startTime": "1:00 PM ET",
           "commenceTime": "2026-12-20T18:00:00Z",
-          "status": "Pending",
+          "status": "Graded",
           "analysis": "The market total was 46.5, and the first meeting finished at 46. Tennessee’s defense and short-field scoring are the biggest threats to the cushion.",
-          "writeup": "The market total was 46.5, and the first meeting finished at 46. Tennessee’s defense and short-field scoring are the biggest threats to the cushion."
+          "writeup": "The market total was 46.5, and the first meeting finished at 46. Tennessee’s defense and short-field scoring are the biggest threats to the cushion.",
+          "result": "Win",
+          "finalScore": "Tennessee 20, Indianapolis 14; 34 points.",
+          "settlementSources": [
+            "https://www.espn.com/nfl/boxscore/_/gameId/401873131"
+          ]
         },
         {
           "rank": 9,
@@ -3722,9 +3912,14 @@
           "sport": "NFL",
           "startTime": "1:00 PM ET",
           "commenceTime": "2026-12-20T18:00:00Z",
-          "status": "Pending",
+          "status": "Graded",
           "analysis": "The 40.5 market reference sits nine points below the printed total. Jacksonville is starting Quinn Ewers in place of Trevor Lawrence. Defensive scores and turnovers that set up short drives are the main risks.",
-          "writeup": "The 40.5 market reference sits nine points below the printed total. Jacksonville is starting Quinn Ewers in place of Trevor Lawrence. Defensive scores and turnovers that set up short drives are the main risks."
+          "writeup": "The 40.5 market reference sits nine points below the printed total. Jacksonville is starting Quinn Ewers in place of Trevor Lawrence. Defensive scores and turnovers that set up short drives are the main risks.",
+          "result": "Win",
+          "finalScore": "Jacksonville 16, Houston 10; 26 points.",
+          "settlementSources": [
+            "https://www.espn.com/nfl/boxscore/_/gameId/401873132"
+          ]
         },
         {
           "rank": 10,
@@ -3739,9 +3934,14 @@
           "sport": "NFL",
           "startTime": "1:00 PM ET",
           "commenceTime": "2026-12-20T18:00:00Z",
-          "status": "Pending",
+          "status": "Graded",
           "analysis": "Green Bay was around -13.5 at FanDuel. The printed line still requires a six-point win; it’s a favorite that has to create separation, with a late Miami score the main risk.",
-          "writeup": "Green Bay was around -13.5 at FanDuel. The printed line still requires a six-point win; it’s a favorite that has to create separation, with a late Miami score the main risk."
+          "writeup": "Green Bay was around -13.5 at FanDuel. The printed line still requires a six-point win; it’s a favorite that has to create separation, with a late Miami score the main risk.",
+          "result": "Win",
+          "finalScore": "Green Bay won 28–7, a 21-point margin.",
+          "settlementSources": [
+            "https://www.espn.com/nfl/boxscore/_/gameId/401873133"
+          ]
         }
       ],
       "legCount": 10,
@@ -3750,8 +3950,8 @@
       "type": "Parlay",
       "market": "10-Pick Big Teaser Parlay",
       "odds": "+650",
-      "status": "Posted",
-      "Status": "Posted",
+      "status": "Graded",
+      "Status": "Graded",
       "releaseStatus": "Published Pick",
       "officialBet": "Yes",
       "publishedSelection": true,
@@ -3799,7 +3999,88 @@
         }
       ],
       "recordScope": "One 1-unit published ticket; do not count legs separately.",
-      "updatedAt": "2026-12-20T12:27:43.363Z"
+      "updatedAt": "2026-12-20T21:21:38.800Z",
+      "legGrades": [
+        {
+          "rank": 1,
+          "pick": "Ravens +10.5",
+          "result": "Pending",
+          "finalScore": ""
+        },
+        {
+          "rank": 2,
+          "pick": "BAL/PIT Under 46.5",
+          "result": "Pending",
+          "finalScore": ""
+        },
+        {
+          "rank": 3,
+          "pick": "Panthers +11.5",
+          "result": "Win",
+          "finalScore": "Carolina won 45–20."
+        },
+        {
+          "rank": 4,
+          "pick": "CIN/CAR Under 62.5",
+          "result": "Loss",
+          "finalScore": "Carolina 45, Cincinnati 20; 65 combined points."
+        },
+        {
+          "rank": 5,
+          "pick": "Giants +5.5",
+          "result": "Win",
+          "finalScore": "Giants won 21–13."
+        },
+        {
+          "rank": 6,
+          "pick": "CLE/NYG Under 47.5",
+          "result": "Win",
+          "finalScore": "Giants 21, Cleveland 13; 34 points."
+        },
+        {
+          "rank": 7,
+          "pick": "Titans +7.5",
+          "result": "Win",
+          "finalScore": "Tennessee won 20–14."
+        },
+        {
+          "rank": 8,
+          "pick": "IND/TEN Under 54.5",
+          "result": "Win",
+          "finalScore": "Tennessee 20, Indianapolis 14; 34 points."
+        },
+        {
+          "rank": 9,
+          "pick": "JAX/HOU Under 49.5",
+          "result": "Win",
+          "finalScore": "Jacksonville 16, Houston 10; 26 points."
+        },
+        {
+          "rank": 10,
+          "pick": "Packers -5.5",
+          "result": "Win",
+          "finalScore": "Green Bay won 28–7, a 21-point margin."
+        }
+      ],
+      "legRecord": "7-1 (2 pending)",
+      "result": "Loss",
+      "Result": "Loss",
+      "outcome": "Loss",
+      "settlementStatus": "Settled",
+      "settledAt": "2026-12-20T21:21:38.800Z",
+      "finalScore": "#36 CIN/CAR Under 62.5: Carolina 45, Cincinnati 20; 65 combined points. Full ticket is lost. Remaining legs are left pending until those games go final.",
+      "settlementNotes": "#36 CIN/CAR Under 62.5: Carolina 45, Cincinnati 20; 65 combined points. Full ticket is lost. Remaining legs are left pending until those games go final.",
+      "settlementSources": [
+        "https://www.espn.com/nfl/boxscore/_/gameId/401873129",
+        "https://www.espn.com/nfl/boxscore/_/gameId/401873130",
+        "https://www.espn.com/nfl/boxscore/_/gameId/401873131",
+        "https://www.espn.com/nfl/boxscore/_/gameId/401873132",
+        "https://www.espn.com/nfl/boxscore/_/gameId/401873133"
+      ],
+      "profitLoss": "-1.00u",
+      "profitLossValue": -1,
+      "netUnits": -1,
+      "unitProfitLossKnown": true
     },
     {
       "id": "20261220-delaware-bt3-big-teaser",
@@ -3863,9 +4144,14 @@
           "sport": "NFL",
           "startTime": "1:00 PM ET",
           "commenceTime": "2026-12-20T18:00:00Z",
-          "status": "Pending",
+          "status": "Graded",
           "analysis": "Cincinnati was a market favorite near -3, and Carolina ruled out cornerback Jaycee Horn. Cincinnati can lose by four and cover; Carolina’s 4.5 yards per rush gives the home team a path to stay close.",
-          "writeup": "Cincinnati was a market favorite near -3, and Carolina ruled out cornerback Jaycee Horn. Cincinnati can lose by four and cover; Carolina’s 4.5 yards per rush gives the home team a path to stay close."
+          "writeup": "Cincinnati was a market favorite near -3, and Carolina ruled out cornerback Jaycee Horn. Cincinnati can lose by four and cover; Carolina’s 4.5 yards per rush gives the home team a path to stay close.",
+          "result": "Loss",
+          "finalScore": "Carolina 45, Cincinnati 20; Bengals lost by 25.",
+          "settlementSources": [
+            "https://www.espn.com/nfl/boxscore/_/gameId/401873129"
+          ]
         },
         {
           "rank": 4,
@@ -3880,9 +4166,14 @@
           "sport": "NFL",
           "startTime": "1:00 PM ET",
           "commenceTime": "2026-12-20T18:00:00Z",
-          "status": "Pending",
+          "status": "Graded",
           "analysis": "Carolina averaged 4.5 yards per rush against a defense allowing 4.9. That gives the home underdog a route to keep the margin at 11 or less. Horn and starting tackle Ikem Ekwonu were ruled out.",
-          "writeup": "Carolina averaged 4.5 yards per rush against a defense allowing 4.9. That gives the home underdog a route to keep the margin at 11 or less. Horn and starting tackle Ikem Ekwonu were ruled out."
+          "writeup": "Carolina averaged 4.5 yards per rush against a defense allowing 4.9. That gives the home underdog a route to keep the margin at 11 or less. Horn and starting tackle Ikem Ekwonu were ruled out.",
+          "result": "Win",
+          "finalScore": "Carolina won 45–20.",
+          "settlementSources": [
+            "https://www.espn.com/nfl/boxscore/_/gameId/401873129"
+          ]
         },
         {
           "rank": 5,
@@ -3897,9 +4188,14 @@
           "sport": "NFL",
           "startTime": "1:00 PM ET",
           "commenceTime": "2026-12-20T18:00:00Z",
-          "status": "Pending",
+          "status": "Graded",
           "analysis": "Cleveland allowed 19.9 points a game and entered 9–4 against the spread. The card absorbs a ten-point loss, but Cleveland's own protection issues can create short fields for New York.",
-          "writeup": "Cleveland allowed 19.9 points a game and entered 9–4 against the spread. The card absorbs a ten-point loss, but Cleveland's own protection issues can create short fields for New York."
+          "writeup": "Cleveland allowed 19.9 points a game and entered 9–4 against the spread. The card absorbs a ten-point loss, but Cleveland's own protection issues can create short fields for New York.",
+          "result": "Win",
+          "finalScore": "Cleveland lost 21–13, an eight-point margin.",
+          "settlementSources": [
+            "https://www.espn.com/nfl/boxscore/_/gameId/401873130"
+          ]
         },
         {
           "rank": 6,
@@ -3914,9 +4210,14 @@
           "sport": "NFL",
           "startTime": "1:00 PM ET",
           "commenceTime": "2026-12-20T18:00:00Z",
-          "status": "Pending",
+          "status": "Graded",
           "analysis": "Indianapolis was a small market favorite. Taylor had 94 rushing yards against Tennessee in the first meeting, giving the Colts a path to control pace; Tennessee won that game 26–20.",
-          "writeup": "Indianapolis was a small market favorite. Taylor had 94 rushing yards against Tennessee in the first meeting, giving the Colts a path to control pace; Tennessee won that game 26–20."
+          "writeup": "Indianapolis was a small market favorite. Taylor had 94 rushing yards against Tennessee in the first meeting, giving the Colts a path to control pace; Tennessee won that game 26–20.",
+          "result": "Win",
+          "finalScore": "Indianapolis lost 20–14, a six-point margin.",
+          "settlementSources": [
+            "https://www.espn.com/nfl/boxscore/_/gameId/401873131"
+          ]
         },
         {
           "rank": 7,
@@ -3931,9 +4232,14 @@
           "sport": "NFL",
           "startTime": "1:00 PM ET",
           "commenceTime": "2026-12-20T18:00:00Z",
-          "status": "Pending",
+          "status": "Graded",
           "analysis": "Jacksonville’s defense entered at 17.2 points allowed per game and can help keep this inside 12. Trevor Lawrence is out and Quinn Ewers starts, so offensive turnovers are a material risk.",
-          "writeup": "Jacksonville’s defense entered at 17.2 points allowed per game and can help keep this inside 12. Trevor Lawrence is out and Quinn Ewers starts, so offensive turnovers are a material risk."
+          "writeup": "Jacksonville’s defense entered at 17.2 points allowed per game and can help keep this inside 12. Trevor Lawrence is out and Quinn Ewers starts, so offensive turnovers are a material risk.",
+          "result": "Win",
+          "finalScore": "Jacksonville won 16–10.",
+          "settlementSources": [
+            "https://www.espn.com/nfl/boxscore/_/gameId/401873132"
+          ]
         },
         {
           "rank": 8,
@@ -3993,8 +4299,8 @@
       "type": "Parlay",
       "market": "10-Pick Big Teaser Parlay",
       "odds": "+650",
-      "status": "Posted",
-      "Status": "Posted",
+      "status": "Graded",
+      "Status": "Graded",
       "releaseStatus": "Published Pick",
       "officialBet": "Yes",
       "publishedSelection": true,
@@ -4042,7 +4348,87 @@
         }
       ],
       "recordScope": "One 1-unit published ticket; do not count legs separately.",
-      "updatedAt": "2026-12-20T12:27:43.363Z"
+      "updatedAt": "2026-12-20T21:21:38.800Z",
+      "legGrades": [
+        {
+          "rank": 1,
+          "pick": "Steelers +5.5",
+          "result": "Pending",
+          "finalScore": ""
+        },
+        {
+          "rank": 2,
+          "pick": "Ravens +10.5",
+          "result": "Pending",
+          "finalScore": ""
+        },
+        {
+          "rank": 3,
+          "pick": "Bengals +4.5",
+          "result": "Loss",
+          "finalScore": "Carolina 45, Cincinnati 20; Bengals lost by 25."
+        },
+        {
+          "rank": 4,
+          "pick": "Panthers +11.5",
+          "result": "Win",
+          "finalScore": "Carolina won 45–20."
+        },
+        {
+          "rank": 5,
+          "pick": "Browns +10.5",
+          "result": "Win",
+          "finalScore": "Cleveland lost 21–13, an eight-point margin."
+        },
+        {
+          "rank": 6,
+          "pick": "Colts +8.5",
+          "result": "Win",
+          "finalScore": "Indianapolis lost 20–14, a six-point margin."
+        },
+        {
+          "rank": 7,
+          "pick": "Jaguars +11.5",
+          "result": "Win",
+          "finalScore": "Jacksonville won 16–10."
+        },
+        {
+          "rank": 8,
+          "pick": "Cardinals +11.5",
+          "result": "Pending",
+          "finalScore": ""
+        },
+        {
+          "rank": 9,
+          "pick": "Rams +4.5",
+          "result": "Pending",
+          "finalScore": ""
+        },
+        {
+          "rank": 10,
+          "pick": "Raiders +14.5",
+          "result": "Pending",
+          "finalScore": ""
+        }
+      ],
+      "legRecord": "4-1 (5 pending)",
+      "result": "Loss",
+      "Result": "Loss",
+      "outcome": "Loss",
+      "settlementStatus": "Settled",
+      "settledAt": "2026-12-20T21:21:38.800Z",
+      "finalScore": "#33 Bengals +4.5: Carolina 45, Cincinnati 20; Bengals lost by 25. Full ticket is lost. Remaining legs are left pending until those games go final.",
+      "settlementNotes": "#33 Bengals +4.5: Carolina 45, Cincinnati 20; Bengals lost by 25. Full ticket is lost. Remaining legs are left pending until those games go final.",
+      "settlementSources": [
+        "https://www.espn.com/nfl/boxscore/_/gameId/401873129",
+        "https://www.espn.com/nfl/boxscore/_/gameId/401873130",
+        "https://www.espn.com/nfl/boxscore/_/gameId/401873131",
+        "https://www.espn.com/nfl/boxscore/_/gameId/401873132"
+      ],
+      "profitLoss": "-1.00u",
+      "profitLossValue": -1,
+      "netUnits": -1,
+      "unitProfitLossKnown": true
     },
     {
       "id": "20261219-nfl-nba-four-leg-parlay",
@@ -11195,6 +11581,6 @@
     }
   ],
   "longshots": [],
-  "gradedAt": "2026-12-20T05:11:06.517Z",
-  "updatedAt": "2026-12-20T17:22:29.514Z"
+  "gradedAt": "2026-12-20T21:21:38.800Z",
+  "updatedAt": "2026-12-20T21:21:38.800Z"
 }
