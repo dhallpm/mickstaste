@@ -286,7 +286,26 @@ function renderCanonicalRows(data={}){const body=document.getElementById('result
 function renderCanonicalResults(data={}){renderCanonicalSummary(data);renderCanonicalRows(data)}
 window.renderCanonicalResults=renderCanonicalResults
 window.canonicalRowsFromPayload=canonicalRowsFromPayload
-function renderLongshots(id,rows){const el=document.getElementById(id);if(!el)return;el.innerHTML=tableRows(rows.slice(0,70),[r=>displayDate(val(r,'date')),r=>esc(val(r,'risk')||val(r,'category')||'Longshots'),r=>esc(customerTitle(val(r,'pick'))||val(r,'game')||'Parlay'),r=>`<div class="max-w-[420px] whitespace-pre-wrap">${esc(val(r,'legs')||val(r,'writeup')||'--')}</div>`,r=>esc(val(r,'grade')||'--'),r=>statusCell(r),r=>esc(val(r,'pl')||'--'),r=>esc(val(r,'notes')||'No additional notes recorded.')],'No Longshots History rows loaded yet.');labelResponsiveLedger(el)}
+function renderLongshotLegResults(row={}){
+  const textOnly=(...values)=>values.find(value=>typeof value==='string'&&value.trim())?.trim()||'';
+  for(const value of [row.legGrades,row.legResults,row.legs,row.legSelections,row.Legs]){
+    if(Array.isArray(value)){
+      const items=value.flatMap(leg=>{
+        if(typeof leg==='string')return leg.trim()?[esc(leg.trim())]:[];
+        if(!leg||typeof leg!=='object')return [];
+        const pick=textOnly(leg.pick,leg.selection,leg.label);
+        const result=textOnly(leg.result,leg.outcome);
+        const final=textOnly(leg.final,leg.finalScore);
+        if(!pick&&!result&&!final)return [];
+        return [`${pick?esc(pick):'Leg'}${result?` — <strong class="${canonicalResultClass(result)}">${esc(result)}</strong>`:''}${final?`: ${esc(final)}`:''}`];
+      });
+      if(items.length)return `<ul class="max-w-[420px] list-disc space-y-1 pl-4">${items.map(item=>`<li>${item}</li>`).join('')}</ul>`;
+    }
+    if(typeof value==='string'&&value.trim())return `<div class="max-w-[420px] whitespace-pre-wrap">${esc(value.trim())}</div>`;
+  }
+  return `<div class="max-w-[420px] whitespace-pre-wrap">${esc(textOnly(row.writeup,row.Writeup)||'--')}</div>`;
+}
+function renderLongshots(id,rows){const el=document.getElementById(id);if(!el)return;el.innerHTML=tableRows(rows.slice(0,70),[r=>displayDate(val(r,'date')),r=>esc(val(r,'risk')||val(r,'category')||'Longshots'),r=>esc(customerTitle(val(r,'pick'))||val(r,'game')||'Parlay'),renderLongshotLegResults,r=>esc(val(r,'grade')||'--'),r=>statusCell(r),r=>esc(canonicalProfitDisplay(r)),r=>esc(val(r,'notes')||'No additional notes recorded.')],'No Longshots History rows loaded yet.');labelResponsiveLedger(el)}
 function isPropCard(r){return isPropMarket(r)}
 function extractedPlayerFromPick(text){const pick=customerTitle(text);if(!pick||/^(?:over|under)\b/i.test(pick))return'';const match=pick.match(/^(.+?)\s+(?:over|under|anytime|hrr\b|hits?\b|runs?\b|rbi\b|rbis\b|strikeouts?\b|ks?\b|shots?\b|sog\b|points?\b|rebounds?\b|assists?\b|saves?\b|goals?\b|[0-9.]+\+)/i);return match?match[1].trim():''}
 function propPlayer(r){return val(r,'player')||extractedPlayerFromPick(val(r,'pick'))}
