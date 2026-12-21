@@ -2,7 +2,7 @@
   "success": true,
   "source": "published-active-card-static",
   "sourceOfTruth": "Micks Picks publish data",
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "totalExposure": 0,
   "free": [
     {
@@ -504,6 +504,336 @@
   ],
   "vipVault": [],
   "props": [
+    {
+      "date": "2026-12-21",
+      "eventDate": "2026-12-21",
+      "access": "free",
+      "sportsbook": "BetRivers Delaware",
+      "status": "Pending",
+      "Status": "Pending",
+      "releaseStatus": "Previously Placed Ticket",
+      "publishedSelection": true,
+      "betPlaced": true,
+      "userConfirmedTicket": true,
+      "officialBet": "No",
+      "excludeFromRecord": false,
+      "hideWagerAmounts": true,
+      "showFullAnalysis": true,
+      "expandableAnalysis": true,
+      "updatedAt": "2026-12-21T21:04:00Z",
+      "oddsSource": "Accepted BetRivers Delaware odds",
+      "recordScope": "One placed ticket for win/loss tracking; wager and unit profit/loss not disclosed.",
+      "unitProfitLossKnown": false,
+      "id": "20261221-betrivers-castle-assists8",
+      "section": "Props Lab",
+      "sport": "NBA",
+      "league": "NBA",
+      "game": "Milwaukee Bucks at San Antonio Spurs",
+      "player": "Stephon Castle",
+      "prop": "Assists",
+      "market": "Player Assists",
+      "type": "Player Prop",
+      "line": 8,
+      "lineNumber": "Stephon Castle 8+ assists",
+      "pick": "Stephon Castle 8+ assists",
+      "cardTitle": "Stephon Castle 8+ assists",
+      "startTime": "8:00 PM ET",
+      "commenceTime": "2026-12-22T01:00:00Z",
+      "odds": "-130",
+      "writeup": "Castle has reached eight assists in four consecutive games (14, 8, 10 and 9). With Fox, Wembanyama and Vassell absent, his playmaking role remains central.",
+      "homePreview": "Castle has reached eight assists in four consecutive games (14, 8, 10 and 9). With Fox, Wembanyama and Vassell absent, his playmaking role remains central.",
+      "fullAnalysis": "Matchup and path\nWith Victor Wembanyama and Devin Vassell out and De'Aaron Fox and Keldon Johnson still sidelined, Castle is positioned to handle a larger share of the creation and guard minutes. Dylan Harper also handles the ball, so the redistribution is not automatic.\n\nKey metrics\nCastle posted 11 and 8 assists in the two games Wembanyama missed this season, including eight at Milwaukee on Nov. 30. He has distributed well in recent games even with Wembanyama playing.\n\nRisk and accepted price\nSan Antonio is on the second night of a back-to-back and is playing its seventh game in ten days; fatigue, foul trouble or a comfortable lead can shorten his minutes. Assists also require teammates to make shots. The recorded -130 price implies a 56.5% break-even rate; the short samples are not a probability forecast.",
+      "sourceLinks": [
+        {
+          "title": "Castle game log",
+          "url": "https://www.statmuse.com/nba/player/stephon-castle-30391/game-log"
+        },
+        {
+          "title": "Castle without Wembanyama, 2026–27",
+          "url": "https://www.statmuse.com/nba/ask/stephon-castle-stats-without-wemby-in-the-spurs-this-season"
+        },
+        {
+          "title": "Spurs injury and schedule update",
+          "url": "https://www.mysanantonio.com/sports/spurs/article/is-victor-wembanyama-playing-tonight-22591840.php"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "eventDate": "2026-12-21",
+      "access": "free",
+      "sportsbook": "BetRivers Delaware",
+      "status": "Pending",
+      "Status": "Pending",
+      "releaseStatus": "Previously Placed Ticket",
+      "publishedSelection": true,
+      "betPlaced": true,
+      "userConfirmedTicket": true,
+      "officialBet": "No",
+      "excludeFromRecord": false,
+      "hideWagerAmounts": true,
+      "showFullAnalysis": true,
+      "expandableAnalysis": true,
+      "updatedAt": "2026-12-21T21:04:00Z",
+      "oddsSource": "Accepted BetRivers Delaware odds",
+      "recordScope": "One placed ticket for win/loss tracking; wager and unit profit/loss not disclosed.",
+      "unitProfitLossKnown": false,
+      "id": "20261221-betrivers-castle-rebounds6",
+      "section": "Props Lab",
+      "sport": "NBA",
+      "league": "NBA",
+      "game": "Milwaukee Bucks at San Antonio Spurs",
+      "player": "Stephon Castle",
+      "prop": "Rebounds",
+      "market": "Player Rebounds",
+      "type": "Player Prop",
+      "line": 6,
+      "lineNumber": "Stephon Castle 6+ rebounds",
+      "pick": "Stephon Castle 6+ rebounds",
+      "cardTitle": "Stephon Castle 6+ rebounds",
+      "startTime": "8:00 PM ET",
+      "commenceTime": "2026-12-22T01:00:00Z",
+      "odds": "-132",
+      "writeup": "Castle collected eight and eleven rebounds in the two games Wembanyama missed this season. With the starting center out, guard rebounding becomes a more plausible source of extra production.",
+      "homePreview": "Castle collected eight and eleven rebounds in the two games Wembanyama missed this season. With the starting center out, guard rebounding becomes a more plausible source of extra production.",
+      "fullAnalysis": "Matchup and path\nWembanyama's absence frees defensive rebounding opportunities for other Spurs. Castle's size and ability to initiate the break after a rebound give him a path to six boards, although the replacement bigs can still absorb much of the work.\n\nKey metrics\nIn the Nov. 23 Sacramento and Nov. 30 Milwaukee games without Wembanyama, Castle grabbed eight and eleven boards respectively. In his latest three games with Wembanyama he had two, four and four boards, which is a meaningful counterpoint.\n\nRisk and accepted price\nSan Antonio is on the second night of a back-to-back and is playing its seventh game in ten days; fatigue, foul trouble or a comfortable lead can shorten his minutes. A return to his recent ordinary rebounding volume would miss the mark. At -132, the implied break-even rate is 56.9%; only two prior games form the no-Wembanyama comparison.",
+      "sourceLinks": [
+        {
+          "title": "Castle without Wembanyama, 2026–27",
+          "url": "https://www.statmuse.com/nba/ask/stephon-castle-stats-without-wemby-in-the-spurs-this-season"
+        },
+        {
+          "title": "Castle game log",
+          "url": "https://www.statmuse.com/nba/player/stephon-castle-30391/game-log"
+        },
+        {
+          "title": "Spurs injury and schedule update",
+          "url": "https://www.mysanantonio.com/sports/spurs/article/is-victor-wembanyama-playing-tonight-22591840.php"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "eventDate": "2026-12-21",
+      "access": "free",
+      "sportsbook": "BetRivers Delaware",
+      "status": "Pending",
+      "Status": "Pending",
+      "releaseStatus": "Previously Placed Ticket",
+      "publishedSelection": true,
+      "betPlaced": true,
+      "userConfirmedTicket": true,
+      "officialBet": "No",
+      "excludeFromRecord": false,
+      "hideWagerAmounts": true,
+      "showFullAnalysis": true,
+      "expandableAnalysis": true,
+      "updatedAt": "2026-12-21T21:04:00Z",
+      "oddsSource": "Accepted BetRivers Delaware odds",
+      "recordScope": "One placed ticket for win/loss tracking; wager and unit profit/loss not disclosed.",
+      "unitProfitLossKnown": false,
+      "id": "20261221-betrivers-castle-ra15",
+      "section": "Props Lab",
+      "sport": "NBA",
+      "league": "NBA",
+      "game": "Milwaukee Bucks at San Antonio Spurs",
+      "player": "Stephon Castle",
+      "prop": "Rebounds + Assists",
+      "market": "Player Rebounds + Assists",
+      "type": "Player Prop",
+      "line": 15,
+      "lineNumber": "Stephon Castle 15+ rebounds and assists",
+      "pick": "Stephon Castle 15+ rebounds and assists",
+      "cardTitle": "Stephon Castle 15+ rebounds and assists",
+      "startTime": "8:00 PM ET",
+      "commenceTime": "2026-12-22T01:00:00Z",
+      "odds": "+150",
+      "originalOdds": "+115",
+      "profitBoost": true,
+      "writeup": "Castle finished with 19 combined boards and assists in both earlier games without Wembanyama, including the prior Milwaukee matchup. Tonight's absences create a similar opportunity, but the sample is small.",
+      "homePreview": "Castle finished with 19 combined boards and assists in both earlier games without Wembanyama, including the prior Milwaukee matchup. Tonight's absences create a similar opportunity, but the sample is small.",
+      "fullAnalysis": "Matchup and path\nWith Victor Wembanyama and Devin Vassell out and De'Aaron Fox and Keldon Johnson still sidelined, Castle is positioned to handle a larger share of the creation and guard minutes. Dylan Harper also handles the ball, so the redistribution is not automatic.\n\nKey metrics\nOn Nov. 23 at Sacramento, Castle recorded eight rebounds and eleven assists; at Milwaukee on Nov. 30 he logged eleven rebounds and eight assists. Both add to 19. His last three combined totals were 10, 14 and 13 with Wembanyama available.\n\nRisk and accepted price\nSan Antonio is on the second night of a back-to-back and is playing its seventh game in ten days; fatigue, foul trouble or a comfortable lead can shorten his minutes. The combination can reach 15 through either category, but all three Castle tickets share the same minutes and game script. The accepted boost raised +115 to the displayed +150, an approximately 40.0% break-even rate. No independent hit probability is assigned.",
+      "sourceLinks": [
+        {
+          "title": "Castle without Wembanyama, 2026–27",
+          "url": "https://www.statmuse.com/nba/ask/stephon-castle-stats-without-wemby-in-the-spurs-this-season"
+        },
+        {
+          "title": "Castle game log",
+          "url": "https://www.statmuse.com/nba/player/stephon-castle-30391/game-log"
+        },
+        {
+          "title": "Spurs injury and schedule update",
+          "url": "https://www.mysanantonio.com/sports/spurs/article/is-victor-wembanyama-playing-tonight-22591840.php"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "eventDate": "2026-12-21",
+      "access": "free",
+      "sportsbook": "BetRivers Delaware",
+      "status": "Pending",
+      "Status": "Pending",
+      "releaseStatus": "Previously Placed Ticket",
+      "publishedSelection": true,
+      "betPlaced": true,
+      "userConfirmedTicket": true,
+      "officialBet": "No",
+      "excludeFromRecord": false,
+      "hideWagerAmounts": true,
+      "showFullAnalysis": true,
+      "expandableAnalysis": true,
+      "updatedAt": "2026-12-21T21:04:00Z",
+      "oddsSource": "Accepted BetRivers Delaware odds",
+      "recordScope": "One placed ticket for win/loss tracking; wager and unit profit/loss not disclosed.",
+      "unitProfitLossKnown": false,
+      "id": "20261221-betrivers-champagnie-threes3",
+      "section": "Props Lab",
+      "sport": "NBA",
+      "league": "NBA",
+      "game": "Milwaukee Bucks at San Antonio Spurs",
+      "player": "Julian Champagnie",
+      "prop": "3-Pointers Made",
+      "market": "Player 3-Pointers Made",
+      "type": "Player Prop",
+      "line": 3,
+      "lineNumber": "Julian Champagnie 3+ made three-pointers",
+      "pick": "Julian Champagnie 3+ made three-pointers",
+      "cardTitle": "Julian Champagnie 3+ made three-pointers",
+      "startTime": "8:00 PM ET",
+      "commenceTime": "2026-12-22T01:00:00Z",
+      "odds": "-167",
+      "writeup": "Champagnie made six and seven threes on 13 and 12 attempts in the two games Wembanyama missed, with the seven coming against Milwaukee. The Bucks have allowed 15.1 made threes per game.",
+      "homePreview": "Champagnie made six and seven threes on 13 and 12 attempts in the two games Wembanyama missed, with the seven coming against Milwaukee. The Bucks have allowed 15.1 made threes per game.",
+      "fullAnalysis": "Matchup and path\nWembanyama and Vassell being out removes two scoring options, creating a plausible opportunity for Champagnie to take more perimeter shots. Milwaukee's perimeter defense has allowed a substantial volume of made threes.\n\nKey metrics\nChampagnie went 6-for-13 from deep at Sacramento on Nov. 23 and 7-for-12 at Milwaukee on Nov. 30 without Wembanyama. He also made four threes on ten attempts in Sunday's New Orleans game.\n\nRisk and accepted price\nThe two-game split is small and his recent shooting has been inconsistent. San Antonio's compressed schedule and a potential one-sided game could reduce playing time. At -167, the break-even rate is 62.5%; the same leg is also present in the parlay.",
+      "sourceLinks": [
+        {
+          "title": "Champagnie without Wembanyama, 2026–27",
+          "url": "https://www.statmuse.com/nba/ask/julian-champaigne-stats-without-wembanyama-this-season"
+        },
+        {
+          "title": "Spurs–Bucks matchup preview",
+          "url": "https://www.poundingtherock.com/spurs-game-previews/112384/game-preview-san-antonio-spurs-vs-milwaukee-bucks"
+        },
+        {
+          "title": "Spurs injury and schedule update",
+          "url": "https://www.mysanantonio.com/sports/spurs/article/is-victor-wembanyama-playing-tonight-22591840.php"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "eventDate": "2026-12-21",
+      "access": "free",
+      "sportsbook": "BetRivers Delaware",
+      "status": "Pending",
+      "Status": "Pending",
+      "releaseStatus": "Previously Placed Ticket",
+      "publishedSelection": true,
+      "betPlaced": true,
+      "userConfirmedTicket": true,
+      "officialBet": "No",
+      "excludeFromRecord": false,
+      "hideWagerAmounts": true,
+      "showFullAnalysis": true,
+      "expandableAnalysis": true,
+      "updatedAt": "2026-12-21T21:04:00Z",
+      "oddsSource": "Accepted BetRivers Delaware odds",
+      "recordScope": "One placed ticket for win/loss tracking; wager and unit profit/loss not disclosed.",
+      "unitProfitLossKnown": false,
+      "id": "20261221-betrivers-henry-receptions3",
+      "section": "Props Lab",
+      "sport": "NFL",
+      "league": "NFL",
+      "game": "New England Patriots at Kansas City Chiefs",
+      "player": "Hunter Henry",
+      "prop": "Receptions",
+      "market": "Player Receptions",
+      "type": "Player Prop",
+      "line": 3,
+      "lineNumber": "Hunter Henry 3+ receptions",
+      "pick": "Hunter Henry 3+ receptions",
+      "cardTitle": "Hunter Henry 3+ receptions",
+      "startTime": "8:15 PM ET",
+      "commenceTime": "2026-12-22T01:15:00Z",
+      "odds": "-141",
+      "originalOdds": "-155",
+      "profitBoost": true,
+      "writeup": "Henry recorded three catches on six targets last week and has 44 catches on 53 targets this season. New England's tight-end short-area routes offer a path against Kansas City's strong outside coverage.",
+      "homePreview": "Henry recorded three catches on six targets last week and has 44 catches on 53 targets this season. New England's tight-end short-area routes offer a path against Kansas City's strong outside coverage.",
+      "fullAnalysis": "Matchup and path\nWith Kansas City's strong pass defense, quick underneath completions to the tight end can be an outlet when deeper routes are covered. The receiving threshold is three catches rather than requiring a large yardage total.\n\nKey metrics\nHenry has averaged approximately 3.4 receptions across New England's first 13 games, and had three for 43 yards last week on six targets. Kansas City ranks third in passing yards allowed in the NFL capsule.\n\nRisk and accepted price\nQuarterback availability and New England's ability to sustain drives are significant risks, and Kansas City's secondary is formidable. The accepted displayed boosted price is -141, from -155, requiring approximately 58.5% to break even.",
+      "sourceLinks": [
+        {
+          "title": "Hunter Henry receiving workload",
+          "url": "https://www.fanduel.com/research/nfl/player-news?team=16"
+        },
+        {
+          "title": "Monday night personnel and role preview",
+          "url": "https://dknetwork.draftkings.com/2026/12/20/patriots-at-chiefs-nfl-dfs-showdown-picks-and-strategy-for-monday-night-football/"
+        },
+        {
+          "title": "NFL Week 15 matchup capsule",
+          "url": "https://media.nfl.com/content/dam/communications/football-communications/2026/capsules/Week%2015%20Capsules.pdf#page=16"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "eventDate": "2026-12-21",
+      "access": "free",
+      "sportsbook": "BetRivers Delaware",
+      "status": "Pending",
+      "Status": "Pending",
+      "releaseStatus": "Previously Placed Ticket",
+      "publishedSelection": true,
+      "betPlaced": true,
+      "userConfirmedTicket": true,
+      "officialBet": "No",
+      "excludeFromRecord": false,
+      "hideWagerAmounts": true,
+      "showFullAnalysis": true,
+      "expandableAnalysis": true,
+      "updatedAt": "2026-12-21T21:04:00Z",
+      "oddsSource": "Accepted BetRivers Delaware odds",
+      "recordScope": "One placed ticket for win/loss tracking; wager and unit profit/loss not disclosed.",
+      "unitProfitLossKnown": false,
+      "id": "20261221-betrivers-downs-touchdown",
+      "section": "Props Lab",
+      "sport": "NFL",
+      "league": "NFL",
+      "game": "New England Patriots at Kansas City Chiefs",
+      "player": "Josh Downs",
+      "prop": "Touchdown Scorer",
+      "market": "Player Touchdown Scorer",
+      "type": "Player Prop",
+      "line": 1,
+      "lineNumber": "Josh Downs anytime touchdown scorer",
+      "pick": "Josh Downs anytime touchdown scorer",
+      "cardTitle": "Josh Downs anytime touchdown scorer",
+      "startTime": "8:15 PM ET",
+      "commenceTime": "2026-12-22T01:15:00Z",
+      "odds": "+306",
+      "originalOdds": "+245",
+      "profitBoost": true,
+      "writeup": "Downs is a Kansas City receiving option against a New England pass defense ranked 25th in net passing yards allowed. The matchup creates scoring opportunities, but a touchdown remains a high-variance event.",
+      "homePreview": "Downs is a Kansas City receiving option against a New England pass defense ranked 25th in net passing yards allowed. The matchup creates scoring opportunities, but a touchdown remains a high-variance event.",
+      "fullAnalysis": "Matchup and path\nKansas City's passing offense can attack New England's weaker coverage. Downs' target share on routes is a reason he can be involved in a scoring drive; other Chiefs compete for red-zone touches.\n\nKey metrics\nDowns caught eight passes for 86 yards against the Rams on Dec. 3, but his NFL log shows no touchdowns in his last four appearances; two scores in his last nine games illustrate the volatility.\n\nRisk and accepted price\nThe touchdown is necessary regardless of his catch or yardage total. Quarterback health and Walker/Kelce red-zone competition are meaningful negatives. The accepted profit boost moved +245 to displayed +306, implying approximately 24.6% break-even; this is not a modeled win probability.",
+      "sourceLinks": [
+        {
+          "title": "Josh Downs game log",
+          "url": "https://www.nfl.com/players/josh-downs/stats/logs/2026/"
+        },
+        {
+          "title": "Kansas City passing role and matchup",
+          "url": "https://www.covers.com/nfl/patriots-vs-chiefs-prediction-picks-odds-dec-21-2026"
+        },
+        {
+          "title": "NFL Week 15 matchup capsule",
+          "url": "https://media.nfl.com/content/dam/communications/football-communications/2026/capsules/Week%2015%20Capsules.pdf#page=16"
+        }
+      ]
+    },
     {
       "date": "2026-12-20",
       "eventDate": "2026-12-20",
@@ -3145,6 +3475,166 @@
     }
   ],
   "lottoParlays": [
+    {
+      "date": "2026-12-21",
+      "eventDate": "2026-12-21",
+      "access": "free",
+      "sportsbook": "BetRivers Delaware",
+      "status": "Pending",
+      "Status": "Pending",
+      "releaseStatus": "Previously Placed Ticket",
+      "publishedSelection": true,
+      "betPlaced": true,
+      "userConfirmedTicket": true,
+      "officialBet": "No",
+      "excludeFromRecord": false,
+      "hideWagerAmounts": true,
+      "showFullAnalysis": true,
+      "expandableAnalysis": true,
+      "updatedAt": "2026-12-21T21:04:00Z",
+      "oddsSource": "Accepted BetRivers Delaware odds",
+      "recordScope": "One placed ticket for win/loss tracking; wager and unit profit/loss not disclosed.",
+      "unitProfitLossKnown": false,
+      "id": "20261221-betrivers-cross-sport-four-leg",
+      "section": "Lotto Parlays",
+      "sport": "Multi-Sport",
+      "league": "NFL / NBA",
+      "game": "New England Patriots at Kansas City Chiefs / Milwaukee Bucks at San Antonio Spurs / Philadelphia 76ers at Charlotte Hornets",
+      "cardTitle": "NFL / NBA Four-Leg Parlay",
+      "type": "Parlay",
+      "market": "Four-Leg Parlay",
+      "pick": "Kenneth Walker III anytime touchdown scorer / Travis Kelce 30+ receiving yards / Julian Champagnie 3+ made three-pointers / Tyrese Maxey 22+ points",
+      "lineNumber": "Four legs",
+      "legs": "Kenneth Walker III anytime touchdown scorer | Travis Kelce 30+ receiving yards | Julian Champagnie 3+ made three-pointers | Tyrese Maxey 22+ points",
+      "legSelections": [
+        {
+          "rank": 1,
+          "player": "Kenneth Walker III",
+          "pick": "Kenneth Walker III anytime touchdown scorer",
+          "selection": "Kenneth Walker III anytime touchdown scorer",
+          "sport": "NFL",
+          "game": "New England Patriots at Kansas City Chiefs",
+          "market": "Touchdown Scorer",
+          "line": 1,
+          "period": "full-game",
+          "overtimeIncluded": true,
+          "status": "Pending",
+          "startTime": "8:15 PM ET",
+          "commenceTime": "2026-12-22T01:15:00Z",
+          "writeup": "Walker logged 20 and 19 rushing attempts in his last two outings and scored on Dec. 3. Kansas City at home can lean on its backfield near the goal line, but touchdown distribution is unpredictable.",
+          "analysis": "Walker logged 20 and 19 rushing attempts in his last two outings and scored on Dec. 3. Kansas City at home can lean on its backfield near the goal line, but touchdown distribution is unpredictable.",
+          "sgpGroup": "ne-kc"
+        },
+        {
+          "rank": 2,
+          "player": "Travis Kelce",
+          "pick": "Travis Kelce 30+ receiving yards",
+          "selection": "Travis Kelce 30+ receiving yards",
+          "sport": "NFL",
+          "game": "New England Patriots at Kansas City Chiefs",
+          "market": "Receiving Yards",
+          "line": 30,
+          "period": "full-game",
+          "overtimeIncluded": true,
+          "status": "Pending",
+          "startTime": "8:15 PM ET",
+          "commenceTime": "2026-12-22T01:15:00Z",
+          "writeup": "Kelce posted seven catches for 100 yards last week and reached 30 receiving yards in 11 of 13 appearances. New England ranks 25th in net passing yards conceded; quarterback health and competition for targets remain risks.",
+          "analysis": "Kelce posted seven catches for 100 yards last week and reached 30 receiving yards in 11 of 13 appearances. New England ranks 25th in net passing yards conceded; quarterback health and competition for targets remain risks.",
+          "sgpGroup": "ne-kc"
+        },
+        {
+          "rank": 3,
+          "player": "Julian Champagnie",
+          "pick": "Julian Champagnie 3+ made three-pointers",
+          "selection": "Julian Champagnie 3+ made three-pointers",
+          "sport": "NBA",
+          "game": "Milwaukee Bucks at San Antonio Spurs",
+          "market": "3-Pointers Made",
+          "line": 3,
+          "period": "full-game",
+          "overtimeIncluded": true,
+          "status": "Pending",
+          "startTime": "8:00 PM ET",
+          "commenceTime": "2026-12-22T01:00:00Z",
+          "writeup": "Champagnie made six and seven threes on 13 and 12 attempts in the two games Wembanyama missed, with the seven coming against Milwaukee. The Bucks have allowed 15.1 made threes per game.",
+          "analysis": "Champagnie made six and seven threes on 13 and 12 attempts in the two games Wembanyama missed, with the seven coming against Milwaukee. The Bucks have allowed 15.1 made threes per game.",
+          "odds": "-167"
+        },
+        {
+          "rank": 4,
+          "player": "Tyrese Maxey",
+          "pick": "Tyrese Maxey 22+ points",
+          "selection": "Tyrese Maxey 22+ points",
+          "sport": "NBA",
+          "game": "Philadelphia 76ers at Charlotte Hornets",
+          "market": "Points",
+          "line": 22,
+          "period": "full-game",
+          "overtimeIncluded": true,
+          "status": "Pending",
+          "startTime": "7:00 PM ET",
+          "commenceTime": "2026-12-22T00:00:00Z",
+          "writeup": "Maxey put up 38 points in the prior Charlotte meeting and 31 in his latest Dallas game. With Joel Embiid ruled out, Maxey can absorb additional shots; his 24.5 season scoring average is above the 22-point threshold, though cold shooting remains possible.",
+          "analysis": "Maxey put up 38 points in the prior Charlotte meeting and 31 in his latest Dallas game. With Joel Embiid ruled out, Maxey can absorb additional shots; his 24.5 season scoring average is above the 22-point threshold, though cold shooting remains possible.",
+          "odds": "-265"
+        }
+      ],
+      "legCount": 4,
+      "requestedLegCount": 4,
+      "openSlots": 0,
+      "sgpGroups": [
+        {
+          "id": "ne-kc",
+          "game": "New England Patriots at Kansas City Chiefs",
+          "odds": "+123",
+          "legRanks": [
+            1,
+            2
+          ]
+        }
+      ],
+      "startTime": "7:00 PM ET",
+      "commenceTime": "2026-12-22T00:00:00Z",
+      "odds": "+392",
+      "writeup": "Four player milestones across three games: Walker touchdown and Kelce 30+ receiving yards as one same-game group, Champagnie three made threes, and Maxey 22 points.",
+      "homePreview": "Four player milestones across three games: Walker touchdown and Kelce 30+ receiving yards as one same-game group, Champagnie three made threes, and Maxey 22 points.",
+      "fullAnalysis": "Four player milestones across three games: Walker touchdown and Kelce 30+ receiving yards as one same-game group, Champagnie three made threes, and Maxey 22 points.\n\nKenneth Walker III anytime TD\nWalker logged 20 and 19 rushing attempts in his last two outings and scored on Dec. 3. Kansas City at home can lean on its backfield near the goal line, but touchdown distribution is unpredictable.\n\nTravis Kelce 30+ receiving yards\nKelce posted seven catches for 100 yards last week and reached 30 receiving yards in 11 of 13 appearances. New England ranks 25th in net passing yards conceded; quarterback health and competition for targets remain risks.\n\nJulian Champagnie 3+ threes (-167)\nChampagnie made six and seven threes on 13 and 12 attempts in the two games Wembanyama missed, with the seven coming against Milwaukee. The Bucks have allowed 15.1 made threes per game. The injury split is only two games and the Spurs are on short rest.\n\nTyrese Maxey 22+ points (-265)\nMaxey put up 38 points in the prior Charlotte meeting and 31 in his latest Dallas game. With Joel Embiid ruled out, Maxey can absorb additional shots; his 24.5 season scoring average is above the 22-point threshold, though cold shooting remains possible.\n\nRisk and accepted price\nThe two Kansas City legs were priced together at +123; individual accepted prices were not shown. The four-leg price is displayed as +392, approximately 20.3% break-even. All four selections must hit; the two Chiefs legs share the game script, and Champagnie is already a separate single. No independent joint probability is asserted.",
+      "sourceLinks": [
+        {
+          "title": "Kenneth Walker III game log",
+          "url": "https://www.nfl.com/players/kenneth-walker-iii/stats/logs/"
+        },
+        {
+          "title": "Travis Kelce game log",
+          "url": "https://www.chiefs.com/team/players-roster/travis-kelce/logs/2026/reg/"
+        },
+        {
+          "title": "NFL Week 15 matchup capsule",
+          "url": "https://media.nfl.com/content/dam/communications/football-communications/2026/capsules/Week%2015%20Capsules.pdf#page=16"
+        },
+        {
+          "title": "Champagnie without Wembanyama, 2026–27",
+          "url": "https://www.statmuse.com/nba/ask/julian-champaigne-stats-without-wembanyama-this-season"
+        },
+        {
+          "title": "Spurs–Bucks matchup preview",
+          "url": "https://www.poundingtherock.com/spurs-game-previews/112384/game-preview-san-antonio-spurs-vs-milwaukee-bucks"
+        },
+        {
+          "title": "Spurs injury and schedule update",
+          "url": "https://www.mysanantonio.com/sports/spurs/article/is-victor-wembanyama-playing-tonight-22591840.php"
+        },
+        {
+          "title": "76ers official matchup preview",
+          "url": "https://www.nba.com/sixers/news/sixers-at-hornets-game-preview-injury-report-and-how-to-watch-12-21-2026"
+        },
+        {
+          "title": "Maxey matchup and Embiid availability",
+          "url": "https://www.si.com/betting/76ers-vs-hornets-prediction-odds-and-best-nba-prop-bets-for-monday-dec-21-2026"
+        }
+      ]
+    },
     {
       "date": "2026-12-20",
       "eventDate": "2026-12-20",
@@ -11751,5 +12241,5 @@
   ],
   "longshots": [],
   "gradedAt": "2026-12-21T02:29:34.608Z",
-  "updatedAt": "2026-12-21T02:29:34.608Z"
+  "updatedAt": "2026-12-21T21:04:00Z"
 }
