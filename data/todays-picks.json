@@ -637,8 +637,8 @@
       "eventDate": "2026-12-20",
       "access": "free",
       "sportsbook": "BetRivers Delaware",
-      "status": "Posted",
-      "Status": "Posted",
+      "status": "Graded",
+      "Status": "Graded",
       "releaseStatus": "Previously Placed Ticket",
       "publishedSelection": true,
       "betPlaced": true,
@@ -648,7 +648,7 @@
       "hideWagerAmounts": false,
       "showFullAnalysis": true,
       "expandableAnalysis": true,
-      "updatedAt": "2026-12-20T17:22:29.514Z",
+      "updatedAt": "2026-12-21T02:29:34.608Z",
       "oddsSource": "Accepted BetRivers Delaware slip",
       "recordScope": "Confirmed personal ticket; included as one entry when settled.",
       "id": "20261220-betrivers-randle-single",
@@ -678,15 +678,29 @@
           "title": "Player game log",
           "url": "https://www.statmuse.com/nba/player/julius-randle-9192/game-log?playerStatsBreakdown=perGame&seasonYear=2027"
         }
-      ]
+      ],
+      "result": "Loss",
+      "Result": "Loss",
+      "outcome": "Loss",
+      "settlementStatus": "Settled",
+      "settledAt": "2026-12-21T02:29:34.608Z",
+      "finalScore": "Julius Randle scored 15 points.",
+      "settlementNotes": "Julius Randle scored 15 points.",
+      "settlementSources": [
+        "https://www.espn.com/nba/boxscore/_/gameId/401910149"
+      ],
+      "netUnits": -1,
+      "profitLossValue": -1,
+      "profitLoss": "-1.00u",
+      "unitProfitLossKnown": true
     },
     {
       "date": "2026-12-20",
       "eventDate": "2026-12-20",
       "access": "free",
       "sportsbook": "BetRivers Delaware",
-      "status": "Posted",
-      "Status": "Posted",
+      "status": "Graded",
+      "Status": "Graded",
       "releaseStatus": "Previously Placed Ticket",
       "publishedSelection": true,
       "betPlaced": true,
@@ -696,7 +710,7 @@
       "hideWagerAmounts": false,
       "showFullAnalysis": true,
       "expandableAnalysis": true,
-      "updatedAt": "2026-12-20T17:22:29.514Z",
+      "updatedAt": "2026-12-21T02:29:34.608Z",
       "oddsSource": "Accepted BetRivers Delaware slip",
       "recordScope": "Confirmed personal ticket; included as one entry when settled.",
       "id": "20261220-betrivers-wemby30-single",
@@ -721,7 +735,21 @@
       "writeup": "Wembanyama scored 50 against New Orleans in November and had 30 or more in 15 of his first 25 games. That matchup shows a path to the ceiling this ticket needs.",
       "homePreview": "Wembanyama scored 50 against New Orleans in November and had 30 or more in 15 of his first 25 games. That matchup shows a path to the ceiling this ticket needs.",
       "fullAnalysis": "Matchup and path\nWembanyama scored 50 against New Orleans in November and had 30 or more in 15 of his first 25 games. That matchup shows a path to the ceiling this ticket needs.\n\nRisk and accepted price\nhttps://www.nba.com/pelicans/news/pelicans-spurs-game-preview-injury-report-how-to-watch-12-20-2026",
-      "sourceLinks": []
+      "sourceLinks": [],
+      "result": "Loss",
+      "Result": "Loss",
+      "outcome": "Loss",
+      "settlementStatus": "Settled",
+      "settledAt": "2026-12-21T02:29:34.608Z",
+      "finalScore": "Victor Wembanyama scored 27 points.",
+      "settlementNotes": "Victor Wembanyama scored 27 points.",
+      "settlementSources": [
+        "https://www.espn.com/nba/boxscore/_/gameId/401910155"
+      ],
+      "netUnits": -1,
+      "profitLossValue": -1,
+      "profitLoss": "-1.00u",
+      "unitProfitLossKnown": true
     },
     {
       "id": "20261219-jsn-td",
@@ -3122,8 +3150,8 @@
       "eventDate": "2026-12-20",
       "access": "free",
       "sportsbook": "BetRivers Delaware",
-      "status": "Posted",
-      "Status": "Posted",
+      "status": "Graded",
+      "Status": "Graded",
       "releaseStatus": "Previously Placed Ticket",
       "publishedSelection": true,
       "betPlaced": true,
@@ -3133,7 +3161,7 @@
       "hideWagerAmounts": false,
       "showFullAnalysis": true,
       "expandableAnalysis": true,
-      "updatedAt": "2026-12-20T21:21:38.800Z",
+      "updatedAt": "2026-12-21T02:29:34.608Z",
       "oddsSource": "Accepted BetRivers Delaware slip",
       "recordScope": "Confirmed personal ticket; included as one entry when settled.",
       "id": "20261220-betrivers-cross-sport-three-leg",
@@ -3183,11 +3211,16 @@
           "odds": "-315",
           "period": "full-game",
           "overtimeIncluded": true,
-          "status": "Pending",
+          "status": "Graded",
           "startTime": "4:25 PM ET",
           "commenceTime": "2026-12-20T21:25:00Z",
           "writeup": "Corum cleared 70 in six of his last seven and posted 93 and 107 yards in his last two. He outcarried Kyren Williams 30 to 10 across those two games.",
-          "analysis": "Corum cleared 70 in six of his last seven and posted 93 and 107 yards in his last two. He outcarried Kyren Williams 30 to 10 across those two games. The miss in that seven-game stretch was 58 yards. A more even backfield split or an early Dallas lead can change the available carries. The accepted leg price was -315."
+          "analysis": "Corum cleared 70 in six of his last seven and posted 93 and 107 yards in his last two. He outcarried Kyren Williams 30 to 10 across those two games. The miss in that seven-game stretch was 58 yards. A more even backfield split or an early Dallas lead can change the available carries. The accepted leg price was -315.",
+          "result": "Win",
+          "finalScore": "149 rushing yards",
+          "settlementSources": [
+            "https://www.espn.com/nfl/boxscore/_/gameId/401873136"
+          ]
         },
         {
           "rank": 3,
@@ -3201,11 +3234,16 @@
           "odds": "-305",
           "period": "full-game",
           "overtimeIncluded": true,
-          "status": "Pending",
+          "status": "Graded",
           "startTime": "7:00 PM ET",
           "commenceTime": "2026-12-21T00:00:00Z",
           "writeup": "Wembanyama reached 26 in 20 of his first 25 games and cleared this mark in each of his last two. This leg covers the 26–29 point band that would lose on the separate 30+ tickets.",
-          "analysis": "Wembanyama reached 26 in 20 of his first 25 games and cleared this mark in each of his last two. This leg covers the 26–29 point band that would lose on the separate 30+ tickets. Foul trouble, limited minutes or a game that gets out of hand still put the lower threshold at risk. This is exposure to the same player as the 30+ single and NBA parlay."
+          "analysis": "Wembanyama reached 26 in 20 of his first 25 games and cleared this mark in each of his last two. This leg covers the 26–29 point band that would lose on the separate 30+ tickets. Foul trouble, limited minutes or a game that gets out of hand still put the lower threshold at risk. This is exposure to the same player as the 30+ single and NBA parlay.",
+          "result": "Win",
+          "finalScore": "27 points",
+          "settlementSources": [
+            "https://www.espn.com/nba/boxscore/_/gameId/401910155"
+          ]
         }
       ],
       "legCount": 3,
@@ -3244,25 +3282,41 @@
         {
           "rank": 2,
           "pick": "Blake Corum 70+ rushing yards",
-          "result": "Pending",
-          "finalScore": ""
+          "result": "Win",
+          "finalScore": "149 rushing yards"
         },
         {
           "rank": 3,
           "pick": "Victor Wembanyama 26+ points",
-          "result": "Pending",
-          "finalScore": ""
+          "result": "Win",
+          "finalScore": "27 points"
         }
       ],
-      "legRecord": "1-0 (2 pending)"
+      "legRecord": "3-0",
+      "result": "Win",
+      "Result": "Win",
+      "outcome": "Win",
+      "settlementStatus": "Settled",
+      "settledAt": "2026-12-21T02:29:34.608Z",
+      "finalScore": "Hubbard 100 rushing yards; Corum 149 rushing yards; Wembanyama 27 points. All three legs hit.",
+      "settlementNotes": "Hubbard 100 rushing yards; Corum 149 rushing yards; Wembanyama 27 points. All three legs hit.",
+      "settlementSources": [
+        "https://www.espn.com/nfl/boxscore/_/gameId/401873129",
+        "https://www.espn.com/nfl/boxscore/_/gameId/401873136",
+        "https://www.espn.com/nba/boxscore/_/gameId/401910155"
+      ],
+      "netUnits": 0.58,
+      "profitLossValue": 0.58,
+      "profitLoss": "+0.58u",
+      "unitProfitLossKnown": true
     },
     {
       "date": "2026-12-20",
       "eventDate": "2026-12-20",
       "access": "free",
       "sportsbook": "BetRivers Delaware",
-      "status": "Posted",
-      "Status": "Posted",
+      "status": "Graded",
+      "Status": "Graded",
       "releaseStatus": "Previously Placed Ticket",
       "publishedSelection": true,
       "betPlaced": true,
@@ -3272,7 +3326,7 @@
       "hideWagerAmounts": false,
       "showFullAnalysis": true,
       "expandableAnalysis": true,
-      "updatedAt": "2026-12-20T17:22:29.514Z",
+      "updatedAt": "2026-12-21T02:29:34.608Z",
       "oddsSource": "Accepted BetRivers Delaware slip",
       "recordScope": "Confirmed personal ticket; included as one entry when settled.",
       "id": "20261220-betrivers-nba-three-leg",
@@ -3299,11 +3353,16 @@
           "odds": "-155",
           "period": "full-game",
           "overtimeIncluded": true,
-          "status": "Pending",
+          "status": "Graded",
           "startTime": "7:00 PM ET",
           "commenceTime": "2026-12-21T00:00:00Z",
           "writeup": "Wembanyama scored 50 against New Orleans in November and had 30 or more in 15 of his first 25 games. That matchup shows a path to the ceiling this ticket needs.",
-          "analysis": "Wembanyama scored 50 against New Orleans in November and had 30 or more in 15 of his first 25 games. That matchup shows a path to the ceiling this ticket needs. https://www.nba.com/pelicans/news/pelicans-spurs-game-preview-injury-report-how-to-watch-12-20-2026"
+          "analysis": "Wembanyama scored 50 against New Orleans in November and had 30 or more in 15 of his first 25 games. That matchup shows a path to the ceiling this ticket needs. https://www.nba.com/pelicans/news/pelicans-spurs-game-preview-injury-report-how-to-watch-12-20-2026",
+          "result": "Loss",
+          "finalScore": "27 points",
+          "settlementSources": [
+            "https://www.espn.com/nba/boxscore/_/gameId/401910155"
+          ]
         },
         {
           "rank": 2,
@@ -3317,11 +3376,16 @@
           "odds": "-265",
           "period": "full-game",
           "overtimeIncluded": true,
-          "status": "Pending",
+          "status": "Graded",
           "startTime": "3:00 PM ET",
           "commenceTime": "2026-12-20T20:00:00Z",
           "writeup": "Randle entered averaging 22.9 points and cleared 20 in six straight games. That recent scoring workload is the case for the alternate line against Washington.",
-          "analysis": "Randle entered averaging 22.9 points and cleared 20 in six straight games. That recent scoring workload is the case for the alternate line against Washington. The accepted price requires 72.6% to break even. A cold shooting night or early foul trouble can still sink an alternate line. This is a confirmed personal ticket."
+          "analysis": "Randle entered averaging 22.9 points and cleared 20 in six straight games. That recent scoring workload is the case for the alternate line against Washington. The accepted price requires 72.6% to break even. A cold shooting night or early foul trouble can still sink an alternate line. This is a confirmed personal ticket.",
+          "result": "Loss",
+          "finalScore": "15 points",
+          "settlementSources": [
+            "https://www.espn.com/nba/boxscore/_/gameId/401910149"
+          ]
         },
         {
           "rank": 3,
@@ -3367,7 +3431,43 @@
           "title": "Player game log",
           "url": "https://www.statmuse.com/nba/ask/ivica-zubac-game-log-2027"
         }
-      ]
+      ],
+      "legGrades": [
+        {
+          "rank": 1,
+          "pick": "Victor Wembanyama 30+ points",
+          "result": "Loss",
+          "finalScore": "27 points"
+        },
+        {
+          "rank": 2,
+          "pick": "Julius Randle 20+ points",
+          "result": "Loss",
+          "finalScore": "15 points"
+        },
+        {
+          "rank": 3,
+          "pick": "Ivica Zubac 10+ rebounds",
+          "result": "Pending",
+          "finalScore": ""
+        }
+      ],
+      "legRecord": "0-2 (1 pending)",
+      "result": "Loss",
+      "Result": "Loss",
+      "outcome": "Loss",
+      "settlementStatus": "Settled",
+      "settledAt": "2026-12-21T02:29:34.608Z",
+      "finalScore": "Wembanyama scored 27 and Randle scored 15. Zubac's rebounds leg is pending and cannot change the ticket result.",
+      "settlementNotes": "Wembanyama scored 27 and Randle scored 15. Zubac's rebounds leg is pending and cannot change the ticket result.",
+      "settlementSources": [
+        "https://www.espn.com/nba/boxscore/_/gameId/401910155",
+        "https://www.espn.com/nba/boxscore/_/gameId/401910149"
+      ],
+      "netUnits": -0.5,
+      "profitLossValue": -0.5,
+      "profitLoss": "-0.50u",
+      "unitProfitLossKnown": true
     },
     {
       "id": "20261220-delaware-bt1-big-teaser",
@@ -3397,9 +3497,14 @@
           "sport": "NFL",
           "startTime": "1:00 PM ET",
           "commenceTime": "2026-12-20T18:00:00Z",
-          "status": "Pending",
+          "status": "Graded",
           "analysis": "Pittsburgh’s defense entered at 18.7 points allowed per game. The printed number covers a loss by up to five; a turnover swing in a low-total divisional game is the main risk.",
-          "writeup": "Pittsburgh’s defense entered at 18.7 points allowed per game. The printed number covers a loss by up to five; a turnover swing in a low-total divisional game is the main risk."
+          "writeup": "Pittsburgh’s defense entered at 18.7 points allowed per game. The printed number covers a loss by up to five; a turnover swing in a low-total divisional game is the main risk.",
+          "result": "Win",
+          "finalScore": "Pittsburgh 13, Baltimore 13 (OT)",
+          "settlementSources": [
+            "https://www.espn.com/nfl/boxscore/_/gameId/401873128"
+          ]
         },
         {
           "rank": 2,
@@ -3524,9 +3629,14 @@
           "sport": "NFL",
           "startTime": "4:05 PM ET",
           "commenceTime": "2026-12-20T21:05:00Z",
-          "status": "Pending",
+          "status": "Graded",
           "analysis": "Circa moved the Jets from -3 to -3.5 earlier in the week. The printed line covers a loss by up to four, but two four-win teams make the result sensitive to quarterback play and turnovers.",
-          "writeup": "Circa moved the Jets from -3 to -3.5 earlier in the week. The printed line covers a loss by up to four, but two four-win teams make the result sensitive to quarterback play and turnovers."
+          "writeup": "Circa moved the Jets from -3 to -3.5 earlier in the week. The printed line covers a loss by up to four, but two four-win teams make the result sensitive to quarterback play and turnovers.",
+          "result": "Win",
+          "finalScore": "Jets won 35–14",
+          "settlementSources": [
+            "https://www.espn.com/nfl/boxscore/_/gameId/401873135"
+          ]
         },
         {
           "rank": 8,
@@ -3541,9 +3651,14 @@
           "sport": "NFL",
           "startTime": "4:25 PM ET",
           "commenceTime": "2026-12-20T21:25:00Z",
-          "status": "Pending",
+          "status": "Graded",
           "analysis": "Circa shortened Dallas from +5 to +3.5 and the card allows an 11-point loss. Dallas entered 4–8–1 ATS, so this is a cushion play rather than a straight-spread endorsement.",
-          "writeup": "Circa shortened Dallas from +5 to +3.5 and the card allows an 11-point loss. Dallas entered 4–8–1 ATS, so this is a cushion play rather than a straight-spread endorsement."
+          "writeup": "Circa shortened Dallas from +5 to +3.5 and the card allows an 11-point loss. Dallas entered 4–8–1 ATS, so this is a cushion play rather than a straight-spread endorsement.",
+          "result": "Win",
+          "finalScore": "Dallas lost 30–23",
+          "settlementSources": [
+            "https://www.espn.com/nfl/boxscore/_/gameId/401873136"
+          ]
         },
         {
           "rank": 9,
@@ -3558,9 +3673,14 @@
           "sport": "NFL",
           "startTime": "4:25 PM ET",
           "commenceTime": "2026-12-20T21:25:00Z",
-          "status": "Pending",
+          "status": "Graded",
           "analysis": "The market reference was 51.5, seven points below the printed total. Dallas allowed 29.8 points per game, so this leg can still be threatened if both offenses score efficiently indoors.",
-          "writeup": "The market reference was 51.5, seven points below the printed total. Dallas allowed 29.8 points per game, so this leg can still be threatened if both offenses score efficiently indoors."
+          "writeup": "The market reference was 51.5, seven points below the printed total. Dallas allowed 29.8 points per game, so this leg can still be threatened if both offenses score efficiently indoors.",
+          "result": "Win",
+          "finalScore": "53 total points (30–23)",
+          "settlementSources": [
+            "https://www.espn.com/nfl/boxscore/_/gameId/401873136"
+          ]
         },
         {
           "rank": 10,
@@ -3575,9 +3695,14 @@
           "sport": "NFL",
           "startTime": "4:25 PM ET",
           "commenceTime": "2026-12-20T21:25:00Z",
-          "status": "Pending",
+          "status": "Graded",
           "analysis": "FanDuel had Denver around -6.5. Las Vegas can lose by two touchdowns and cover the printed line; Denver breaking the game open or scoring off turnovers is the risk.",
-          "writeup": "FanDuel had Denver around -6.5. Las Vegas can lose by two touchdowns and cover the printed line; Denver breaking the game open or scoring off turnovers is the risk."
+          "writeup": "FanDuel had Denver around -6.5. Las Vegas can lose by two touchdowns and cover the printed line; Denver breaking the game open or scoring off turnovers is the risk.",
+          "result": "Win",
+          "finalScore": "Las Vegas lost 31–30",
+          "settlementSources": [
+            "https://www.espn.com/nfl/boxscore/_/gameId/401873137"
+          ]
         }
       ],
       "legCount": 10,
@@ -3635,13 +3760,13 @@
         }
       ],
       "recordScope": "One 1-unit published ticket; do not count legs separately.",
-      "updatedAt": "2026-12-20T21:21:38.800Z",
+      "updatedAt": "2026-12-21T02:29:34.608Z",
       "legGrades": [
         {
           "rank": 1,
           "pick": "Steelers +5.5",
-          "result": "Pending",
-          "finalScore": ""
+          "result": "Win",
+          "finalScore": "Pittsburgh 13, Baltimore 13 (OT)"
         },
         {
           "rank": 2,
@@ -3676,42 +3801,46 @@
         {
           "rank": 7,
           "pick": "Jets +4.5",
-          "result": "Pending",
-          "finalScore": ""
+          "result": "Win",
+          "finalScore": "Jets won 35–14"
         },
         {
           "rank": 8,
           "pick": "Cowboys +11.5",
-          "result": "Pending",
-          "finalScore": ""
+          "result": "Win",
+          "finalScore": "Dallas lost 30–23"
         },
         {
           "rank": 9,
           "pick": "DAL/LAR Under 58.5",
-          "result": "Pending",
-          "finalScore": ""
+          "result": "Win",
+          "finalScore": "53 total points (30–23)"
         },
         {
           "rank": 10,
           "pick": "Raiders +14.5",
-          "result": "Pending",
-          "finalScore": ""
+          "result": "Win",
+          "finalScore": "Las Vegas lost 31–30"
         }
       ],
-      "legRecord": "4-1 (5 pending)",
+      "legRecord": "9-1",
       "result": "Loss",
       "Result": "Loss",
       "outcome": "Loss",
       "settlementStatus": "Settled",
       "settledAt": "2026-12-20T21:21:38.800Z",
-      "finalScore": "#33 Bengals +4.5: Carolina 45, Cincinnati 20; Bengals lost by 25. Full ticket is lost. Remaining legs are left pending until those games go final.",
-      "settlementNotes": "#33 Bengals +4.5: Carolina 45, Cincinnati 20; Bengals lost by 25. Full ticket is lost. Remaining legs are left pending until those games go final.",
+      "finalScore": "Final: 9-1. #33 Bengals +4.5: Carolina 45, Cincinnati 20; Bengals lost by 25.",
+      "settlementNotes": "Final: 9-1. #33 Bengals +4.5: Carolina 45, Cincinnati 20; Bengals lost by 25.",
       "settlementSources": [
+        "https://www.espn.com/nfl/boxscore/_/gameId/401873128",
         "https://www.espn.com/nfl/boxscore/_/gameId/401873129",
         "https://www.espn.com/nfl/boxscore/_/gameId/401873130",
         "https://www.espn.com/nfl/boxscore/_/gameId/401873131",
         "https://www.espn.com/nfl/boxscore/_/gameId/401873132",
-        "https://www.espn.com/nfl/boxscore/_/gameId/401873133"
+        "https://www.espn.com/nfl/boxscore/_/gameId/401873133",
+        "https://www.espn.com/nfl/boxscore/_/gameId/401873135",
+        "https://www.espn.com/nfl/boxscore/_/gameId/401873136",
+        "https://www.espn.com/nfl/boxscore/_/gameId/401873137"
       ],
       "profitLoss": "-1.00u",
       "profitLossValue": -1,
@@ -3746,9 +3875,14 @@
           "sport": "NFL",
           "startTime": "1:00 PM ET",
           "commenceTime": "2026-12-20T18:00:00Z",
-          "status": "Pending",
+          "status": "Graded",
           "analysis": "The market had Baltimore around +2.5 after an early move from +3. The card absorbs a ten-point loss, but Baltimore was allowing 27.2 points per game.",
-          "writeup": "The market had Baltimore around +2.5 after an early move from +3. The card absorbs a ten-point loss, but Baltimore was allowing 27.2 points per game."
+          "writeup": "The market had Baltimore around +2.5 after an early move from +3. The card absorbs a ten-point loss, but Baltimore was allowing 27.2 points per game.",
+          "result": "Win",
+          "finalScore": "Pittsburgh 13, Baltimore 13 (OT)",
+          "settlementSources": [
+            "https://www.espn.com/nfl/boxscore/_/gameId/401873128"
+          ]
         },
         {
           "rank": 2,
@@ -3763,9 +3897,14 @@
           "sport": "NFL",
           "startTime": "1:00 PM ET",
           "commenceTime": "2026-12-20T18:00:00Z",
-          "status": "Pending",
+          "status": "Graded",
           "analysis": "The market total was around 39.5. Pittsburgh’s defense supports the cushion; short fields, a defensive touchdown or overtime could erase it.",
-          "writeup": "The market total was around 39.5. Pittsburgh’s defense supports the cushion; short fields, a defensive touchdown or overtime could erase it."
+          "writeup": "The market total was around 39.5. Pittsburgh’s defense supports the cushion; short fields, a defensive touchdown or overtime could erase it.",
+          "result": "Win",
+          "finalScore": "26 total points (13–13 OT)",
+          "settlementSources": [
+            "https://www.espn.com/nfl/boxscore/_/gameId/401873128"
+          ]
         },
         {
           "rank": 3,
@@ -3999,19 +4138,19 @@
         }
       ],
       "recordScope": "One 1-unit published ticket; do not count legs separately.",
-      "updatedAt": "2026-12-20T21:21:38.800Z",
+      "updatedAt": "2026-12-21T02:29:34.608Z",
       "legGrades": [
         {
           "rank": 1,
           "pick": "Ravens +10.5",
-          "result": "Pending",
-          "finalScore": ""
+          "result": "Win",
+          "finalScore": "Pittsburgh 13, Baltimore 13 (OT)"
         },
         {
           "rank": 2,
           "pick": "BAL/PIT Under 46.5",
-          "result": "Pending",
-          "finalScore": ""
+          "result": "Win",
+          "finalScore": "26 total points (13–13 OT)"
         },
         {
           "rank": 3,
@@ -4062,15 +4201,16 @@
           "finalScore": "Green Bay won 28–7, a 21-point margin."
         }
       ],
-      "legRecord": "7-1 (2 pending)",
+      "legRecord": "9-1",
       "result": "Loss",
       "Result": "Loss",
       "outcome": "Loss",
       "settlementStatus": "Settled",
       "settledAt": "2026-12-20T21:21:38.800Z",
-      "finalScore": "#36 CIN/CAR Under 62.5: Carolina 45, Cincinnati 20; 65 combined points. Full ticket is lost. Remaining legs are left pending until those games go final.",
-      "settlementNotes": "#36 CIN/CAR Under 62.5: Carolina 45, Cincinnati 20; 65 combined points. Full ticket is lost. Remaining legs are left pending until those games go final.",
+      "finalScore": "Final: 9-1. #36 CIN/CAR Under 62.5: Carolina 45, Cincinnati 20; 65 combined points.",
+      "settlementNotes": "Final: 9-1. #36 CIN/CAR Under 62.5: Carolina 45, Cincinnati 20; 65 combined points.",
       "settlementSources": [
+        "https://www.espn.com/nfl/boxscore/_/gameId/401873128",
         "https://www.espn.com/nfl/boxscore/_/gameId/401873129",
         "https://www.espn.com/nfl/boxscore/_/gameId/401873130",
         "https://www.espn.com/nfl/boxscore/_/gameId/401873131",
@@ -4110,9 +4250,14 @@
           "sport": "NFL",
           "startTime": "1:00 PM ET",
           "commenceTime": "2026-12-20T18:00:00Z",
-          "status": "Pending",
+          "status": "Graded",
           "analysis": "Pittsburgh’s defense entered at 18.7 points allowed per game. The printed number covers a loss by up to five; a turnover swing in a low-total divisional game is the main risk.",
-          "writeup": "Pittsburgh’s defense entered at 18.7 points allowed per game. The printed number covers a loss by up to five; a turnover swing in a low-total divisional game is the main risk."
+          "writeup": "Pittsburgh’s defense entered at 18.7 points allowed per game. The printed number covers a loss by up to five; a turnover swing in a low-total divisional game is the main risk.",
+          "result": "Win",
+          "finalScore": "Pittsburgh 13, Baltimore 13 (OT)",
+          "settlementSources": [
+            "https://www.espn.com/nfl/boxscore/_/gameId/401873128"
+          ]
         },
         {
           "rank": 2,
@@ -4127,9 +4272,14 @@
           "sport": "NFL",
           "startTime": "1:00 PM ET",
           "commenceTime": "2026-12-20T18:00:00Z",
-          "status": "Pending",
+          "status": "Graded",
           "analysis": "The market had Baltimore around +2.5 after an early move from +3. The card absorbs a ten-point loss, but Baltimore was allowing 27.2 points per game.",
-          "writeup": "The market had Baltimore around +2.5 after an early move from +3. The card absorbs a ten-point loss, but Baltimore was allowing 27.2 points per game."
+          "writeup": "The market had Baltimore around +2.5 after an early move from +3. The card absorbs a ten-point loss, but Baltimore was allowing 27.2 points per game.",
+          "result": "Win",
+          "finalScore": "Pittsburgh 13, Baltimore 13 (OT)",
+          "settlementSources": [
+            "https://www.espn.com/nfl/boxscore/_/gameId/401873128"
+          ]
         },
         {
           "rank": 3,
@@ -4254,9 +4404,14 @@
           "sport": "NFL",
           "startTime": "4:05 PM ET",
           "commenceTime": "2026-12-20T21:05:00Z",
-          "status": "Pending",
+          "status": "Graded",
           "analysis": "Arizona gets room for an 11-point loss against a Jets offense entering at 20.5 points per game. This takes the home dog’s margin on BT3, opposite the Jets position on BT1.",
-          "writeup": "Arizona gets room for an 11-point loss against a Jets offense entering at 20.5 points per game. This takes the home dog’s margin on BT3, opposite the Jets position on BT1."
+          "writeup": "Arizona gets room for an 11-point loss against a Jets offense entering at 20.5 points per game. This takes the home dog’s margin on BT3, opposite the Jets position on BT1.",
+          "result": "Loss",
+          "finalScore": "Arizona lost 35–14",
+          "settlementSources": [
+            "https://www.espn.com/nfl/boxscore/_/gameId/401873135"
+          ]
         },
         {
           "rank": 9,
@@ -4271,9 +4426,14 @@
           "sport": "NFL",
           "startTime": "4:25 PM ET",
           "commenceTime": "2026-12-20T21:25:00Z",
-          "status": "Pending",
+          "status": "Graded",
           "analysis": "The Rams were still around -3.5 in the straight market, and this covers a loss by four. Dallas drew early support and the Rams lost starting right tackle Warren McClendon Jr.",
-          "writeup": "The Rams were still around -3.5 in the straight market, and this covers a loss by four. Dallas drew early support and the Rams lost starting right tackle Warren McClendon Jr."
+          "writeup": "The Rams were still around -3.5 in the straight market, and this covers a loss by four. Dallas drew early support and the Rams lost starting right tackle Warren McClendon Jr.",
+          "result": "Win",
+          "finalScore": "Rams won 30–23",
+          "settlementSources": [
+            "https://www.espn.com/nfl/boxscore/_/gameId/401873136"
+          ]
         },
         {
           "rank": 10,
@@ -4288,9 +4448,14 @@
           "sport": "NFL",
           "startTime": "4:25 PM ET",
           "commenceTime": "2026-12-20T21:25:00Z",
-          "status": "Pending",
+          "status": "Graded",
           "analysis": "FanDuel had Denver around -6.5. Las Vegas can lose by two touchdowns and cover the printed line; Denver breaking the game open or scoring off turnovers is the risk.",
-          "writeup": "FanDuel had Denver around -6.5. Las Vegas can lose by two touchdowns and cover the printed line; Denver breaking the game open or scoring off turnovers is the risk."
+          "writeup": "FanDuel had Denver around -6.5. Las Vegas can lose by two touchdowns and cover the printed line; Denver breaking the game open or scoring off turnovers is the risk.",
+          "result": "Win",
+          "finalScore": "Las Vegas lost 31–30",
+          "settlementSources": [
+            "https://www.espn.com/nfl/boxscore/_/gameId/401873137"
+          ]
         }
       ],
       "legCount": 10,
@@ -4348,19 +4513,19 @@
         }
       ],
       "recordScope": "One 1-unit published ticket; do not count legs separately.",
-      "updatedAt": "2026-12-20T21:21:38.800Z",
+      "updatedAt": "2026-12-21T02:29:34.608Z",
       "legGrades": [
         {
           "rank": 1,
           "pick": "Steelers +5.5",
-          "result": "Pending",
-          "finalScore": ""
+          "result": "Win",
+          "finalScore": "Pittsburgh 13, Baltimore 13 (OT)"
         },
         {
           "rank": 2,
           "pick": "Ravens +10.5",
-          "result": "Pending",
-          "finalScore": ""
+          "result": "Win",
+          "finalScore": "Pittsburgh 13, Baltimore 13 (OT)"
         },
         {
           "rank": 3,
@@ -4395,35 +4560,39 @@
         {
           "rank": 8,
           "pick": "Cardinals +11.5",
-          "result": "Pending",
-          "finalScore": ""
+          "result": "Loss",
+          "finalScore": "Arizona lost 35–14"
         },
         {
           "rank": 9,
           "pick": "Rams +4.5",
-          "result": "Pending",
-          "finalScore": ""
+          "result": "Win",
+          "finalScore": "Rams won 30–23"
         },
         {
           "rank": 10,
           "pick": "Raiders +14.5",
-          "result": "Pending",
-          "finalScore": ""
+          "result": "Win",
+          "finalScore": "Las Vegas lost 31–30"
         }
       ],
-      "legRecord": "4-1 (5 pending)",
+      "legRecord": "8-2",
       "result": "Loss",
       "Result": "Loss",
       "outcome": "Loss",
       "settlementStatus": "Settled",
       "settledAt": "2026-12-20T21:21:38.800Z",
-      "finalScore": "#33 Bengals +4.5: Carolina 45, Cincinnati 20; Bengals lost by 25. Full ticket is lost. Remaining legs are left pending until those games go final.",
-      "settlementNotes": "#33 Bengals +4.5: Carolina 45, Cincinnati 20; Bengals lost by 25. Full ticket is lost. Remaining legs are left pending until those games go final.",
+      "finalScore": "Final: 8-2. #33 Bengals +4.5: Carolina 45, Cincinnati 20; Bengals lost by 25. #58 Cardinals +11.5: Arizona lost 35–14",
+      "settlementNotes": "Final: 8-2. #33 Bengals +4.5: Carolina 45, Cincinnati 20; Bengals lost by 25. #58 Cardinals +11.5: Arizona lost 35–14",
       "settlementSources": [
+        "https://www.espn.com/nfl/boxscore/_/gameId/401873128",
         "https://www.espn.com/nfl/boxscore/_/gameId/401873129",
         "https://www.espn.com/nfl/boxscore/_/gameId/401873130",
         "https://www.espn.com/nfl/boxscore/_/gameId/401873131",
-        "https://www.espn.com/nfl/boxscore/_/gameId/401873132"
+        "https://www.espn.com/nfl/boxscore/_/gameId/401873132",
+        "https://www.espn.com/nfl/boxscore/_/gameId/401873135",
+        "https://www.espn.com/nfl/boxscore/_/gameId/401873136",
+        "https://www.espn.com/nfl/boxscore/_/gameId/401873137"
       ],
       "profitLoss": "-1.00u",
       "profitLossValue": -1,
@@ -11581,6 +11750,6 @@
     }
   ],
   "longshots": [],
-  "gradedAt": "2026-12-20T21:21:38.800Z",
-  "updatedAt": "2026-12-20T21:21:38.800Z"
+  "gradedAt": "2026-12-21T02:29:34.608Z",
+  "updatedAt": "2026-12-21T02:29:34.608Z"
 }
