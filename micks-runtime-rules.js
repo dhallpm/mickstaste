@@ -4,7 +4,7 @@
   const TZ = 'America/New_York';
   const FINAL_RE = /\b(win|won|loss|lost|push|void|cancelled|canceled|settled|graded|closed|final|complete|completed|archived|removed|invalid)\b/i;
   const OPEN_RE = /\b(active|posted|released|open|pending|pregame|watch|watchlist|manual approved|api pending)\b/i;
-  const PLAYER_PROP_RE = /\b(player prop|prop|points?|pts|rebounds?|rebs|assists?|asts|pra|p\+r\+a|\bpa\b|\bra\b|strikeouts?|\bks\b|k's|\bhrr\b|hits?\s*(?:\+|and)\s*runs?\s*(?:\+|and)\s*rbi?s?|total bases|\btb\b|home runs?|\bhr\b|hits?|rbi|shots on goal|\bsog\b|saves|round|distance)\b/i;
+  const PLAYER_PROP_RE = /\b(player prop|prop|points?|pts|rebounds?|rebs|assists?|asts|pra|p\+r\+a|\bpa\b|\bra\b|strikeouts?|\bks\b|k's|\bhrr\b|hits?\s*(?:\+|and)\s*runs?\s*(?:\+|and)\s*rbi?s?|total bases|\btb\b|home runs?|\bhr\b|hits?|rbi|shots on goal|\bsog\b|saves|round|distance|receptions?|touchdown(?: scorer)?|3[- ]pointers?|three[- ]pointers?|receiving yards|rushing yards)\b/i;
   const NON_PROP_RE = /\b(parlay|lotto|teaser|4-leg|5-leg|6-leg|7-leg|8-leg|sgp|same game|moneyline|money line|\bml\b|spread|run line|puck line|game total|full game total|team total|period total|quarter total|half|1h|2h)\b/i;
   const PARLAY_ONLY_RE = /\b(parlay|5-leg|6-leg|7-leg|8-leg|sgp|same game|ladder|sprinkle)\b/i;
   const LOTTO_ONLY_RE = /\b(lotto|lotto prop|hr lotto|home run lotto|safe lotto|moonshot)\b/i;
@@ -103,11 +103,14 @@
   }
 
   function isTruePlayerProp(row) {
+    const sections = [row?.__section, row?.section, getValue(row, 'section')].map(lower);
+    if (sections.some(section => /^(?:longshots?|lotto\s*parlays?|parlays?)$/.test(section))) return false;
+    if (sections.some(section => /^(?:props(?:\s+lab|\s+results)?|player props)$/.test(section))) return true;
     const source = `${row?.__source || ''} ${row?.__table || ''}`;
     const market = row.publishedSelection === true
       ? [getValue(row, 'type'), getValue(row, 'category'), getValue(row, 'pick'), row.market, row.section].join(' ')
       : marketText(row);
-    const spacedPlusCombo = /\s\+\s/.test(market) && !/hits?\s*\+\s*runs?\s*\+\s*rbi?s?/i.test(market);
+    const spacedPlusCombo = /\s\+\s/.test(market) && !/hits?\s*\+\s*runs?\s*\+\s*rbi?s?|(?:points?|rebounds?|assists?)\s*\+\s*(?:points?|rebounds?|assists?)/i.test(market);
     if (/Props Lab|Props Results/i.test(source)) return !NON_PROP_RE.test(market);
     if (NON_PROP_RE.test(market) || spacedPlusCombo) return false;
     return PLAYER_PROP_RE.test(market);
